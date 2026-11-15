@@ -26,6 +26,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
       .timeline-dot[data-astro-cid-mloacws5]:before {
         content: "";
         border: 2px solid var(--color-dot, var(--color-brand-black, #000));
+        z-index: 1;
         background: #fff;
         border-radius: 50%;
         width: 0.5rem;
@@ -81,7 +82,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
         box-sizing: border-box;
         border: 0px solid var(--color-brand-border);
         border-inline-start-width: 1px;
-        border-bottom-width: 1px;
+        border-bottom-width: 2px;
         border-end-start-radius: 1rem;
         width: 0.5rem;
         height: 0.5rem;
