@@ -12,6 +12,16 @@ python3 scripts/x2c.py <xlsx路径> src/data/characters.csv 2 --clean    # 角�
 python3 scripts/x2c.py selftest                                         # 自检
 ```
 
+/mnt/c/Users/dd/Desktop/fe17engage_data.xlsx
+
+the target folder should be src/data
+
+## data cleaning
+1. Remove blank headers
+2. Most of time, second row is headers
+3. Deal with merged cells if any
+4. Add index column if not present
+5. Some rows served as group names or types. Delete these rows and add columns to indicate the group or type.
 
 # Plan
 
