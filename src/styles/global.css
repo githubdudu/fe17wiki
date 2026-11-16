@@ -1,5 +1,55 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "FZLanTingHei";
+  src: url("/方正兰亭纤黑_GBK.TTF") format("truetype");
+  font-display: swap;
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: "FZLanTingHei";
+  src: url("/方正兰亭细黑_GBK_M.TTF") format("truetype");
+  font-display: swap;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "FZLanTingHei";
+  src: url("/方正兰亭黑.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "FZLanTingHei";
+  src: url("/方正兰亭中黑_GBK.TTF") format("truetype");
+  font-display: swap;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "FZLanTingHei";
+  src: url("/方正兰亭粗黑_GBK.TTF") format("truetype");
+  font-display: swap;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "FZLanTingHei";
+  src: url("/方正兰亭大黑_GBK.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "FZLanTingHei";
+  src: url("/方正兰亭特黑_GBK.TTF") format("truetype");
+  font-display: swap;
+  font-weight: 900;
+}
+
+
 @theme {
   --color-brand-blue: #2a64b8;
   --color-brand-orange: #f4c542;
