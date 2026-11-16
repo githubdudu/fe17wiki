@@ -47,4 +47,6 @@
   --color-kind-engrave: #885d00;
   --color-kind-row: #5d6478;
   --color-kind-pool: #5d6478;
+
+  --font-nums: "Barlow", system-ui, sans-serif;
 }

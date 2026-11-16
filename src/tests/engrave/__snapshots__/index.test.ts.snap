@@ -1,0 +1,1200 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`built emgrave page snapshots > matches the full HTML snapshot for engrave page 1`] = `
+"<!DOCTYPE html>
+<html lang="zh-CN" data-astro-cid-z4jru4n3>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="generator" content="Astro v7.4.2" />
+    <!-- 数字字体：Barlow 数字窄而清楚、有等宽数字，用于表格里的数值 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
+    />
+    <title>纹章刻印 - 火焰纹章结合 Engage Wiki</title>
+    <meta
+      name="description"
+      content="纹章刻印系统是火焰纹章Engage中的武器强化机制。玩家可以通过纹章士为武器添加专属刻印，改变武器的威力、重量、命中率、必杀率、回避率等属性。如何根据角色特点选择合适的刻印，成为武器培养与战术搭配中的一环。"
+    />
+    <link rel="stylesheet" href="/_astro/NavLayout.B-jfUCry.css" />
+    <style>
+      .thumb[data-astro-cid-zennbdu3] {
+        aspect-ratio: 1;
+        border-radius: 6px;
+        flex: none;
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      .placeholder[data-astro-cid-zennbdu3] {
+        background: #e5e5e5;
+      }
+    </style>
+  </head>
+  <body data-astro-cid-z4jru4n3>
+    <div class="nav-layout no-sidebar" data-astro-cid-entc4gyn>
+      <nav class="menu" aria-label="主菜单" data-astro-cid-entc4gyn>
+        <a href="/" data-astro-cid-entc4gyn>首页</a
+        ><a href="/characters" data-astro-cid-entc4gyn>角色</a
+        ><a href="/classes" data-astro-cid-entc4gyn>兵种</a
+        ><a href="/skills" data-astro-cid-entc4gyn>特技</a
+        ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
+        ><a href="/engraves" aria-current="page" data-astro-cid-entc4gyn>刻印</a
+        ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a
+        ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a>
+      </nav>
+      <main data-astro-cid-entc4gyn>
+        <h1 class="text-2xl font-medium my-4">纹章刻印</h1>
+        <main>
+          <table class="w-full table-fixed">
+            <colgroup>
+              <col class="w-16" />
+              <col class="w-24" />
+              <col class="w-32" />
+              <col span="6" class="w-16" />
+            </colgroup>
+            <thead class="bg-brand-lightblue text-base">
+              <tr
+                class="[&amp;&gt;th]:py-2 [&amp;&gt;th]:px-3 [&amp;&gt;th]:border [&amp;&gt;th]:border-brand-border"
+              >
+                <th>图标</th>
+                <th>
+                  刻印名称<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-name"
+                    aria-label="刻印名称：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-name"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">刻印名称</p>
+                    <div>
+                      <p>刻印的名称来自于纹章士的称号。比如初始纹章士。</p>
+                    </div>
+                  </div>
+                </th>
+                <th>
+                  所属纹章士<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-owner"
+                    aria-label="所属纹章士：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-owner"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">所属纹章士</p>
+                    <div>
+                      <p>
+                        刻印所属的纹章士。只有相应的纹章士在场时，才能添加刻印。刻印生效无须该纹章士在场。
+                      </p>
+                    </div>
+                  </div>
+                </th>
+                <th>
+                  威力<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-power"
+                    aria-label="威力：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-power"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">威力</p>
+                    <div>
+                      <p>
+                        刻印对武器威力的加成或减弱。越大越好。武器的威力决定了其攻击力。比如，物理攻击力
+                        = 人物力量 + 武器威力 * 伤害系数 + 特效修正。
+                      </p>
+                    </div>
+                  </div>
+                </th>
+                <th>
+                  重量<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-weight"
+                    aria-label="重量：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-weight"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">重量</p>
+                    <div>
+                      <p>
+                        刻印对武器重量的加成或减弱。越小越好。武器的重量超出人物的体格时，速度会下降。攻击速度
+                        = 人物速度 + 特技修正 - （装备的武器重量 -
+                        人物体格)（最小值为0）
+                      </p>
+                    </div>
+                  </div>
+                </th>
+                <th>
+                  命中<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-hit"
+                    aria-label="命中：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-hit"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">命中</p>
+                    <div><p>刻印对武器命中率的加成或减弱。越大越好。</p></div>
+                  </div>
+                </th>
+                <th>
+                  必杀<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-crit"
+                    aria-label="必杀：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-crit"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">必杀</p>
+                    <div><p>刻印对武器必杀率的加成或减弱。越大越好。</p></div>
+                  </div>
+                </th>
+                <th>
+                  回避<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-evade"
+                    aria-label="回避：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-evade"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">回避</p>
+                    <div><p>刻印对武器回避率的加成或减弱。越大越好。</p></div>
+                  </div>
+                </th>
+                <th>
+                  必避<button
+                    class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+                    type="button"
+                    popovertarget="engrave-avoid"
+                    aria-label="必避：说明"
+                  >
+                    i
+                  </button>
+                  <div
+                    class="backdrop:bg-brand-black/15 shadow-lg m-auto max-w-[min(90vw,22rem)] border border-brand-border rounded-md py-3 px-4 text-brand-black font-normal text-base whitespace-normal"
+                    id="engrave-avoid"
+                    popover
+                  >
+                    <p class="mb-1 font-bold">必避</p>
+                    <div><p>刻印对武器必避率的加成或减弱。越大越好。</p></div>
+                  </div>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="text-xl">
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1iTlFh.webp"
+                    srcset="
+                      /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1iTlFh.webp 1x,
+                      /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1a5iIn.webp 2x
+                    "
+                    alt="初始"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">初始</td>
+                <td class="text-sm">马尔斯</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +1
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +5
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +5
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1hIics.webp"
+                    srcset="
+                      /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1hIics.webp 1x,
+                      /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1qxl9m.webp 2x
+                    "
+                    alt="声响"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">声响</td>
+                <td class="text-sm">赛莉卡</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -1
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +50
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1514a3.webp"
+                    srcset="
+                      /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1514a3.webp 1x,
+                      /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_Vc1d9.webp  2x
+                    "
+                    alt="圣战"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">圣战</td>
+                <td class="text-sm">西格尔特</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -1
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1ApRlb.webp"
+                    srcset="
+                      /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1ApRlb.webp 1x,
+                      /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1JeUi5.webp 2x
+                    "
+                    alt="系谱"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">系谱</td>
+                <td class="text-sm">里弗</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_2SdKd.webp"
+                    srcset="
+                      /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_2SdKd.webp  1x,
+                      /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_Z5UObG.webp 2x
+                    "
+                    alt="封印"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">封印</td>
+                <td class="text-sm">罗伊</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +2
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  +8
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -30
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E7%83%88%E7%81%AB.BRTzGc_g_IilbE.webp"
+                    srcset="
+                      /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_IilbE.webp 1x,
+                      /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_ztieK.webp 2x
+                    "
+                    alt="烈火"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">烈火</td>
+                <td class="text-sm">琳</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -3
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -2
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +40
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZBWCQ2.webp"
+                    srcset="
+                      /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZBWCQ2.webp 1x,
+                      /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZKLFMV.webp 2x
+                    "
+                    alt="圣魔"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">圣魔</td>
+                <td class="text-sm">艾莉可</td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +40
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1PCnHc.webp"
+                    srcset="
+                      /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1PCnHc.webp 1x,
+                      /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1GNkKi.webp 2x
+                    "
+                    alt="苍炎"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">苍炎</td>
+                <td class="text-sm">艾克</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +3
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  +15
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2nQiKp.webp"
+                    srcset="
+                      /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2nQiKp.webp 1x,
+                      /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2f2fNv.webp 2x
+                    "
+                    alt="拂晓"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">拂晓</td>
+                <td class="text-sm">米卡雅</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -3
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -1
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +40
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E8%A7%89%E9%86%92.BVCHTv8I_2dWvD3.webp"
+                    srcset="
+                      /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_2dWvD3.webp 1x,
+                      /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_258sG9.webp 2x
+                    "
+                    alt="觉醒"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">觉醒</td>
+                <td class="text-sm">露琪娜</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +30
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +30
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZOxNPa.webp"
+                    srcset="
+                      /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZOxNPa.webp 1x,
+                      /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZXmQM4.webp 2x
+                    "
+                    alt="选择"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">选择</td>
+                <td class="text-sm">神威</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -2
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +30
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +30
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Xf9is.webp"
+                    srcset="
+                      /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Xf9is.webp 1x,
+                      /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Oq6ly.webp 2x
+                    "
+                    alt="风花"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">风花</td>
+                <td class="text-sm">贝雷特</td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  +2
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +30
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +30
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_25JDxO.webp"
+                    srcset="
+                      /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_25JDxO.webp 1x,
+                      /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_1VUAAU.webp 2x
+                    "
+                    alt="绊炎"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">绊炎</td>
+                <td class="text-sm">琉尔</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1NACdF.webp"
+                    srcset="
+                      /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1NACdF.webp 1x,
+                      /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1ELzgL.webp 2x
+                    "
+                    alt="三鼎"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">三鼎</td>
+                <td class="text-sm">艾黛尔贾特·帝弥托利·库罗德</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +10
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1yIBwI.webp"
+                    srcset="
+                      /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1yIBwI.webp 1x,
+                      /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1HxEtC.webp 2x
+                    "
+                    alt="龙姬"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">龙姬</td>
+                <td class="text-sm">琪姬</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +2
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_MfnjP.webp"
+                    srcset="
+                      /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_MfnjP.webp 1x,
+                      /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_DqkmV.webp 2x
+                    "
+                    alt="天雷"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">天雷</td>
+                <td class="text-sm">海克托尔</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +3
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  +3
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -30
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -30
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1Bcsn5.webp"
+                    srcset="
+                      /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1Bcsn5.webp 1x,
+                      /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1snpqb.webp 2x
+                    "
+                    alt="贤风"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">贤风</td>
+                <td class="text-sm">塞涅里欧</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +2
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -10
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_18alJ8.webp"
+                    srcset="
+                      /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_18alJ8.webp 1x,
+                      /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_YliMe.webp  2x
+                    "
+                    alt="暗夜"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">暗夜</td>
+                <td class="text-sm">卡美拉</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  +1
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +30
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_27lAJc.webp"
+                    srcset="
+                      /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_27lAJc.webp 1x,
+                      /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_1XwxMi.webp 2x
+                    "
+                    alt="牵绊"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">牵绊</td>
+                <td class="text-sm">库洛武·鲁弗莱</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -1
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td class="font-nums tabular-nums text-right tracking-wider">
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+              </tr>
+              <tr
+                class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
+              >
+                <td class="flex justify-center">
+                  <img
+                    src="/_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_19DMAb.webp"
+                    srcset="
+                      /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_19DMAb.webp 1x,
+                      /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_10OJDh.webp 2x
+                    "
+                    alt="英雄"
+                    data-astro-cid-zennbdu3="true"
+                    loading="lazy"
+                    decoding="async"
+                    width="48"
+                    height="48"
+                    class="thumb"
+                  />
+                </td>
+                <td class="text-xl font-medium">英雄</td>
+                <td class="text-sm">维洛妮卡</td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +1
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  -2
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                >
+                  -20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+                <td
+                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                >
+                  +20
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </main>
+      </main>
+    </div>
+  </body>
+</html>
+"
+`;

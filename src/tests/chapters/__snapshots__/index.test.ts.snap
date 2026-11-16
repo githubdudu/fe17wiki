@@ -21,7 +21,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
       name="description"
       content="《火焰纹章结合》全部章节流程：主线序章到第26章，外传与神龙之章、邪龙之章 DLC 在哪一章解锁，以及每一章加入的角色和纹章士。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.UvXfAfTN.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.B-jfUCry.css" />
     <style>
       .timeline-dot[data-astro-cid-mloacws5]:before {
         content: "";
@@ -104,6 +104,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
         ><a href="/classes" data-astro-cid-entc4gyn>兵种</a
         ><a href="/skills" data-astro-cid-entc4gyn>特技</a
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
+        ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a
         ><a href="/chapters" aria-current="page" data-astro-cid-entc4gyn
           >章节流程</a

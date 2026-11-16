@@ -21,7 +21,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
       name="description"
       content="纹章士系统是火焰纹章 Engage独具创新的特色。玩家可以通过戒指召唤历代火焰纹章系列作品中的经典角色。每位纹章士都有独特技能、武器和战斗风格。甚至还可以与其结合，使用更强大的能力和必杀技。玩家可以自由搭配纹章士和角色，这个系统给这一作带来超高的可玩性。。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.UvXfAfTN.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.B-jfUCry.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -45,6 +45,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
         ><a href="/skills" data-astro-cid-entc4gyn>特技</a
         ><a href="/emblems" aria-current="page" data-astro-cid-entc4gyn
           >纹章士</a
+        ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a>
       </nav>

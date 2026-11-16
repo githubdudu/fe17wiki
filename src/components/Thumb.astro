@@ -14,7 +14,7 @@ interface Props {
 const { src, alt, size } = Astro.props;
 
 const images = import.meta.glob<{ default: ImageMetadata }>(
-  "/src/assets/**/*.webp",
+  "/src/assets/**/*.{webp,png}",
   {
     eager: true,
   },

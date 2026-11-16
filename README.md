@@ -36,19 +36,20 @@ the target folder should be src/data
 [x] Classes list
   [] Mobile layout
 [x] Skills list
+  [] grid layout
 [x] Emblems list
 [] Chapters list
   [] Add Master Seal info to the Chapters
   [] Add Chapter list on Chapter pages
   [] Add individual Chapter pages
-[x] Chapters timeline
+  [x] Chapters timeline
+[x] Add engrave page
 [] Tools
   [x] Team builder
 
 [] Remove non-english comments
   
 [x] Add meta data for all pages
-[] Add engrave page
 
 ## Map to Master 大师证
 第六章外传：秘密地旅行商人，地图下方靠右边宝箱可获取

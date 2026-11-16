@@ -53,4 +53,14 @@ const chapters = defineCollection({
   )
 })
 
-export const collections = { characters, skills, classes, emblems, chapters };
+const engraves = defineCollection({
+  loader: file('src/data/engraves.csv',
+    {
+      parser: (text) =>
+        parse<Record<string, string>>(text, { columns: true, bom: true, skip_empty_lines: true })
+          .map((r, i) => ({ ...r, order: i })),
+    }
+  )
+})
+
+export const collections = { characters, skills, classes, emblems, chapters, engraves };

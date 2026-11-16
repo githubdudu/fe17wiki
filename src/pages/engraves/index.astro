@@ -1,0 +1,151 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NavLayout from "../../components/NavLayout.astro";
+import Thumb from "../../components/Thumb.astro";
+import InfoTip from "../../components/InfoTip.astro";
+
+import { getCollection } from "astro:content";
+
+
+const engraves = (await getCollection("engraves")).sort(
+  (a, b) => a.data["序号"] - b.data["序号"],
+);
+
+const positiveSign = (val: number) => {
+  if (val > 0) return "text-kind-character"; // blue
+  if (val < 0) return "text-kind-emblem"; // red
+  return "";
+};
+
+const negtiveSign = (val: number) => {
+  return positiveSign(-val);
+};
+---
+
+<BaseLayout
+  title="纹章刻印"
+  description="纹章刻印系统是火焰纹章Engage中的武器强化机制。玩家可以通过纹章士为武器添加专属刻印，改变武器的威力、重量、命中率、必杀率、回避率等属性。如何根据角色特点选择合适的刻印，成为武器培养与战术搭配中的一环。"
+>
+  <NavLayout>
+    <h1 class="text-2xl font-medium my-4">纹章刻印</h1>
+    <main>
+      <table class="w-full table-fixed">
+        <colgroup>
+          <col class="w-16" />
+          <col class="w-24" />
+          <col class="w-32" />
+          <col span="6" class="w-16" />
+        </colgroup>
+        <thead class="bg-brand-lightblue text-base">
+          <tr class="[&>th]:py-2 [&>th]:px-3 [&>th]:border [&>th]:border-brand-border">
+            <th>图标</th>
+            <th>
+              刻印名称
+              <InfoTip id="engrave-name" label="刻印名称">
+                <p>刻印的名称来自于纹章士的称号。比如初始纹章士。</p>
+              </InfoTip>
+            </th>
+            <th>所属纹章士
+              <InfoTip id="engrave-owner" label="所属纹章士">
+                <p>刻印所属的纹章士。只有相应的纹章士在场时，才能添加刻印。刻印生效无须该纹章士在场。</p>
+              </InfoTip>
+            </th>
+            <th>威力
+              <InfoTip id="engrave-power" label="威力">
+                <p>刻印对武器威力的加成或减弱。越大越好。武器的威力决定了其攻击力。比如，物理攻击力 = 人物力量 + 武器威力 * 伤害系数 + 特效修正。</p>
+              </InfoTip>
+            </th>
+            <th>重量
+              <InfoTip id="engrave-weight" label="重量">
+                <p>刻印对武器重量的加成或减弱。越小越好。武器的重量超出人物的体格时，速度会下降。攻击速度 = 人物速度 + 特技修正 - （装备的武器重量 - 人物体格)（最小值为0）</p>
+              </InfoTip>
+            </th>
+            <th>命中
+              <InfoTip id="engrave-hit" label="命中">
+                <p>刻印对武器命中率的加成或减弱。越大越好。</p>
+              </InfoTip>
+            </th>
+            <th>必杀
+              <InfoTip id="engrave-crit" label="必杀">
+                <p>刻印对武器必杀率的加成或减弱。越大越好。</p>
+              </InfoTip>
+            </th>
+            <th>回避
+              <InfoTip id="engrave-evade" label="回避">
+                <p>刻印对武器回避率的加成或减弱。越大越好。</p>
+              </InfoTip>
+            </th>
+            <th>必避
+              <InfoTip id="engrave-avoid" label="必避">
+                <p>刻印对武器必避率的加成或减弱。越大越好。</p>
+              </InfoTip>
+            </th>
+          </tr>
+        </thead>
+        <tbody class="text-xl">
+          {engraves.map((engrave) => (
+            <tr class="[&>td]:py-2 [&>td]:px-3 [&>td]:border [&>td]:border-brand-border hover:bg-brand-lightblue">
+              <td class="flex justify-center">
+                <Thumb
+                  src={engrave.data["图标"]}
+                  alt={engrave.data["刻印"]}
+                  size={48}
+                />
+              </td>
+              <td class="text-xl font-medium">{engrave.data["刻印"]}</td>
+              <td class="text-sm">{engrave.data["id"]}</td>
+              <td
+                class:list={[
+                  "font-nums tabular-nums text-right tracking-wider",
+                  positiveSign(parseInt(engrave.data["威力"])),
+                ]}
+              >
+                {engrave.data["威力"]}
+              </td>
+              <td
+                class:list={[
+                  "font-nums tabular-nums text-right tracking-wider",
+                  negtiveSign(parseInt(engrave.data["重量"])),
+                ]}
+              >
+                {engrave.data["重量"]}
+              </td>
+              <td
+                class:list={[
+                  "font-nums tabular-nums text-right tracking-wider",
+                  positiveSign(parseInt(engrave.data["命中"])),
+                ]}
+              >
+                {engrave.data["命中"]}
+              </td>
+              <td
+                class:list={[
+                  "font-nums tabular-nums text-right tracking-wider",
+                  positiveSign(parseInt(engrave.data["必杀"])),
+                ]}
+              >
+                {engrave.data["必杀"]}
+              </td>
+              <td
+                class:list={[
+                  "font-nums tabular-nums text-right tracking-wider",
+                  positiveSign(parseInt(engrave.data["回避"])),
+                ]}
+              >
+                {engrave.data["回避"]}
+              </td>
+              <td
+                class:list={[
+                  "font-nums tabular-nums text-right tracking-wider",
+                  positiveSign(parseInt(engrave.data["必避"])),
+                ]}
+              >
+                {engrave.data["必避"]}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </main>
+  </NavLayout>
+</BaseLayout>
