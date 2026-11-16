@@ -21,7 +21,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
       name="description"
       content="《火焰纹章结合》全部章节流程：主线序章到第26章，外传与神龙之章、邪龙之章 DLC 在哪一章解锁，以及每一章加入的角色和纹章士。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.B-jfUCry.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.Bveu4gPw.css" />
     <style>
       .timeline-dot[data-astro-cid-mloacws5]:before {
         content: "";
@@ -105,10 +105,9 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
         ><a href="/skills" data-astro-cid-entc4gyn>特技</a
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
-        ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a
         ><a href="/chapters" aria-current="page" data-astro-cid-entc4gyn
           >章节流程</a
-        >
+        ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
         <div class="chapters">
@@ -466,7 +465,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                             data-astro-cid-mloacws5
                           >
                             <div class="font-bold" data-astro-cid-mloacws5>
-                              邪龙之章1
+                              邪龙之章1<span
+                                class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                >DLC</span
+                              >
                             </div>
                             <div data-astro-cid-mloacws5>异国双龙</div>
                           </div>
@@ -507,7 +509,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                             data-astro-cid-mloacws5
                           >
                             <div class="font-bold" data-astro-cid-mloacws5>
-                              邪龙之章2
+                              邪龙之章2<span
+                                class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                >DLC</span
+                              >
                             </div>
                             <div data-astro-cid-mloacws5>动荡不安的花城</div>
                           </div>
@@ -548,7 +553,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                             data-astro-cid-mloacws5
                           >
                             <div class="font-bold" data-astro-cid-mloacws5>
-                              邪龙之章3
+                              邪龙之章3<span
+                                class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                >DLC</span
+                              >
                             </div>
                             <div data-astro-cid-mloacws5>士兵们的作战之道</div>
                           </div>
@@ -589,7 +597,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                             data-astro-cid-mloacws5
                           >
                             <div class="font-bold" data-astro-cid-mloacws5>
-                              邪龙之章4
+                              邪龙之章4<span
+                                class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                >DLC</span
+                              >
                             </div>
                             <div data-astro-cid-mloacws5>王者之战</div>
                           </div>
@@ -630,7 +641,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                             data-astro-cid-mloacws5
                           >
                             <div class="font-bold" data-astro-cid-mloacws5>
-                              邪龙之章5
+                              邪龙之章5<span
+                                class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                >DLC</span
+                              >
                             </div>
                             <div data-astro-cid-mloacws5>邪龙继承者</div>
                           </div>
@@ -671,7 +685,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                             data-astro-cid-mloacws5
                           >
                             <div class="font-bold" data-astro-cid-mloacws5>
-                              邪龙之章6
+                              邪龙之章6<span
+                                class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                >DLC</span
+                              >
                             </div>
                             <div data-astro-cid-mloacws5>七手镯</div>
                           </div>
@@ -763,7 +780,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                             data-astro-cid-mloacws5
                           >
                             <div class="font-bold" data-astro-cid-mloacws5>
-                              神龙之章
+                              神龙之章<span
+                                class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                >DLC</span
+                              >
                             </div>
                             <div data-astro-cid-mloacws5>先祖神龙</div>
                           </div>
@@ -808,7 +828,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       class="font-bold"
                                       data-astro-cid-mloacws5
                                     >
-                                      神龙之章
+                                      神龙之章<span
+                                        class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                        >DLC</span
+                                      >
                                     </div>
                                     <div data-astro-cid-mloacws5>热血猛将</div>
                                   </div>
@@ -857,7 +880,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       class="font-bold"
                                       data-astro-cid-mloacws5
                                     >
-                                      神龙之章
+                                      神龙之章<span
+                                        class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                        >DLC</span
+                                      >
                                     </div>
                                     <div data-astro-cid-mloacws5>苍色参谋</div>
                                   </div>
@@ -906,7 +932,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       class="font-bold"
                                       data-astro-cid-mloacws5
                                     >
-                                      神龙之章
+                                      神龙之章<span
+                                        class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                        >DLC</span
+                                      >
                                     </div>
                                     <div data-astro-cid-mloacws5>黑暗妖艳</div>
                                   </div>
@@ -955,7 +984,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       class="font-bold"
                                       data-astro-cid-mloacws5
                                     >
-                                      神龙之章
+                                      神龙之章<span
+                                        class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                        >DLC</span
+                                      >
                                     </div>
                                     <div data-astro-cid-mloacws5>圣王</div>
                                   </div>
@@ -1004,7 +1036,10 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       class="font-bold"
                                       data-astro-cid-mloacws5
                                     >
-                                      神龙之章
+                                      神龙之章<span
+                                        class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                                        >DLC</span
+                                      >
                                     </div>
                                     <div data-astro-cid-mloacws5>年幼皇女</div>
                                   </div>

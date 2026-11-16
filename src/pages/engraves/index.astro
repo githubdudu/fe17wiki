@@ -3,9 +3,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import NavLayout from "../../components/NavLayout.astro";
 import Thumb from "../../components/Thumb.astro";
 import InfoTip from "../../components/InfoTip.astro";
+import DLCTag from "../../components/DLCTag.astro";
 
 import { getCollection } from "astro:content";
-
 
 const engraves = (await getCollection("engraves")).sort(
   (a, b) => a.data["序号"] - b.data["序号"],
@@ -45,37 +45,53 @@ const negtiveSign = (val: number) => {
                 <p>刻印的名称来自于纹章士的称号。比如初始纹章士。</p>
               </InfoTip>
             </th>
-            <th>所属纹章士
+            <th>
+              所属纹章士
               <InfoTip id="engrave-owner" label="所属纹章士">
-                <p>刻印所属的纹章士。只有相应的纹章士在场时，才能添加刻印。刻印生效无须该纹章士在场。</p>
+                <p>
+                  刻印所属的纹章士。只有相应的纹章士在场时，才能添加刻印。刻印生效无须该纹章士在场。
+                </p>
               </InfoTip>
             </th>
-            <th>威力
+            <th>
+              威力
               <InfoTip id="engrave-power" label="威力">
-                <p>刻印对武器威力的加成或减弱。越大越好。武器的威力决定了其攻击力。比如，物理攻击力 = 人物力量 + 武器威力 * 伤害系数 + 特效修正。</p>
+                <p>
+                  刻印对武器威力的加成或减弱。越大越好。武器的威力决定了其攻击力。比如，物理攻击力
+                  = 人物力量 + 武器威力 * 伤害系数 + 特效修正。
+                </p>
               </InfoTip>
             </th>
-            <th>重量
+            <th>
+              重量
               <InfoTip id="engrave-weight" label="重量">
-                <p>刻印对武器重量的加成或减弱。越小越好。武器的重量超出人物的体格时，速度会下降。攻击速度 = 人物速度 + 特技修正 - （装备的武器重量 - 人物体格)（最小值为0）</p>
+                <p>
+                  刻印对武器重量的加成或减弱。越小越好。武器的重量超出人物的体格时，速度会下降。攻击速度
+                  = 人物速度 + 特技修正 - （装备的武器重量 -
+                  人物体格)（最小值为0）
+                </p>
               </InfoTip>
             </th>
-            <th>命中
+            <th>
+              命中
               <InfoTip id="engrave-hit" label="命中">
                 <p>刻印对武器命中率的加成或减弱。越大越好。</p>
               </InfoTip>
             </th>
-            <th>必杀
+            <th>
+              必杀
               <InfoTip id="engrave-crit" label="必杀">
                 <p>刻印对武器必杀率的加成或减弱。越大越好。</p>
               </InfoTip>
             </th>
-            <th>回避
+            <th>
+              回避
               <InfoTip id="engrave-evade" label="回避">
                 <p>刻印对武器回避率的加成或减弱。越大越好。</p>
               </InfoTip>
             </th>
-            <th>必避
+            <th>
+              必避
               <InfoTip id="engrave-avoid" label="必避">
                 <p>刻印对武器必避率的加成或减弱。越大越好。</p>
               </InfoTip>
@@ -92,7 +108,10 @@ const negtiveSign = (val: number) => {
                   size={48}
                 />
               </td>
-              <td class="text-xl font-medium">{engrave.data["刻印"]}</td>
+              <td class="text-xl font-medium">
+                {engrave.data["刻印"]}
+                {engrave.data["分类"] === "DLC" && <DLCTag />}
+              </td>
               <td class="text-sm">{engrave.data["id"]}</td>
               <td
                 class:list={[

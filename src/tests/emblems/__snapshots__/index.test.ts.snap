@@ -21,7 +21,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
       name="description"
       content="纹章士系统是火焰纹章 Engage独具创新的特色。玩家可以通过戒指召唤历代火焰纹章系列作品中的经典角色。每位纹章士都有独特技能、武器和战斗风格。甚至还可以与其结合，使用更强大的能力和必杀技。玩家可以自由搭配纹章士和角色，这个系统给这一作带来超高的可玩性。。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.B-jfUCry.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.Bveu4gPw.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -46,8 +46,8 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
         ><a href="/emblems" aria-current="page" data-astro-cid-entc4gyn
           >纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
-        ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a
-        ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a>
+        ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
         <h1 class="my-4 text-2xl font-medium">
@@ -964,7 +964,12 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">艾黛尔贾特/帝弥托利/库罗德</h2>
+                <h2 class="text-xl font-medium">
+                  艾黛尔贾特/帝弥托利/库罗德<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -1033,7 +1038,12 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">琪姬</h2>
+                <h2 class="text-xl font-medium">
+                  琪姬<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -1100,7 +1110,12 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">海克托尔</h2>
+                <h2 class="text-xl font-medium">
+                  海克托尔<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -1167,7 +1182,12 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">塞涅里欧</h2>
+                <h2 class="text-xl font-medium">
+                  塞涅里欧<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -1234,7 +1254,12 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">卡美拉</h2>
+                <h2 class="text-xl font-medium">
+                  卡美拉<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -1301,7 +1326,12 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">库洛武/鲁弗莱</h2>
+                <h2 class="text-xl font-medium">
+                  库洛武/鲁弗莱<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -1369,7 +1399,12 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">维洛妮卡</h2>
+                <h2 class="text-xl font-medium">
+                  维洛妮卡<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >

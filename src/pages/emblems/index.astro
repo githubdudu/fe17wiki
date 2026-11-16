@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import NavLayout from "../../components/NavLayout.astro";
 import Thumb from "../../components/Thumb.astro";
+import DLCTag from "../../components/DLCTag.astro";
 
 const emblems = (await getCollection("emblems")).sort(
   (a, b) => a.data.order - b.data.order,
@@ -42,7 +43,10 @@ const portraitsOf = (names: string) =>
                 ))}
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">{d["纹章士"]}</h2>
+                <h2 class="text-xl font-medium">
+                  {d["纹章士"]}
+                  {d["序号"] >= 14 && <DLCTag />}
+                </h2>
                 <p class="flex-2 flex flex-col justify-center text-xs text-brand-gray">
                   {d["登场作品"]}
                 </p>

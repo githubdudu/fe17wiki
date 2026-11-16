@@ -21,7 +21,7 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
       name="description"
       content="纹章刻印系统是火焰纹章Engage中的武器强化机制。玩家可以通过纹章士为武器添加专属刻印，改变武器的威力、重量、命中率、必杀率、回避率等属性。如何根据角色特点选择合适的刻印，成为武器培养与战术搭配中的一环。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.B-jfUCry.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.Bveu4gPw.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -45,8 +45,8 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
         ><a href="/skills" data-astro-cid-entc4gyn>特技</a
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" aria-current="page" data-astro-cid-entc4gyn>刻印</a
-        ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a
-        ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a>
+        ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
         <h1 class="text-2xl font-medium my-4">纹章刻印</h1>
@@ -868,7 +868,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     class="thumb"
                   />
                 </td>
-                <td class="text-xl font-medium">三鼎</td>
+                <td class="text-xl font-medium">
+                  三鼎<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </td>
                 <td class="text-sm">艾黛尔贾特·帝弥托利·库罗德</td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
@@ -918,7 +923,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     class="thumb"
                   />
                 </td>
-                <td class="text-xl font-medium">龙姬</td>
+                <td class="text-xl font-medium">
+                  龙姬<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </td>
                 <td class="text-sm">琪姬</td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
@@ -964,7 +974,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     class="thumb"
                   />
                 </td>
-                <td class="text-xl font-medium">天雷</td>
+                <td class="text-xl font-medium">
+                  天雷<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </td>
                 <td class="text-sm">海克托尔</td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
@@ -1012,7 +1027,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     class="thumb"
                   />
                 </td>
-                <td class="text-xl font-medium">贤风</td>
+                <td class="text-xl font-medium">
+                  贤风<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </td>
                 <td class="text-sm">塞涅里欧</td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
@@ -1058,7 +1078,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     class="thumb"
                   />
                 </td>
-                <td class="text-xl font-medium">暗夜</td>
+                <td class="text-xl font-medium">
+                  暗夜<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </td>
                 <td class="text-sm">卡美拉</td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
@@ -1108,7 +1133,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     class="thumb"
                   />
                 </td>
-                <td class="text-xl font-medium">牵绊</td>
+                <td class="text-xl font-medium">
+                  牵绊<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </td>
                 <td class="text-sm">库洛武·鲁弗莱</td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
@@ -1156,7 +1186,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     class="thumb"
                   />
                 </td>
-                <td class="text-xl font-medium">英雄</td>
+                <td class="text-xl font-medium">
+                  英雄<span
+                    class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
+                    >DLC</span
+                  >
+                </td>
                 <td class="text-sm">维洛妮卡</td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"

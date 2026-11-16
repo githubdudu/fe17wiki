@@ -3,6 +3,7 @@
  * A chapter in the chronological timeline.
  * Represents a chapter or a chapter or a chapter and its side branches in the timeline.
  */
+import DLCTag from "./DLCTag.astro";
 
 export interface Node {
   id: string;
@@ -49,7 +50,11 @@ const dlc = node.type === "divine" || node.type === "xenologue";
         },
       ]}
     >
-      <div class="font-bold">{node.name}</div>
+      <div class="font-bold">
+        {node.name}
+        {dlc && <DLCTag />}
+      </div>
+
       <div>{node.title}</div>
     </div>
   </div>

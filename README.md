@@ -38,12 +38,15 @@ the target folder should be src/data
 [x] Skills list
   [] grid layout
 [x] Emblems list
+  [x] DLC tag
 [] Chapters list
   [] Add Master Seal info to the Chapters
   [] Add Chapter list on Chapter pages
   [] Add individual Chapter pages
   [x] Chapters timeline
+  [x] DLC tag
 [x] Add engrave page
+  [x] DLC tag
 [] Tools
   [x] Team builder
 
