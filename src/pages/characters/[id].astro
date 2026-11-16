@@ -5,17 +5,39 @@ import NavLayout from "../../components/NavLayout.astro";
 
 export async function getStaticPaths() {
   const characters = await getCollection("characters");
-  return characters.map((c) => ({ params: { id: c.id }, props: { character: c } }));
+  return characters.map((c) => ({
+    params: { id: c.id },
+    props: { character: c },
+  }));
 }
 
 const { character } = Astro.props;
 const { id, ...fields } = character.data;
+const descriptionMaker = (fields: Record<string, unknown>) => {
+  const keys = [
+    "角色名称_简中",
+    "角色名称_英文",
+    "分组",
+    "所属势力",
+    "初始职业",
+    "加入章节",
+    "加入条件",
+    "个人特技",
+    "初始武器资质",
+  ];
+  return keys.map((key) => `${String(fields[key])}`).join("，");
+};
 ---
 
-<BaseLayout>
+<BaseLayout
+  title={`角色详情-${fields["角色名称_简中"]}-${fields["角色名称_英文"]}`}
+  description={`《火焰纹章结合》角色详情，${descriptionMaker(fields)}`}
+>
   <NavLayout>
     <div slot="sidebar">Sidebar</div>
-    <h1>{fields["角色名称_简中"]} {fields["角色名称_英文"]}</h1>
+    <h1>
+      {fields["角色名称_简中"]} {fields["角色名称_英文"]}
+    </h1>
     <table>
       <tbody>
         {Object.entries(fields).map(([key, value]) => (

@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`built characters page snapshots > matches the full HTML snapshot for characters page 1`] = `
-"<!DOCTYPE html>
+"<!DOCTYPE html><!-- a detailed description of the characters in the game -->
 <html lang="zh-CN" data-astro-cid-z4jru4n3>
   <head>
     <meta charset="utf-8" />
@@ -16,8 +16,12 @@ exports[`built characters page snapshots > matches the full HTML snapshot for ch
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
     />
-    <title>火焰纹章结合 Engage Wiki</title>
-    <link rel="stylesheet" href="/_astro/NavLayout.2QCpPIjh.css" />
+    <title>角色列表 - 火焰纹章结合 Engage Wiki</title>
+    <meta
+      name="description"
+      content="《火焰纹章：Engage》本篇共有 36 名可操作角色（包括外传招募角色），DLC《邪龙之章》新增 5 名角色。角色采用二次元风格，立绘精致，每个角色均有个人特技，每个角色均可自由转职。这次的结合给大家带来了四个不同国家的公主和王子们。"
+    />
+    <link rel="stylesheet" href="/_astro/NavLayout.UvXfAfTN.css" />
     <link rel="stylesheet" href="/_astro/index.DGR5Hbf1.css" />
     <style>
       .weapons[data-astro-cid-ngxrrfe2] {

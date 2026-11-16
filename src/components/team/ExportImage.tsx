@@ -48,7 +48,7 @@ export function ExportImage({
         <img
           className="mx-auto block max-h-[60vh] max-w-full border border-brand-border"
           src={image}
-          alt="火焰文章结合阵容搭配图片预览"
+          alt="火焰纹章结合阵容搭配图片预览"
         />
         <div
           className="flex flex-wrap gap-2 m-2 text-brand-blue text-xs [&_:is(button,a)]:cursor-pointer [&_:is(button,a):hover:not(:disabled)]:underline [&_button:disabled]:cursor-not-allowed [&_button:disabled]:text-brand-gray/50 "

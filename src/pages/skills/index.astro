@@ -34,7 +34,10 @@ const TYPE_TIPS: Record<string, string[]> = {
 };
 ---
 
-<BaseLayout>
+<BaseLayout
+  title="特技列表"
+  description="火焰纹章 Engage 中的特技系统概览，包含个人特技、兵种特技、纹章士同步特技、继承特技、结合特技及结合指令技等分类。《火焰纹章 Engage》的技能系统强调技能继承与自由搭配。除了角色自身和职业所提供的固有技能外，玩家还可以通过纹章士羁绊解锁各种特殊能力，并消耗 SP 将其永久继承。不同纹章士提供的技能涵盖属性强化、攻击、防御和机动性等多个方面。"
+>
   <NavLayout>
     <h1 class="text-2xl font-medium my-4">特技</h1>
 
@@ -42,59 +45,53 @@ const TYPE_TIPS: Record<string, string[]> = {
       class="flex flex-wrap gap-2 mb-4 text-brand-blue text-xs"
       aria-label="特技类型"
     >
-      {
-        groups.map(([type, list], i) => (
-          <a
-            href={`#type-${i}`}
-            class=" focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
-          >
-            {type}
-          </a>
-        ))
-      }
+      {groups.map(([type, list], i) => (
+        <a
+          href={`#type-${i}`}
+          class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
+        >
+          {type}
+        </a>
+      ))}
     </nav>
 
-    {
-      groups.map(([type, list], i) => (
-        <section class="mb-6 scroll-mt-4" id={`type-${i}`}>
-          <h2 class="py-2 px-3 font-bold border border-brand-border bg-brand-lightblue text-lg">
-            {type}
-            <span class="ml-2 font-medium text-black/70">
-              共{list.length}个
-            </span>
-            {TYPE_TIPS[type] && (
-              <InfoTip id={`info-type-${i}`} label={type}>
-                {TYPE_TIPS[type].map((t) => (
-                  <p>{t}</p>
-                ))}
-              </InfoTip>
-            )}
-          </h2>
-          <ul>
-            {list.map((s) => {
-              const d = s.data;
-              const tags = [d["纹章士"], d["角色要求"], d["兵种要求"]].filter(
-                Boolean,
-              );
-              return (
-                <li class="py-2 px-3 border border-brand-border hover:bg-brand-hover">
-                  <SkillSummary skill={s}>
-                    {tags.length > 0 && (
-                      <p class="tags flex flex-wrap justify-end gap-1 max-w-[40%]">
-                        {tags.map((t) => (
-                          <span class="px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs">
-                            {t}
-                          </span>
-                        ))}
-                      </p>
-                    )}
-                  </SkillSummary>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      ))
-    }
+    {groups.map(([type, list], i) => (
+      <section class="mb-6 scroll-mt-4" id={`type-${i}`}>
+        <h2 class="py-2 px-3 font-bold border border-brand-border bg-brand-lightblue text-lg">
+          {type}
+          <span class="ml-2 font-medium text-black/70">共{list.length}个</span>
+          {TYPE_TIPS[type] && (
+            <InfoTip id={`info-type-${i}`} label={type}>
+              {TYPE_TIPS[type].map((t) => (
+                <p>{t}</p>
+              ))}
+            </InfoTip>
+          )}
+        </h2>
+        <ul>
+          {list.map((s) => {
+            const d = s.data;
+            const tags = [d["纹章士"], d["角色要求"], d["兵种要求"]].filter(
+              Boolean,
+            );
+            return (
+              <li class="py-2 px-3 border border-brand-border hover:bg-brand-hover">
+                <SkillSummary skill={s}>
+                  {tags.length > 0 && (
+                    <p class="tags flex flex-wrap justify-end gap-1 max-w-[40%]">
+                      {tags.map((t) => (
+                        <span class="px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs">
+                          {t}
+                        </span>
+                      ))}
+                    </p>
+                  )}
+                </SkillSummary>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
   </NavLayout>
 </BaseLayout>

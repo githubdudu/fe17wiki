@@ -43,11 +43,14 @@ const classes = [
 const emblems = (await getCollection("emblems")).sort(byOrder).map((e) => ({
   name: e.data["纹章士"],
   img: url(`src/assets/emblems/${e.data["纹章士"].split("/")[0]}.webp`),
-  group: e.data["章节id"].includes("ch") ? "本篇纹章士" : "DLC纹章士"
+  group: e.data["章节id"].includes("ch") ? "本篇纹章士" : "DLC纹章士",
 }));
 ---
 
-<BaseLayout>
+<BaseLayout
+  title="组队规划"
+  description="火焰纹章 Engage 中的组队规划工具，玩家可以自由搭配角色、兵种和纹章士，制定最优的队伍配置。该工具支持组合方案的保存与加载，方便玩家分享和管理队伍方案。"
+>
   <NavLayout>
     <TeamPlanner
       client:only="react"

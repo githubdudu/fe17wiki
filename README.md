@@ -2,7 +2,8 @@
 
 Build with Astro and Tailwind CSS.
 
-## 重新生成数据
+## Data source
+### Data from xlsx file
 
 数据源是《火焰之纹章 Engage》在线数据表 xlsx（约 100 MB，不进仓库）。xlsx 更新后运行：
 
@@ -23,7 +24,31 @@ the target folder should be src/data
 4. Add index column if not present
 5. Some rows served as group names or types. Delete these rows and add columns to indicate the group or type.
 
-# Plan
+# Progress
+[x] Home page
+  [x] Characters
+  [] Classes
+  [] Emblems
+  [] Chapters
+[x] Character list
+  [] Add name trivial information
+  [] Mobile layout
+[x] Classes list
+  [] Mobile layout
+[x] Skills list
+[x] Emblems list
+[] Chapters list
+  [] Add Master Seal info to the Chapters
+  [] Add Chapter list on Chapter pages
+  [] Add individual Chapter pages
+[x] Chapters timeline
+[] Tools
+  [x] Team builder
+
+[] Remove non-english comments
+  
+[x] Add meta data for all pages
+[] Add engrave page
 
 ## Map to Master 大师证
 第六章外传：秘密地旅行商人，地图下方靠右边宝箱可获取
@@ -40,3 +65,12 @@ the target folder should be src/data
 第十七章击败敌方最终BOSS可掉落获取
 第十七章结束后，道具店可无限购买
 第四弹DLC邪龙之章通关奖励（×1）
+
+## Name trivial information
+The names of many characters in Engage can be sorted into themes, largely organized based on nationality. Many of the words used for character names are French in origin, as with the names of many unique weapons. Many of these names' meanings are more apparent in Japanese than in other languages.[clarification needed]
+Characters from Firene have names derived from fashion brands, such as Celine and Louis Vuitton.
+Characters from Brodia have names derived from gemstones, such as diamonds and sapphires. Alcryst's name derives from crystal, a structure that is often used synonymously.
+Characters from Elusia have names derived from flowering plants, such as marigolds and lindens.
+Characters from Solm have names derived from Italian dessert dishes, such as tiramisu and affogato.
+The Four Hounds' names are derived from colors, such as sepia and mauve.
+Characters associated with dragons have names derived from words associated with light and darkness, such as lumiere and sombre.

@@ -32,7 +32,7 @@ const FIELDS = [
 const fields = FIELDS.map((k) => [k, d[k] || "--"]);
 ---
 
-<BaseLayout>
+<BaseLayout title=`特技: ${d["特技名称"]}` description={d["详细效果说明"]}>
   <NavLayout>
     <p class="my-4 text-sm">
       <a
@@ -51,54 +51,44 @@ const fields = FIELDS.map((k) => [k, d[k] || "--"]);
       </div>
     </header>
 
-    <p
-      class="desc my-4 px-4 py-4 border-l-4 border-brand-orange text-brand-black bg-brand-bg text-xl"
-    >
+    <p class="desc my-4 px-4 py-4 border-l-4 border-brand-orange text-brand-black bg-brand-bg text-xl">
       {d["详细效果说明"]}
     </p>
 
-    {
-      d["战斗类型加成"] && (
-        <section class="my-4">
-          <h2 class="mb-1.5 font-bold text-brand-gray text-lg">战斗类型加成</h2>
-          <p class="text-base whitespace-pre-line">
-            {d["战斗类型加成"]}
-          </p>
-        </section>
-      )
-    }
+    {d["战斗类型加成"] && (
+      <section class="my-4">
+        <h2 class="mb-1.5 font-bold text-brand-gray text-lg">战斗类型加成</h2>
+        <p class="text-base whitespace-pre-line">{d["战斗类型加成"]}</p>
+      </section>
+    )}
 
-    {
-      owner && (
-        <section class="my-4 ">
-          <h2 class="mb-1.5 font-bold text-brand-gray text-lg">
-            拥有此特技的角色
-          </h2>
-          <a
-            class="owner inline-flex items-center gap-2 font-bold text-brand-blue text-base focus-visible:outline-brand-orange focus-visible:outline-offset-4"
-            href={`/characters/${owner.id}`}
-          >
-            <Thumb src={owner.data["头像"]} alt="" size={40} />
-            <span class="hover:underline">{owner.data["角色名称_简中"]}</span>
-          </a>
-        </section>
-      )
-    }
+    {owner && (
+      <section class="my-4">
+        <h2 class="mb-1.5 font-bold text-brand-gray text-lg">
+          拥有此特技的角色
+        </h2>
+        <a
+          class="owner inline-flex items-center gap-2 font-bold text-brand-blue text-base focus-visible:outline-brand-orange focus-visible:outline-offset-4"
+          href={`/characters/${owner.id}`}
+        >
+          <Thumb src={owner.data["头像"]} alt="" size={40} />
+          <span class="hover:underline">{owner.data["角色名称_简中"]}</span>
+        </a>
+      </section>
+    )}
 
-    {
-      fields.length > 0 && (
-        <section class="my-4">
-          <h2 class="mb-1.5 font-bold text-brand-gray text-lg">特技信息</h2>
-          <dl class="my-4">
-            {fields.map(([k, v]) => (
-              <div class="grid grid-cols-[6rem_minmax(0,1fr)] gap-3 border border-brand-border py-2 px-3">
-                <dt class="text-brand-gray text-sm">{k}</dt>
-                <dd class="text-sm whitespace-pre-line">{v}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      )
-    }
+    {fields.length > 0 && (
+      <section class="my-4">
+        <h2 class="mb-1.5 font-bold text-brand-gray text-lg">特技信息</h2>
+        <dl class="my-4">
+          {fields.map(([k, v]) => (
+            <div class="grid grid-cols-[6rem_minmax(0,1fr)] gap-3 border border-brand-border py-2 px-3">
+              <dt class="text-brand-gray text-sm">{k}</dt>
+              <dd class="text-sm whitespace-pre-line">{v}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )}
   </NavLayout>
 </BaseLayout>

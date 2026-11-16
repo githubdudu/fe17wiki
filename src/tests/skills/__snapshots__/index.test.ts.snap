@@ -16,8 +16,12 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
     />
-    <title>火焰纹章结合 Engage Wiki</title>
-    <link rel="stylesheet" href="/_astro/NavLayout.2QCpPIjh.css" />
+    <title>特技列表 - 火焰纹章结合 Engage Wiki</title>
+    <meta
+      name="description"
+      content="火焰纹章 Engage 中的特技系统概览，包含个人特技、兵种特技、纹章士同步特技、继承特技、结合特技及结合指令技等分类。《火焰纹章 Engage》的技能系统强调技能继承与自由搭配。除了角色自身和职业所提供的固有技能外，玩家还可以通过纹章士羁绊解锁各种特殊能力，并消耗 SP 将其永久继承。不同纹章士提供的技能涵盖属性强化、攻击、防御和机动性等多个方面。"
+    />
+    <link rel="stylesheet" href="/_astro/NavLayout.UvXfAfTN.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;

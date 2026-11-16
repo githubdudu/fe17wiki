@@ -7,9 +7,21 @@ import WeaponRanks from "../../components/WeaponRanks.astro";
 import InfoTip from "../../components/InfoTip.astro";
 import Thumb from "../../components/Thumb.astro";
 
-const STATS = ["HP", "力量", "魔力", "技巧", "速度", "幸运", "防守", "魔防", "体格"];
+const STATS = [
+  "HP",
+  "力量",
+  "魔力",
+  "技巧",
+  "速度",
+  "幸运",
+  "防守",
+  "魔防",
+  "体格",
+];
 
-const classes = (await getCollection("classes")).sort((a, b) => a.data.order - b.data.order);
+const classes = (await getCollection("classes")).sort(
+  (a, b) => a.data.order - b.data.order,
+);
 // 分组和组的先后都来自 CSV：「分类」列 + 行序
 const groups = [...Map.groupBy(classes, (c) => c.data["分类"])];
 
@@ -20,7 +32,10 @@ const skillOf = (name: string) => skills.get(name.replace(/[【】]/g, ""));
 const COLS = 7 + STATS.length * 2;
 ---
 
-<BaseLayout>
+<BaseLayout
+  title="兵种列表"
+  description="兵种列表页面 |《火焰纹章结合》采用初级兵种与高级兵种相结合的职业系统，包含 20 种初级兵种和 27 种高级兵种，其中一些是王子公主们的专属职业。涵盖骑士、弓箭手、魔法师、飞行单位、重甲兵等多种类型。每种职业都有独特的武器、战斗定位和专属技能。玩家可以自由搭配角色和职业。"
+>
   <NavLayout>
     <div slot="sidebar">Sidebar</div>
     <h1 class="text-2xl font-medium my-4">兵种</h1>
@@ -29,19 +44,31 @@ const COLS = 7 + STATS.length * 2;
       <table>
         <thead>
           <tr>
-            <th scope="col" rowspan="2" class="who">兵种</th>
+            <th scope="col" rowspan="2" class="who">
+              兵种
+            </th>
             <th scope="col" rowspan="2" class="center">
               级别
               <InfoTip id="info-level" label="级别">
-                <p>基础：角色最初的职业。基础兵种 10 级以上时，可以用大师证转职为对应的高级兵种。</p>
-                <p>高级：由基础兵种转职得到的上级职业，兵种特技在 Lv.5 习得。</p>
-                <p>特殊：不分基础和高级的职业（如小偷、舞蹈家），兵种特技在 Lv.25 习得。</p>
+                <p>
+                  基础：角色最初的职业。基础兵种 10
+                  级以上时，可以用大师证转职为对应的高级兵种。
+                </p>
+                <p>
+                  高级：由基础兵种转职得到的上级职业，兵种特技在 Lv.5 习得。
+                </p>
+                <p>
+                  特殊：不分基础和高级的职业（如小偷、舞蹈家），兵种特技在 Lv.25
+                  习得。
+                </p>
               </InfoTip>
             </th>
             <th scope="col" rowspan="2" class="center">
               战斗类型
               <InfoTip id="info-type" label="战斗类型">
-                <p>兵种所属的类型，每种类型有各自的特性，同时决定会被哪些特效武器克制。</p>
+                <p>
+                  兵种所属的类型，每种类型有各自的特性，同时决定会被哪些特效武器克制。
+                </p>
                 <p>点击每格里的「i」查看该类型的特性。</p>
               </InfoTip>
             </th>
@@ -54,20 +81,27 @@ const COLS = 7 + STATS.length * 2;
             <th scope="col" rowspan="2">
               必要资质
               <InfoTip id="info-weapons" label="必要资质">
-                <p>转职成该兵种时必须拥有的武器资质，字母是该兵种的基础武器熟练度。</p>
+                <p>
+                  转职成该兵种时必须拥有的武器资质，字母是该兵种的基础武器熟练度。
+                </p>
                 <p>同一兵种可以用不同的武器组合转职时，每种组合各占一行。</p>
               </InfoTip>
             </th>
             <th scope="col" rowspan="2">
               兵种特技
               <InfoTip id="info-skill" label="兵种特技">
-                <p>只有非基础兵种才有。高级兵种在 Lv.5、特殊兵种在 Lv.25 习得。</p>
+                <p>
+                  只有非基础兵种才有。高级兵种在 Lv.5、特殊兵种在 Lv.25 习得。
+                </p>
               </InfoTip>
             </th>
             <th scope="colgroup" colspan={STATS.length} class="group growth">
               成长率补正
               <InfoTip id="info-growth" label="成长率补正">
-                <p>处于该兵种时，加到个人成长率上的数值（%）。实际成长率 = 个人成长率 + 兵种成长率补正。</p>
+                <p>
+                  处于该兵种时，加到个人成长率上的数值（%）。实际成长率 =
+                  个人成长率 + 兵种成长率补正。
+                </p>
               </InfoTip>
             </th>
             <th scope="colgroup" colspan={STATS.length} class="group cap">
@@ -76,60 +110,88 @@ const COLS = 7 + STATS.length * 2;
                 <p>该兵种各项能力值的基础上限。</p>
               </InfoTip>
             </th>
-            <th scope="col" rowspan="2">备注</th>
+            <th scope="col" rowspan="2">
+              备注
+            </th>
           </tr>
           <tr>
-            {STATS.map((s) => <th scope="col" class="stat growth">{s}</th>)}
-            {STATS.map((s) => <th scope="col" class="stat cap">{s}</th>)}
+            {STATS.map((s) => (
+              <th scope="col" class="stat growth">
+                {s}
+              </th>
+            ))}
+            {STATS.map((s) => (
+              <th scope="col" class="stat cap">
+                {s}
+              </th>
+            ))}
           </tr>
         </thead>
-        {
-          groups.map(([label, list]) => (
-            <tbody>
-              <tr class="section">
-                <th scope="rowgroup" colspan={COLS}>{label}</th>
-              </tr>
-              {list.map((c) => {
-                const d = c.data;
-                const skill = skillOf(d["兵种可习得特技"]);
-                return (
-                  <tr>
-                    <th scope="row" class="who" data-level={d["兵种级别"]}>
-                      <div class="who-inner">
-                        {/* 兵种图标按兵种名称存放：src/assets/classes/<兵种名称>.webp（来自 appmedia.jp） */}
-                        <Thumb src={`src/assets/classes/${d["兵种名称"]}.webp`} alt="" size={36} />
-                        <p class="name">{d["兵种名称"]}</p>
-                      </div>
-                    </th>
-                    <td class="level center" data-level={d["兵种级别"]}>{d["兵种级别"]}</td>
-                    <td class="type center">
-                      {d["战斗类型"]}
-                      <InfoTip id={`info-type-${d.order}`} label={d["战斗类型"]}>
-                        <p>{d["战斗类型说明"]}</p>
-                      </InfoTip>
+        {groups.map(([label, list]) => (
+          <tbody>
+            <tr class="section">
+              <th scope="rowgroup" colspan={COLS}>
+                {label}
+              </th>
+            </tr>
+            {list.map((c) => {
+              const d = c.data;
+              const skill = skillOf(d["兵种可习得特技"]);
+              return (
+                <tr>
+                  <th scope="row" class="who" data-level={d["兵种级别"]}>
+                    <div class="who-inner">
+                      {/* 兵种图标按兵种名称存放：src/assets/classes/<兵种名称>.webp（来自 appmedia.jp） */}
+                      <Thumb
+                        src={`src/assets/classes/${d["兵种名称"]}.webp`}
+                        alt=""
+                        size={36}
+                      />
+                      <p class="name">{d["兵种名称"]}</p>
+                    </div>
+                  </th>
+                  <td class="level center" data-level={d["兵种级别"]}>
+                    {d["兵种级别"]}
+                  </td>
+                  <td class="type center">
+                    {d["战斗类型"]}
+                    <InfoTip id={`info-type-${d.order}`} label={d["战斗类型"]}>
+                      <p>{d["战斗类型说明"]}</p>
+                    </InfoTip>
+                  </td>
+                  <td class="num center">{d["基础移动"]}</td>
+                  <td class="weapons">
+                    <WeaponRanks list={d["基础武器熟练度/必要资质"]} />
+                  </td>
+                  <td class="skill">
+                    {skill ? (
+                      <SkillSummary skill={skill} compact />
+                    ) : (
+                      <span class="none">—</span>
+                    )}
+                  </td>
+                  {STATS.map((s) => (
+                    <td
+                      class="num stat growth"
+                      title={`成长率补正·${s}：${d[`兵种成长率补正_${s}`]}%`}
+                    >
+                      {d[`兵种成长率补正_${s}`]}
                     </td>
-                    <td class="num center">{d["基础移动"]}</td>
-                    <td class="weapons">
-                      <WeaponRanks list={d["基础武器熟练度/必要资质"]} />
+                  ))}
+                  {STATS.map((s) => (
+                    <td
+                      class="num stat cap"
+                      title={`能力上限·${s}：${d[`兵种上限数值_${s}`]}`}
+                    >
+                      {d[`兵种上限数值_${s}`]}
                     </td>
-                    <td class="skill">{skill ? <SkillSummary skill={skill} compact /> : <span class="none">—</span>}</td>
-                    {STATS.map((s) => (
-                      <td class="num stat growth" title={`成长率补正·${s}：${d[`兵种成长率补正_${s}`]}%`}>
-                        {d[`兵种成长率补正_${s}`]}
-                      </td>
-                    ))}
-                    {STATS.map((s) => (
-                      <td class="num stat cap" title={`能力上限·${s}：${d[`兵种上限数值_${s}`]}`}>
-                        {d[`兵种上限数值_${s}`]}
-                      </td>
-                    ))}
-                    <td class="note">{d["备注"]}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          ))
-        }
+                  ))}
+                  <td class="note">{d["备注"]}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        ))}
       </table>
     </div>
   </NavLayout>
@@ -248,18 +310,43 @@ const COLS = 7 + STATS.length * 2;
     font-weight: 700;
     white-space: nowrap;
   }
-  td.level[data-level="基础"] { background: #f1f3f6; color: #5d6478; }
-  td.level[data-level="高级"] { background: #ece6f8; color: #57459a; }
-  td.level[data-level="特殊"] { background: #dff0ec; color: #23735c; }
+  td.level[data-level="基础"] {
+    background: #f1f3f6;
+    color: #5d6478;
+  }
+  td.level[data-level="高级"] {
+    background: #ece6f8;
+    color: #57459a;
+  }
+  td.level[data-level="特殊"] {
+    background: #dff0ec;
+    color: #23735c;
+  }
   /* 兵种列同样按级别铺底色（只换底色，名字仍用正文色） */
-  th.who[data-level="基础"] { background: #f1f3f6; }
-  th.who[data-level="高级"] { background: #ece6f8; }
-  th.who[data-level="特殊"] { background: #dff0ec; }
+  th.who[data-level="基础"] {
+    background: #f1f3f6;
+  }
+  th.who[data-level="高级"] {
+    background: #ece6f8;
+  }
+  th.who[data-level="特殊"] {
+    background: #dff0ec;
+  }
 
-  td.growth { background: #fcf6ea; }
-  td.cap { background: #eef5f1; }
-  thead th.growth { background: #f4e7cc; color: #7a5a1c; }
-  thead th.cap { background: #d9ebe1; color: #2d5e44; }
+  td.growth {
+    background: #fcf6ea;
+  }
+  td.cap {
+    background: #eef5f1;
+  }
+  thead th.growth {
+    background: #f4e7cc;
+    color: #7a5a1c;
+  }
+  thead th.cap {
+    background: #d9ebe1;
+    color: #2d5e44;
+  }
 
   tbody tr:not(.section):hover > * {
     background: #eef3fb;

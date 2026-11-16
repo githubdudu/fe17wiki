@@ -7,7 +7,11 @@ import CharacterList from "../../components/CharacterList.astro";
 const characters = await getCollection("characters");
 ---
 
-<BaseLayout>
+<!-- a detailed description of the characters in the game -->
+<BaseLayout
+  title="角色列表"
+  description="《火焰纹章：Engage》本篇共有 36 名可操作角色（包括外传招募角色），DLC《邪龙之章》新增 5 名角色。角色采用二次元风格，立绘精致，每个角色均有个人特技，每个角色均可自由转职。这次的结合给大家带来了四个不同国家的公主和王子们。"
+>
   <NavLayout>
     <div slot="sidebar">Sidebar</div>
     <CharacterList characters={characters} />
