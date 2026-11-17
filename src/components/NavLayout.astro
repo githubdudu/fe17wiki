@@ -1,5 +1,5 @@
 ---
-/** 页面骨架：顶部菜单 + 侧边栏（仅桌面）+ 主内容。侧边栏用 slot="sidebar" 传入，不传就没有侧边栏。 */
+/** Page layout: top navigation, optional desktop sidebar, and main content. Pass sidebar content through slot="sidebar"; omit the slot to hide the sidebar. */
 const path = Astro.url.pathname;
 const hasSidebar = Astro.slots.has("sidebar");
 ---
@@ -63,7 +63,7 @@ const hasSidebar = Astro.slots.has("sidebar");
 </div>
 
 <style>
-  /* 手机优先：单列。桌面布局相同，只在左边多出侧边栏。 */
+  /* Mobile-first single column; desktop adds a sidebar on the left. */
   .nav-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -73,7 +73,7 @@ const hasSidebar = Astro.slots.has("sidebar");
     grid-area: menu;
   }
 
-  /* 顶部菜单：和栏目标题栏同一套配色（深蓝底 + 珊瑚色底边） */
+  /* Top navigation uses the section title bar colors: dark blue with a coral bottom border. */
   .menu {
     display: flex;
     background: #262a3f;
@@ -118,7 +118,7 @@ const hasSidebar = Astro.slots.has("sidebar");
       display: block;
       grid-area: aside;
     }
-    /* 没有侧边栏：主内容占满两列，和菜单一样宽 */
+    /* Without a sidebar, the main content spans both columns and matches the navigation width. */
     .nav-layout.no-sidebar {
       grid-template-areas: "menu menu" "main main";
     }
@@ -127,7 +127,7 @@ const hasSidebar = Astro.slots.has("sidebar");
     }
   }
 
-  /* 页面内有勾选的 .widen 选框时（如角色清单勾选「成长率」），主内容加宽到 1320px */
+  /* Widen the main content to 1320px when a page's .widen checkbox is checked. */
   :global(.nav-layout:has(.widen:checked) > main) {
     max-width: 1320px;
   }

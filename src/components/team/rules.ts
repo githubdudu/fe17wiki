@@ -1,30 +1,32 @@
 /**
- * 队伍数据和拖放规则（纯函数，不依赖 React）：
- * accepts（能不能放）、take（从表格里拿掉）、drop（放下后的队伍）。
+ * Team data and drag-and-drop rules (pure functions, no React dependency):
+ * "accepts" checks whether an item can be dropped, "take" removes an item from the table,
+ * and "drop" returns the updated team.
  */
 
-// id 为空 = 还没拖入角色的空行；role = 手填的定位。武器暂无数据，槽位只记刻印。
+// An empty id marks a row without a character; role is a manually entered position.
+// Weapon data is not available yet, so weapon slots store only engravings.
 export type Row = { id: string; role: string; cls: string; emblems: string[]; weapons: { engrave: string }[] };
 export const EMPTY: Row = { id: "", role: "", cls: "", emblems: [], weapons: [] };
 
 export type Tab = "character" | "class" | "emblem" | "weapon" | "engrave";
-/** row = 行首把手拖整行；其余同标签页。 */
+/** row means dragging the whole row by its handle; other kinds correspond to tabs. */
 export type Kind = Tab | "row";
-/** 正在拖的东西；row 有值 = 从表格第几行拖出来的，slot = 第几个武器槽。weapon 的 value 是它带的刻印。 */
+/** The item being dragged. row is its source table row index; slot is its weapon slot index. A weapon's value is its engraving. */
 export type Drag = { kind: Kind; value: string; row?: number; slot?: number };
 /**
- * 放到哪：某一行的某一列（cell）、某个武器槽（cell = engrave + slot）、
- * 整行（没有 cell，只给拖整行排序用）、或下方标签页（= 清掉）。
+ * Drop target: a cell in a row, a weapon slot (cell = engrave + slot),
+ * a whole row (no cell, used only for row sorting), or a tab below the table (to clear the item).
  */
 export type Target = { row: number; cell?: Tab; slot?: number } | "pool";
 
-/** 这个目标接不接受这次拖动。 */
+/** Check whether this target accepts the current drag. */
 export function accepts(d: Drag, t: Target): boolean {
-  if (t === "pool") return d.row !== undefined && d.kind !== "row"; // 表格里的项拖回去清掉；删行用 ×
-  return t.cell === undefined ? d.kind === "row" : d.kind === t.cell; // 只能放进对应的那一列
+  if (t === "pool") return d.row !== undefined && d.kind !== "row"; // Drag a table item back to the pool to clear it; use × to delete a row.
+  return t.cell === undefined ? d.kind === "row" : d.kind === t.cell; // Items can only be dropped into the matching column.
 }
 
-/** 从表格里拿掉被拖的那一项（从下方拖来的不用拿）。 */
+/** Remove the dragged item from the table; items dragged from below the table need no removal. */
 export function take(rows: Row[], d: Drag): Row[] {
   if (d.row === undefined) return rows;
   const r = rows[d.row];
@@ -44,21 +46,21 @@ export function take(rows: Row[], d: Drag): Row[] {
   }
 }
 
-/** 放下后的新队伍（先经过 accepts）；违反唯一性就原样返回。 */
+/** Return the updated team after checking accepts; if a uniqueness rule is violated, return the original team. */
 export function drop(rows: Row[], d: Drag, t: Target): Row[] {
   if (t === "pool") return take(rows, d);
   const at = t.row;
 
   if (d.kind === "row") return take(rows, d).toSpliced(at, 0, rows[d.row!]);
-  // 表格里的角色 / 职业放到别的行：两行交换（对方是空的就是移过去）
+  // Dragging a character or class to another row swaps the two rows; dropping onto an empty row moves the item.
   if ((d.kind === "character" || d.kind === "class") && d.row !== undefined) {
     const f = d.kind === "character" ? "id" : "cls";
     return rows.with(d.row, { ...rows[d.row], [f]: rows[at][f] }).with(at, { ...rows[at], [f]: d.value });
   }
-  // 从下方拖来的角色：填入（或替换）这一行的角色
+  // A character dragged from below the table fills or replaces the character in this row.
   if (d.kind === "character") return rows.some((r) => r.id === d.value) ? rows : rows.with(at, { ...rows[at], id: d.value });
 
-  const base = take(rows, d); // 表格里拖来的是移动；下方拖来的不用拿
+  const base = take(rows, d); // A table item is moved; an item dragged from below the table needs no removal.
   if (d.kind === "emblem" && base.some((r) => r.emblems.includes(d.value))) return rows;
   if (d.kind === "engrave" && base.some((r) => r.weapons.some((w) => w.engrave === d.value))) return rows;
   const r = base[at];
@@ -69,7 +71,7 @@ export function drop(rows: Row[], d: Drag, t: Target): Row[] {
       return base.with(at, { ...r, emblems: [...r.emblems, d.value] });
     case "weapon":
       return base.with(at, { ...r, weapons: [...r.weapons, { engrave: d.value }] });
-    case "engrave": // accepts 保证刻印的目标是武器槽
+    case "engrave": // accepts guarantees that the target is a weapon slot.
       return base.with(at, { ...r, weapons: r.weapons.with(t.slot!, { engrave: d.value }) });
   }
 }

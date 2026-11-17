@@ -1,8 +1,9 @@
 ---
 /**
- * 特技摘要：图标 + 名称（链接到 /skills/<id>）+ 效果说明，数据全部来自 skills.csv。
- * 特技列表页和角色表的「个人特技」格共用；compact 用于表格格子（图标小、字小）。
- * 默认插槽放在最右侧，给调用方追加内容（如列表页的纹章士 / 角色要求标签）。
+ * Render a skill summary with icon, name (link to /skills/<id>), and description.
+ * 
+ * The skills page and character tables both use this component to display skill summaries.
+ * 
  */
 import type { CollectionEntry } from "astro:content";
 import Thumb from "./Thumb.astro";

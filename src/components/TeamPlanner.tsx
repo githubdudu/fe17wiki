@@ -1,13 +1,13 @@
 /**
- * 队伍培养规划：表格下方的「＋」加空行；拖动只负责填表：
- * 下方标签页里的 角色 / 职业 / 纹章士 / 武器 / 刻印 拖进对应的那一列（刻印拖进武器槽）。
- * 表格里的每一项也能拖：拖到别的行的同一列 = 移过去（角色是两行交换），拖回下方 = 清掉；
- * 行首把手拖整行 = 排序；× 删行。
- * 角色、纹章士、刻印在整队里各只能用一次（下方只列没用过的）；职业可重复。
- * 状态存 localStorage；分享链接把压缩后的队伍放在 #s= 里（见 ./team/storage.ts）。
+ * Team planner: use the "+" below the table to add an empty row; dragging is for filling the table:
+ * Drag items from the Character / Class / Emblem / Weapon / Engraving tabs into the matching column; drag engravings into weapon slots.
+ * Table items can also be dragged to the same column in another row to move them (characters swap rows), or back to the pool below to clear them.
+ * Drag the handle at the start of a row to sort it; use × to delete a row.
+ * Characters, emblems, and engravings can each be used only once per team and are hidden from the pool when used; classes can be repeated.
+ * State is saved in localStorage; shared team data is compressed into the #s= URL fragment (see ./team/storage.ts).
  *
- * 拖放用 @dnd-kit/core（鼠标、触屏长按）。本文件只管界面；其余在 ./team/：
- * rules.ts（数据和拖放规则）、dnd.tsx（dnd-kit 接线）、storage.ts（保存 / 分享链接）、exportImage.ts（导出图片）。
+ * Drag-and-drop uses @dnd-kit/core (mouse and touch with long press). This file handles the interface; supporting logic is in ./team/:
+ * rules.ts (data and drag-and-drop rules), dnd.tsx (dnd-kit wiring), storage.ts (saving and share links), exportImage.ts (image export).
  */
 import { useEffect, useRef, useState } from "react";
 import {
@@ -47,14 +47,14 @@ export default function TeamPlanner({
   const classImg = new Map(classes.map((c) => [c.name, c.img]));
   const emblemImg = new Map(emblems.map((e) => [e.name, e.img]));
   const [rows, setRows] = useState<Row[]>(() => load(new Set(byId.keys())));
-  // 拖动中：拖的是什么、指针在哪个目标上；拖整行时另记各列宽度，残影按原宽度排
+  // Track the dragged item and current target; when dragging a row, also record column widths so the overlay keeps the original layout.
   const [dnd, setDnd] = useState<{
     drag: Drag;
     over: string;
     widths?: number[];
   } | null>(null);
   const tableRef = useRef<HTMLTableElement>(null);
-  // 鼠标移动 5px 才算拖（点击照常）；触屏长按 200ms 才拖（不影响滑动页面）
+  // Start a mouse drag after 5px of movement so clicks still work; start a touch drag after a 200ms long press without interfering with scrolling.
   const sensors = useSensors(
     useSensor(MouseSensor, { activationConstraint: { distance: 5 } }),
     useSensor(TouchSensor, {
@@ -63,13 +63,13 @@ export default function TeamPlanner({
   );
 
   useEffect(() => save(rows), [rows]);
-  // 分享链接里的序号按 CSV 行序对应到 id / 名字
+  // Indices in share links correspond to ids and names in CSV row order.
   const dict: Dict = {
     chars: characters.map((c) => c.id),
     classes: classes.map((c) => c.name),
     emblems: emblems.map((e) => e.name),
   };
-  // 打开的是分享链接：解压是异步的，先显示本地保存，读完再换成链接里的队伍
+  // When opening a share link, decompress it asynchronously: show locally saved data first, then replace it with the linked team when ready.
   useEffect(() => {
     loadLink(dict).then((r) => r && setRows(r));
   }, []);
@@ -95,7 +95,7 @@ export default function TeamPlanner({
       "outline-2 -outline-offset-2 outline-dashed outline-kind-row/55 bg-kind-row/8",
     "row-drop-over": "outline-2 outline-kind-row bg-kind-row/22",
   };
-  /** 高亮提示：能放 = can-drop，指针所在 = over。 */
+  /** Highlight drop targets: can-drop means the item can be placed there; over means the pointer is over the target. */
   const hint = (t: Target) => {
     if (!dnd || !accepts(dnd.drag, t)) return "";
     const can_drop = dnd.over === zoneId(t) ? "drop-over" : "drop-can";
@@ -160,7 +160,7 @@ export default function TeamPlanner({
           hint={hint("pool")}
         />
 
-        {/* 放下后被拖的元素常会消失（离开标签页 / 换到别处），不做回弹动画 */}
+        {/* The dragged item often disappears after dropping (for example, when leaving a tab or moving elsewhere), so disable the return animation. */}
         <DragOverlay dropAnimation={null}>
           {dnd && (
             <Ghost.Provider value={true}>

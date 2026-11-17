@@ -14,7 +14,7 @@ export function ExportImage({
   onError: (msg: string) => void;
 }) {
   const previewRef = useRef<HTMLDialogElement>(null);
-  const [image, setImage] = useState(""); // png 的 data URL
+  const [image, setImage] = useState(""); // png URL
   const [copyMsg, setCopyMsg] = useState("");
   const openPreview = async () => {
     try {

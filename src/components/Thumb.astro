@@ -1,7 +1,10 @@
 ---
 /**
- * 方形缩略图（角色头像、特技图标等）：src 为 CSV 里写的图片路径，如 src/assets/characters/alear.webp；
- * 找不到图时显示同尺寸灰块。
+ * A square thumbnail component for character portraits, skill icons, etc.
+ *  
+ * Props src represents the image path relative to /src/assets.
+ * Displays a gray placeholder if the image is not found.
+ * 
  */
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
@@ -39,8 +42,9 @@ const image = images[`/${src}`]?.default;
 
 <style>
   /*
-   * max-width：容器窄时可缩小（首页网格）；flex: none：在 flex 行里不被挤压（特技列表）。
-   * 注意：放进 flex 行时，外层要设 align-items（不能是默认的 stretch），否则图会被拉伸到整行高度。
+   * max-width: 100% ensures the image can shrink when the container is narrow.
+   * flex: none prevents the image from being squeezed in a flex row.
+   * Make sure to set align-items on the flex container to avoid stretching the image.
    */
   .thumb {
     display: block;

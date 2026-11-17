@@ -21,7 +21,7 @@ export interface Node {
 interface Props {
   node: Node;
   hasNext?: boolean; //
-  main?: boolean; // 主线节点?
+  main?: boolean; // 
 }
 const { node, hasNext, main = false } = Astro.props;
 const dlc = node.type === "divine" || node.type === "xenologue";

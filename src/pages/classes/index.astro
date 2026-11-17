@@ -22,10 +22,10 @@ const STATS = [
 const classes = (await getCollection("classes")).sort(
   (a, b) => a.data.order - b.data.order,
 );
-// 分组和组的先后都来自 CSV：「分类」列 + 行序
+// Grouping and group order come from the CSV's category column and row order.
 const groups = [...Map.groupBy(classes, (c) => c.data["分类"])];
 
-// 兵种特技按名称到 skills 集合里取（CSV 里写作「【神龙气】」）
+// Look up class skills by name in the skills collection;
 const skills = new Map((await getCollection("skills")).map((s) => [s.id, s]));
 const skillOf = (name: string) => skills.get(name.replace(/[【】]/g, ""));
 
@@ -141,7 +141,7 @@ const COLS = 7 + STATS.length * 2;
                 <tr>
                   <th scope="row" class="who" data-level={d["兵种级别"]}>
                     <div class="who-inner">
-                      {/* 兵种图标按兵种名称存放：src/assets/classes/<兵种名称>.webp（来自 appmedia.jp） */}
+                      {/* Class icons are stored by class name at src/assets/classes/<class name>.webp (sourced from appmedia.jp). */}
                       <Thumb
                         src={`src/assets/classes/${d["兵种名称"]}.webp`}
                         alt=""
@@ -198,7 +198,7 @@ const COLS = 7 + STATS.length * 2;
 </BaseLayout>
 
 <style>
-  /* 表格在自己的框里上下左右滚动，表头吸顶、兵种列吸左（同角色清单） */
+  /* Keep the table scrolling in both directions, with a sticky header and sticky class column, as on the character list. */
   .table {
     overflow: auto;
     max-height: calc(100dvh - 8rem);
@@ -219,12 +219,12 @@ const COLS = 7 + STATS.length * 2;
     padding: 0.5rem 0.6rem;
     border-bottom: 1px solid #d4dde2;
     background: #fff;
-    /* 所有格子垂直居中：同一行里单行的短内容和多行的特技说明，中线对齐 */
+    /* Vertically center all cells so short single-line values align with multiline skill descriptions. */
     vertical-align: middle;
     text-align: left;
     font-weight: 400;
   }
-  /* 短值列（级别、战斗类型、移动、各项数值）水平居中，表头与内容一致；文字列保持左对齐 */
+  /* Center short-value columns (level, battle type, movement, and stats); keep text columns left-aligned. */
   .center {
     text-align: center;
   }
@@ -247,7 +247,7 @@ const COLS = 7 + STATS.length * 2;
     text-align: center;
   }
 
-  /* 分类标题行 */
+  /* Category heading row. */
   .section th {
     padding-block: 0.35rem;
     background: #e7ecf0;
@@ -301,9 +301,9 @@ const COLS = 7 + STATS.length * 2;
   }
 
   /*
-   * 级别列：整格上色，三档各一种浅色（基础最淡、高级紫、特殊青），深色字对比度足够。
-   * 成长率补正（暖米色）和能力上限（灰绿色）两组数值各铺一层底色，一眼分开两组。
-   * 这些底色都用较低的优先级，行悬停时统一变成浅蓝。
+  * Color the entire level cell using one of three light shades; keep the text dark enough for contrast.
+  * Use warm beige for growth-rate modifiers and gray-green for stat caps so the two groups are easy to distinguish.
+  * Keep these backgrounds low priority so all row backgrounds become light blue on hover.
    */
   td.level {
     font-size: 0.8rem;
@@ -322,7 +322,7 @@ const COLS = 7 + STATS.length * 2;
     background: #dff0ec;
     color: #23735c;
   }
-  /* 兵种列同样按级别铺底色（只换底色，名字仍用正文色） */
+  /* Use the level-based background on the class column too; change only the background, not the name's text color. */
   th.who[data-level="基础"] {
     background: #f1f3f6;
   }

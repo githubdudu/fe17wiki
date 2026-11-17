@@ -150,7 +150,9 @@ export function Pool({
   );
 }
 
-/** 下方标签页里的一组可拖项；没有内容时不渲染。 */
+/** 
+ * Group of draggable items in the lower tab; does not render if empty.
+ */
 export function Group({
   label = "",
   children,

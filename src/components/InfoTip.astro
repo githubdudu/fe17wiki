@@ -1,8 +1,10 @@
 ---
 /**
- * 「i」说明按钮：点击弹出说明卡片，再点一次、点别处或按 Esc 关闭。
- * 用浏览器原生 Popover（popovertarget / popover），不写 JS，手机上同样可用。
- * 说明文字写在默认插槽里；label 是卡片标题，也用作按钮的无障碍名称。
+ * "i" button for information tooltip.
+ * Click to show the information card, click again, click elsewhere, or press Esc to close.
+ * The content of the card is written in the default slot.
+ * The label prop is used as the button's accessible name.
+ * 
  */
 interface Props {
   id: string;

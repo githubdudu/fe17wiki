@@ -1,8 +1,12 @@
 ---
 /**
- * 武器资质图标：list 为 CSV 里「、」分隔的武器名（如「剑、体术」），
- * 每个武器取 src/assets/weapons/<武器名>.webp；没有对应图标的武器直接显示文字。
- * 图标来自 https://fe17.triangleattack.com （weapon_types）。
+ * Displays the weapon icons for the given list of weapons.
+ * Props:
+ * - list: CSV of weapon names separated by "、"
+ * - size: optional, icon size in pixels (default 22)
+ * 
+ * Each weapon name should have a corresponding icon in /src/assets/weapons/.
+ * Icons from https://fe17.triangleattack.com (weapon_types).
  */
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
