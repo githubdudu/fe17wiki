@@ -31,7 +31,7 @@ const negtiveSign = (val: number) => {
     <main>
       <table class="w-full table-fixed">
         <colgroup>
-          <col class="w-16" />
+          <col class="w-18" />
           <col class="w-24" />
           <col class="w-32" />
           <col span="6" class="w-16" />
@@ -102,12 +102,12 @@ const negtiveSign = (val: number) => {
         <tbody class="text-xl">
           {engraves.map((engrave) => (
             <tr class="[&>td]:py-2 [&>td]:px-3 [&>td]:border [&>td]:border-brand-border hover:bg-brand-lightblue">
-              <td class="flex justify-center">
-                <Thumb
-                  src={engrave.data["图标"]}
-                  alt={engrave.data["刻印"]}
-                  size={48}
-                />
+              <td>
+                  <Thumb
+                    src={engrave.data["图标"]}
+                    alt={engrave.data["刻印"]}
+                    size={48}
+                  />
               </td>
               <td class="text-xl font-medium">
                 {engrave.data["刻印"]}
