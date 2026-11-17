@@ -5,9 +5,18 @@ import NavLayout from "../../components/NavLayout.astro";
 import Thumb from "../../components/Thumb.astro";
 import DLCTag from "../../components/DLCTag.astro";
 
-const emblems = (await getCollection("emblems")).sort(
-  (a, b) => a.data.order - b.data.order,
-);
+const engravesCollection = await getCollection("engraves");
+const emblems = (await getCollection("emblems"))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((e) => {
+    const d = e.data;
+    return {
+      ...d,
+      engraveUrl: engravesCollection.find(
+        (engrave) => engrave.data["id"] === d["id"],
+      )?.data["图标"],
+    };
+  });
 
 // The avatar images of emblems are stored in src/assets/emblems/<name>.webp.
 // For emblem characters that share the same ring (e.g., "Kurthnaga/Rufurei"), each character has their own image. If an image is missing, it will not be displayed.
@@ -33,44 +42,52 @@ const portraitsOf = (names: string) =>
 
     <ul class="emblems grid grid-cols-1 md:grid-cols-2 gap-3">
       {emblems.map((e) => {
-        const d = e.data;
         return (
           <li class="card flex flex-col gap-3 border-2 border-brand-border rounded-md text-brand-black">
             <header class="flex whitespace-pre-line items-center gap-3 bg-brand-lightblue rounded-t-sm p-4">
               <div class="portraits flex flex-none [&>*+*]:-ml-3">
-                {portraitsOf(d["纹章士"]).map((src) => (
-                  <Thumb src={src} alt="" size={56} />
+                {portraitsOf(e["纹章士"]).map((src) => (
+                  <Thumb src={src} alt="emblem portrait" size={56} />
                 ))}
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  {d["纹章士"]}
-                  {d["序号"] >= 14 && <DLCTag />}
+                <h2 class="flex items-center text-xl font-medium">
+                  {e["纹章士"]}
+                  {e["engraveUrl"] && (
+                    <span class="ms-1">
+                      <Thumb
+                        src={e["engraveUrl"]}
+                        alt="emblem engrave icon"
+                        size={20}
+                      />
+                    </span>
+                  )}
+                  {e["序号"] >= 14 && <DLCTag />}
                 </h2>
                 <p class="flex-2 flex flex-col justify-center text-xs text-brand-gray">
-                  {d["登场作品"]}
+                  {e["登场作品"]}
                 </p>
               </div>
             </header>
 
-            <p class="intro whitespace-pre-line text-base px-4">{d["简介"]}</p>
+            <p class="intro whitespace-pre-line text-base px-4">{e["简介"]}</p>
 
             <dl class="whitespace-pre-line grid gap-1 px-4 pb-4 [&>div]:grid [&>div]:grid-cols-[4.5rem_1fr] [&>div]:gap-2">
               <div class="text-sm">
                 <dt class="text-brand-gray">声优</dt>
-                <dd class="font-medium">{d["声优"]}</dd>
+                <dd class="font-medium">{e["声优"]}</dd>
               </div>
               <div class="text-sm">
                 <dt class="text-brand-gray">加入</dt>
                 <dd class="text-sm">
-                  <span class="block font-medium">{d["加入章节"]}</span>
-                  <span class="text-xs text-brand-gray">{d["加入条件"]}</span>
+                  <span class="block font-medium">{e["加入章节"]}</span>
+                  <span class="text-xs text-brand-gray">{e["加入条件"]}</span>
                 </dd>
               </div>
               <div class="text-sm">
                 <dt class="text-brand-gray">满级加成</dt>
                 <dd class="flex flex-wrap gap-1 whitespace-normal font-medium">
-                  {d["满级能力加成"].split("\n").map((b: string) => (
+                  {e["满级能力加成"].split("\n").map((b: string) => (
                     <span class="px-2 rounded-md bg-brand-lightblue font-[Barlow]">
                       {b}
                     </span>

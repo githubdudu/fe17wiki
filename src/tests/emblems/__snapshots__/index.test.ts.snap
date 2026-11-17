@@ -22,7 +22,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
       name="description"
       content="纹章士系统是火焰纹章 Engage独具创新的特色。玩家可以通过戒指召唤历代火焰纹章系列作品中的经典角色。每位纹章士都有独特技能、武器和战斗风格。甚至还可以与其结合，使用更强大的能力和必杀技。玩家可以自由搭配纹章士和角色，这个系统给这一作带来超高的可玩性。。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CKISJSgd.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.DaYkzxiv.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -68,7 +68,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_J6en.webp   1x,
                     /_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_ZhAhSE.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -78,7 +78,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">马尔斯</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  马尔斯<span class="ms-1"
+                    ><img
+                      src="/_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1PjWvF.webp"
+                      srcset="
+                        /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1PjWvF.webp 1x,
+                        /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_lyVev.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -134,7 +150,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_Nb2kj.webp   1x,
                     /_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_Z15SYXm.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -144,7 +160,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">赛莉卡</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  赛莉卡<span class="ms-1"
+                    ><img
+                      src="/_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_ZKiGm4.webp"
+                      srcset="
+                        /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_ZKiGm4.webp  1x,
+                        /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z2f3HDe.webp 2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -200,7 +232,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_Z1b72NN.webp 1x,
                     /_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_2rWdaf.webp  2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -210,7 +242,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">西格尔特</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  西格尔特<span class="ms-1"
+                    ><img
+                      src="/_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1BqF0r.webp"
+                      srcset="
+                        /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1BqF0r.webp 1x,
+                        /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_7FDIh.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -269,7 +317,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_ZmdG6P.webp 1x,
                     /_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_20QIoy.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -279,7 +327,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">里弗</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  里弗<span class="ms-1"
+                    ><img
+                      src="/_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z140guM.webp"
+                      srcset="
+                        /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z140guM.webp 1x,
+                        /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_2wqQ1Y.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -335,7 +399,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_Z1P8qew.webp 1x,
                     /_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_25k5QC.webp  2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -345,7 +409,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">罗伊</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  罗伊<span class="ms-1"
+                    ><img
+                      src="/_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_ziOAB.webp"
+                      srcset="
+                        /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_ziOAB.webp  1x,
+                        /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_ZTrbFy.webp 2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -401,7 +481,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E7%90%B3.DQMiuETL_1mFwjE.webp 1x,
                     /_astro/%E7%90%B3.DQMiuETL_10fHrD.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -411,7 +491,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">琳</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  琳<span class="ms-1"
+                    ><img
+                      src="/_astro/%E7%83%88%E7%81%AB.BRTzGc_g_1fHW23.webp"
+                      srcset="
+                        /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_1fHW23.webp 1x,
+                        /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_Ze24f7.webp 2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -467,7 +563,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_8cwEt.webp   1x,
                     /_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_Z1zl0rx.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -477,7 +573,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">艾莉可</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  艾莉可<span class="ms-1"
+                    ><img
+                      src="/_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_Z5x20D.webp"
+                      srcset="
+                        /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_Z5x20D.webp  1x,
+                        /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_Z1zi3hN.webp 2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -533,7 +645,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_Z1GfJ5a.webp 1x,
                     /_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_1vpmMR.webp  2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -543,7 +655,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">艾克</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  艾克<span class="ms-1"
+                    ><img
+                      src="/_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_2n2YxA.webp"
+                      srcset="
+                        /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_2n2YxA.webp 1x,
+                        /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_ShXgq.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -599,7 +727,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_46m3e.webp  1x,
                     /_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_1pHJqL.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -609,7 +737,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">米卡雅</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  米卡雅<span class="ms-1"
+                    ><img
+                      src="/_astro/%E6%8B%82%E6%99%93.B7mhtYLS_Z29Ued8.webp"
+                      srcset="
+                        /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_Z29Ued8.webp 1x,
+                        /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_1qvSjD.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -665,7 +809,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_2iyftC.webp 1x,
                     /_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_ZpSBB7.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -675,7 +819,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">露琪娜</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  露琪娜<span class="ms-1"
+                    ><img
+                      src="/_astro/%E8%A7%89%E9%86%92.BVCHTv8I_Z2jO1ku.webp"
+                      srcset="
+                        /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_Z2jO1ku.webp 1x,
+                        /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_1gC6ch.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -731,7 +891,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_ZndRnz.webp 1x,
                     /_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_1uKYSG.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -741,7 +901,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">神威</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  神威<span class="ms-1"
+                    ><img
+                      src="/_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_Zi8cYL.webp"
+                      srcset="
+                        /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_Zi8cYL.webp  1x,
+                        /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_Z1LSegV.webp 2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -797,7 +973,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_1xs8km.webp 1x,
                     /_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_1yYsLq.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -807,7 +983,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">贝雷特</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  贝雷特<span class="ms-1"
+                    ><img
+                      src="/_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_1uEK8Q.webp"
+                      srcset="
+                        /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_1uEK8Q.webp 1x,
+                        /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_TIQG.webp   2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -863,7 +1055,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/alear.D0o6GltF_Z1mam07.webp 1x,
                     /_astro/alear.D0o6GltF_ZRk7Ai.webp  2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -873,7 +1065,23 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">琉尔</h2>
+                <h2 class="flex items-center text-xl font-medium">
+                  琉尔<span class="ms-1"
+                    ><img
+                      src="/_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_Z2s1SpI.webp"
+                      srcset="
+                        /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_Z2s1SpI.webp 1x,
+                        /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_18pe73.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb"
+                  /></span>
+                </h2>
                 <p
                   class="flex-2 flex flex-col justify-center text-xs text-brand-gray"
                 >
@@ -929,7 +1137,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E8%89%BE%E9%BB%9B%E5%B0%94%E8%B4%BE%E7%89%B9.BBBHXKNq_Z29otgJ.webp 1x,
                     /_astro/%E8%89%BE%E9%BB%9B%E5%B0%94%E8%B4%BE%E7%89%B9.BBBHXKNq_2tT34.webp   2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -942,7 +1150,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E5%B8%9D%E5%BC%A5%E6%89%98%E5%88%A9.Dux3gM-K_Z15a1IN.webp 1x,
                     /_astro/%E5%B8%9D%E5%BC%A5%E6%89%98%E5%88%A9.Dux3gM-K_oeBSj.webp   2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -955,7 +1163,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E5%BA%93%E7%BD%97%E5%BE%B7.D2ldFYAF_Z1VDPLT.webp 1x,
                     /_astro/%E5%BA%93%E7%BD%97%E5%BE%B7.D2ldFYAF_3BWgU.webp   2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -965,8 +1173,22 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  艾黛尔贾特/帝弥托利/库罗德<span
+                <h2 class="flex items-center text-xl font-medium">
+                  艾黛尔贾特/帝弥托利/库罗德<span class="ms-1"
+                    ><img
+                      src="/_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_2l1e44.webp"
+                      srcset="
+                        /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_2l1e44.webp 1x,
+                        /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_QgcLT.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb" /></span
+                  ><span
                     class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
                     >DLC</span
                   >
@@ -1029,7 +1251,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Z19MGJr.webp 1x,
                     /_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Z2k80Vv.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -1039,8 +1261,22 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  琪姬<span
+                <h2 class="flex items-center text-xl font-medium">
+                  琪姬<span class="ms-1"
+                    ><img
+                      src="/_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z12j0Gk.webp"
+                      srcset="
+                        /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z12j0Gk.webp 1x,
+                        /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z2w41Xu.webp 2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb" /></span
+                  ><span
                     class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
                     >DLC</span
                   >
@@ -1101,7 +1337,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_1SYXpM.webp 1x,
                     /_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_1qJ61M.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -1111,8 +1347,22 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  海克托尔<span
+                <h2 class="flex items-center text-xl font-medium">
+                  海克托尔<span class="ms-1"
+                    ><img
+                      src="/_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_1jEYae.webp"
+                      srcset="
+                        /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_1jEYae.webp 1x,
+                        /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_Za526V.webp 2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb" /></span
+                  ><span
                     class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
                     >DLC</span
                   >
@@ -1173,7 +1423,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_Z1y9uiv.webp 1x,
                     /_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_U6wHg.webp   2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -1183,8 +1433,22 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  塞涅里欧<span
+                <h2 class="flex items-center text-xl font-medium">
+                  塞涅里欧<span class="ms-1"
+                    ><img
+                      src="/_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_28C4dt.webp"
+                      srcset="
+                        /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_28C4dt.webp 1x,
+                        /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_DR2Vj.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb" /></span
+                  ><span
                     class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
                     >DLC</span
                   >
@@ -1245,7 +1509,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_ZREn2b.webp  1x,
                     /_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_Z2v2rdg.webp 2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -1255,8 +1519,22 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  卡美拉<span
+                <h2 class="flex items-center text-xl font-medium">
+                  卡美拉<span class="ms-1"
+                    ><img
+                      src="/_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_1EzWzw.webp"
+                      srcset="
+                        /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_1EzWzw.webp 1x,
+                        /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_aOVim.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb" /></span
+                  ><span
                     class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
                     >DLC</span
                   >
@@ -1317,7 +1595,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_Z18Fz7d.webp 1x,
                     /_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_Ztfi8p.webp  2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -1327,8 +1605,22 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  库洛武/鲁弗莱<span
+                <h2 class="flex items-center text-xl font-medium">
+                  库洛武/鲁弗莱<span class="ms-1"
+                    ><img
+                      src="/_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_Z2qpVel.webp"
+                      srcset="
+                        /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_Z2qpVel.webp 1x,
+                        /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_1a1biq.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb" /></span
+                  ><span
                     class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
                     >DLC</span
                   >
@@ -1390,7 +1682,7 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                     /_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_Z2aHPjk.webp 1x,
                     /_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_2arqyA.webp  2x
                   "
-                  alt
+                  alt="emblem portrait"
                   data-astro-cid-zennbdu3="true"
                   loading="lazy"
                   decoding="async"
@@ -1400,8 +1692,22 @@ exports[`built emblems page snapshots > matches the full HTML snapshot for the e
                 />
               </div>
               <div class="self-stretch flex flex-col justify-between">
-                <h2 class="text-xl font-medium">
-                  维洛妮卡<span
+                <h2 class="flex items-center text-xl font-medium">
+                  维洛妮卡<span class="ms-1"
+                    ><img
+                      src="/_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_1G4oqz.webp"
+                      srcset="
+                        /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_1G4oqz.webp 1x,
+                        /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_cjn9p.webp  2x
+                      "
+                      alt="emblem engrave icon"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="20"
+                      height="20"
+                      class="thumb" /></span
+                  ><span
                     class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
                     >DLC</span
                   >

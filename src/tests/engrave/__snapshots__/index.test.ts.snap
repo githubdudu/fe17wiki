@@ -22,7 +22,7 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
       name="description"
       content="纹章刻印系统是火焰纹章Engage中的武器强化机制。玩家可以通过纹章士为武器添加专属刻印，改变武器的威力、重量、命中率、必杀率、回避率等属性。如何根据角色特点选择合适的刻印，成为武器培养与战术搭配中的一环。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CKISJSgd.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.DaYkzxiv.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -85,11 +85,11 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </div>
                 </th>
                 <th>
-                  所属纹章士<button
+                  所属纹章士及可用性<button
                     class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
                     type="button"
                     popovertarget="engrave-owner"
-                    aria-label="所属纹章士：说明"
+                    aria-label="所属纹章士及可用性：说明"
                   >
                     i
                   </button>
@@ -98,10 +98,11 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     id="engrave-owner"
                     popover
                   >
-                    <p class="mb-1 font-bold">所属纹章士</p>
+                    <p class="mb-1 font-bold">所属纹章士及可用性</p>
                     <div>
                       <p>
                         刻印所属的纹章士。只有相应的纹章士在场时，才能添加刻印。刻印生效无须该纹章士在场。
+                        可用性指的是在游戏中的可刻印时间段。
                       </p>
                     </div>
                   </div>
@@ -248,7 +249,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">初始</td>
-                <td class="text-sm">马尔斯</td>
+                <td class="text-sm">
+                  马尔斯
+                  <p class="text-brand-gray">
+                    第5章通关后（锻造屋解锁后）至11章前，第22章通关后回归
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -298,7 +304,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">声响</td>
-                <td class="text-sm">赛莉卡</td>
+                <td class="text-sm">
+                  赛莉卡
+                  <p class="text-brand-gray">
+                    第5章通关后（锻造屋解锁后）至11章前，第20章通关后回归
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
                 >
@@ -344,7 +355,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">圣战</td>
-                <td class="text-sm">西格尔特</td>
+                <td class="text-sm">
+                  西格尔特
+                  <p class="text-brand-gray">
+                    第5章通关后（锻造屋解锁后）至11章前，第17章通关后回归
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -390,7 +406,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">系谱</td>
-                <td class="text-sm">里弗</td>
+                <td class="text-sm">
+                  里弗
+                  <p class="text-brand-gray">
+                    第8章通关后至11章前，第17章通关后回归
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -438,7 +459,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">封印</td>
-                <td class="text-sm">罗伊</td>
+                <td class="text-sm">
+                  罗伊
+                  <p class="text-brand-gray">
+                    第8章通关后至11章前，第19章通关后回归
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -484,7 +510,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">烈火</td>
-                <td class="text-sm">琳</td>
+                <td class="text-sm">
+                  琳
+                  <p class="text-brand-gray">第11章通关后</p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
                 >
@@ -532,7 +561,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">圣魔</td>
-                <td class="text-sm">艾莉可</td>
+                <td class="text-sm">
+                  艾莉可
+                  <p class="text-brand-gray">第16章通关后</p>
+                </td>
                 <td class="font-nums tabular-nums text-right tracking-wider">
                   0
                 </td>
@@ -580,7 +612,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">苍炎</td>
-                <td class="text-sm">艾克</td>
+                <td class="text-sm">
+                  艾克
+                  <p class="text-brand-gray">第13章通关后</p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -624,7 +659,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">拂晓</td>
-                <td class="text-sm">米卡雅</td>
+                <td class="text-sm">
+                  米卡雅
+                  <p class="text-brand-gray">
+                    第6章通关后至11章前，第19章通关后回归
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
                 >
@@ -672,7 +712,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">觉醒</td>
-                <td class="text-sm">露琪娜</td>
+                <td class="text-sm">
+                  露琪娜
+                  <p class="text-brand-gray">第11章通关后</p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
                 >
@@ -720,7 +763,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">选择</td>
-                <td class="text-sm">神威</td>
+                <td class="text-sm">
+                  神威
+                  <p class="text-brand-gray">第15章通关后</p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
                 >
@@ -768,7 +814,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">风花</td>
-                <td class="text-sm">贝雷特</td>
+                <td class="text-sm">
+                  贝雷特
+                  <p class="text-brand-gray">第14章通关后</p>
+                </td>
                 <td class="font-nums tabular-nums text-right tracking-wider">
                   0
                 </td>
@@ -818,7 +867,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   />
                 </td>
                 <td class="text-xl font-medium">绊炎</td>
-                <td class="text-sm">琉尔</td>
+                <td class="text-sm">
+                  琉尔
+                  <p class="text-brand-gray">第22章通关后</p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
                 >
@@ -875,7 +927,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     >DLC</span
                   >
                 </td>
-                <td class="text-sm">艾黛尔贾特·帝弥托利·库罗德</td>
+                <td class="text-sm">
+                  艾黛尔贾特·帝弥托利·库罗德
+                  <p class="text-brand-gray">
+                    【DLC】第7章之后，完成眺望丘事件后。
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -930,7 +987,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     >DLC</span
                   >
                 </td>
-                <td class="text-sm">琪姬</td>
+                <td class="text-sm">
+                  琪姬
+                  <p class="text-brand-gray">
+                    【DLC】神龙之章 先祖神龙 通关后。
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -981,7 +1043,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     >DLC</span
                   >
                 </td>
-                <td class="text-sm">海克托尔</td>
+                <td class="text-sm">
+                  海克托尔
+                  <p class="text-brand-gray">
+                    【DLC】神龙之章 热血猛将 通关后。
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -1034,7 +1101,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     >DLC</span
                   >
                 </td>
-                <td class="text-sm">塞涅里欧</td>
+                <td class="text-sm">
+                  塞涅里欧
+                  <p class="text-brand-gray">
+                    【DLC】神龙之章 苍色参谋 通关后。
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -1085,7 +1157,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     >DLC</span
                   >
                 </td>
-                <td class="text-sm">卡美拉</td>
+                <td class="text-sm">
+                  卡美拉
+                  <p class="text-brand-gray">
+                    【DLC】神龙之章 黑暗妖艳 通关后。
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -1140,7 +1217,10 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     >DLC</span
                   >
                 </td>
-                <td class="text-sm">库洛武·鲁弗莱</td>
+                <td class="text-sm">
+                  库洛武·鲁弗莱
+                  <p class="text-brand-gray">【DLC】神龙之章 圣王 通关后。</p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
@@ -1193,7 +1273,12 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                     >DLC</span
                   >
                 </td>
-                <td class="text-sm">维洛妮卡</td>
+                <td class="text-sm">
+                  维洛妮卡
+                  <p class="text-brand-gray">
+                    【DLC】神龙之章 年幼皇女 通关后。
+                  </p>
+                </td>
                 <td
                   class="font-nums tabular-nums text-right tracking-wider text-kind-character"
                 >
