@@ -46,10 +46,11 @@ const negtiveSign = (val: number) => {
               </InfoTip>
             </th>
             <th>
-              所属纹章士
-              <InfoTip id="engrave-owner" label="所属纹章士">
+              所属纹章士及可用性
+              <InfoTip id="engrave-owner" label="所属纹章士及可用性">
                 <p>
                   刻印所属的纹章士。只有相应的纹章士在场时，才能添加刻印。刻印生效无须该纹章士在场。
+                  可用性指的是在游戏中的可刻印时间段。
                 </p>
               </InfoTip>
             </th>
@@ -112,7 +113,10 @@ const negtiveSign = (val: number) => {
                 {engrave.data["刻印"]}
                 {engrave.data["分类"] === "DLC" && <DLCTag />}
               </td>
-              <td class="text-sm">{engrave.data["id"]}</td>
+              <td class="text-sm">
+                {engrave.data["id"]}
+                <p class="text-brand-gray">{engrave.data["availablility"]}</p>
+              </td>
               <td
                 class:list={[
                   "font-nums tabular-nums text-right tracking-wider",

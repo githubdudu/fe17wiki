@@ -40,6 +40,7 @@ the target folder should be src/data
 [x] Emblems list
   [x] DLC tag
 [] Chapters list
+  [] Mine chapters data from github
   [] Add Master Seal info to the Chapters
   [] Add Chapter list on Chapter pages
   [] Add individual Chapter pages
