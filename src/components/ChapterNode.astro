@@ -10,7 +10,6 @@ export interface Node {
   type: string;
   name: string;
   title: string;
-  isBranch: boolean;
   newChars: { id: string; name: string; img: string }[];
   newEmblems: { name: string; img: string }[];
   children: Node[];
@@ -21,23 +20,19 @@ export interface Node {
 interface Props {
   node: Node;
   hasNext?: boolean; //
-  main?: boolean; // 
 }
-const { node, hasNext, main = false } = Astro.props;
+const { node, hasNext } = Astro.props;
 const dlc = node.type === "divine" || node.type === "xenologue";
 ---
 
 <div
-  class:list={[
-    "event",
-    { main, dlc, grouped: node.children.length + node.chain.length > 0 },
-  ]}
+  class:list={["event", { dlc }]}
   id={node.id}
-  data-desciption="chapter-node"
+  data-description="chapter-node"
 >
   <div
     class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative"
-    data-desciption="chapter-header"
+    data-description="chapter-header"
   >
     <div
       class:list={[
@@ -60,7 +55,7 @@ const dlc = node.type === "divine" || node.type === "xenologue";
   </div>
   <div
     class="chapter-main grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative"
-    data-desciption="chapter-main"
+    data-description="chapter-main"
   >
     <div
       class:list={[
@@ -96,6 +91,7 @@ const dlc = node.type === "divine" || node.type === "xenologue";
 </div>
 
 <style>
+  /* These styles are mainly for peusdo elements which draws the dots and lines and curves */
   .timeline-dot::before {
     content: "";
     position: absolute;

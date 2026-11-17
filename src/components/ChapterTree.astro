@@ -10,11 +10,9 @@ const { trunk } = Astro.props;
 
 <ol class="trunk" data-description="Chapter Tree">
   {
-    // TODO: What node type and node is for?
-    // What is main for?
     trunk.map((node, i, arr) => (
       <li>
-        <ChapterNode node={node} hasNext={i !== arr.length - 1} main={node.type === "main"} />
+        <ChapterNode node={node} hasNext={i !== arr.length - 1} />
       </li>
     ))
   }

@@ -8,7 +8,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 const characters = await getCollection("characters");
 ---
 
-<BaseLayout>
+<BaseLayout title="首页" description="火焰纹章 Engage 中文wiki，汇总角色，职业，技能，纹章士，刻印，章节攻略等信息。">
   <NavLayout>
     <div slot="sidebar">Sidebar</div>
     <HomeSection title="角色" moreHref="/characters" moreLabel="角色简要清单">
