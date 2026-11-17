@@ -1,5 +1,7 @@
 ---
-/** 按阵营分组的角色表：每组一个标题行，下面每行三个头像，空位补「-」。 */
+/** Character grid: groups characters by faction, each group has a title row and three avatars per row, empty slots filled with "-".
+ * Used in home page
+ */
 import type { CollectionEntry } from "astro:content";
 import CharacterCard from "./CharacterCard.astro";
 
@@ -8,7 +10,7 @@ interface Props {
 }
 
 const COLS = 3;
-// 分组和组的先后都来自 CSV：「分组」列 + 行序。
+// Grouped by "分组" column and the order is by row order in the CSV.
 const groups = Map.groupBy(
   [...Astro.props.characters].sort((a, b) => a.data.order - b.data.order),
   (c) => c.data["分组"],

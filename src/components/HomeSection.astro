@@ -1,5 +1,6 @@
 ---
-/** 首页栏目容器：标题 +「查看全部」链接 + 内容。 */
+/** Section Container in Home Page  */
+/** Props: title, moreHref link & label */
 interface Props {
   title: string;
   moreHref?: string;
@@ -60,7 +61,7 @@ const { title, moreHref, moreLabel = "查看全部" } = Astro.props;
     font-size: 1.25rem;
   }
 
-  /* 整行按钮：红蓝渐变描边的胶囊，悬停填满渐变、戒指图标旋转 */
+  /* The "more" button: capsule with red-blue gradient border, fills with gradient on hover, ring icon rotates */
   .more {
     position: relative;
     display: flex;
@@ -71,7 +72,8 @@ const { title, moreHref, moreLabel = "查看全部" } = Astro.props;
     border: 2px solid transparent;
     border-radius: 999px;
     color: #22263a;
-    /* 三层：白色遮罩（靠右）盖住渐变底；悬停时遮罩宽度 100%→0，渐变从左往右露出 */
+
+    /* Three layers: white mask (right) covers gradient background; on hover, mask width goes from 100% → 0, gradient reveals from left to right */
     background:
       linear-gradient(#fff, #fff) right / 100% 100% no-repeat padding-box,
       linear-gradient(90deg, #d6334a, #3b6fd6) padding-box,

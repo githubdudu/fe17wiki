@@ -1,11 +1,11 @@
 ---
-/** 角色卡片：头像 + 中文名 + 一行副信息，整张卡片链接到角色条目。 */
+/** Character card: avatar + name + subtitle, links to character single page */
 import Thumb from "./Thumb.astro";
 
 interface Props {
   id: string;
   name: string;
-  /** 头像路径（characters.csv 的「头像」列） */
+  /** Avatar path (from the "头像" column in characters.csv) */
   src: string;
   subtitle?: string;
 }
