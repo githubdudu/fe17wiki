@@ -41,7 +41,11 @@ const mapFunc = (c: (typeof chapters)[number]): [string, Node] => [
     type: typeTrans[c.data["类型"]],
     name: c.data["章节名称"],
     title: c.data["章节标题"],
-    isBranch: typeTrans[c.data["类型"]] !== "main",
+    place: c.data.place,
+    objective: c.data.objective,
+    defeat: c.data.defeat,
+    beginningLog:
+      c.data.beginning_log_fallback || c.data.beginning_log_official,
     newChars: characters
       .filter((ch) => ch.data["章节id"] === c.id)
       .map((ch) => ({
