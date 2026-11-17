@@ -16,7 +16,7 @@ function Avatar({ src, size }: { src?: string; size: number }) {
   );
 }
 
-// Tailwind 只认完整类名，不能用 `border-kind-${kind}` 拼接
+// Tailwind could only parse a complete class name, not this one `border-kind-${kind}`
 const COLOR_CLASSES: Record<Kind, string> = {
   character:
     "border-kind-character/55 bg-kind-character/8 hover:bg-kind-character/22",
@@ -27,8 +27,9 @@ const COLOR_CLASSES: Record<Kind, string> = {
   row: "",
 };
 
-/** 小图 + 名字的可拖胶囊（角色、职业、纹章士、刻印）。label 缺省显示 d.value（角色的 value 是 id，需传名字）。
+/**
  * A draggable capsule.
+ * For character, class, emblem, weapon, and engrave types. label is optional, defaults to d.value
  */
 
 export function Chip({

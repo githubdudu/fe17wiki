@@ -12,12 +12,12 @@ export async function getStaticPaths() {
 const { skill } = Astro.props;
 const d = skill.data;
 
-// 个人特技：找到拥有它的角色（characters.csv 的「个人特技」列）
+// Personal skill: find the character who owns it (the "个人特技" column in characters.csv) 
 const owner = (await getCollection("characters")).find(
   (c) => c.data["个人特技"] === skill.id,
 );
 
-// 只列出有值的字段；「--」表示不适用
+// Fields to display for the skill; only include those with values. "--" indicates not applicable.
 const FIELDS = [
   "特技名称",
   "特技类型",

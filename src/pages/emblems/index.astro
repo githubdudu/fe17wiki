@@ -9,8 +9,8 @@ const emblems = (await getCollection("emblems")).sort(
   (a, b) => a.data.order - b.data.order,
 );
 
-// 头像按人名存放：src/assets/emblems/<人名>.webp（取自原始 xlsx）。
-// 共用戒指的纹章士（如「库洛武/鲁弗莱」）每人一张；原表没有鲁弗莱的图，没有图的人不显示。
+// The avatar images of emblems are stored in src/assets/emblems/<name>.webp.
+// For emblem characters that share the same ring (e.g., "Kurthnaga/Rufurei"), each character has their own image. If an image is missing, it will not be displayed.
 const images = new Set(
   Object.keys(import.meta.glob("/src/assets/emblems/*.webp")),
 );

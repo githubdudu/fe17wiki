@@ -1,6 +1,5 @@
 /**
- * 和 dnd-kit 打交道的部分：可拖项 Draggable、放置目标 Zone、碰撞检测。
- * 碰撞检测只考虑 accepts 通过的目标；页面上的高亮提示也用 accepts，所以两者永远一致。
+ * This file handles the components that interact with dnd-kit: draggable items (Draggable), drop zones (Zone), and collision detection.
  */
 import { createContext, createElement, useContext, type ReactNode } from "react";
 import { pointerWithin, useDraggable, useDroppable, type CollisionDetection } from "@dnd-kit/core";
@@ -9,14 +8,19 @@ import { accepts, type Drag, type Target } from "./rules";
 const dragId = (d: Drag) => `${d.kind}:${d.value}:${d.row ?? ""}:${d.slot ?? ""}`;
 export const zoneId = (t: Target) => (typeof t === "string" ? t : `${t.row}.${t.cell ?? ""}.${t.slot ?? ""}`);
 
-/** 碰撞检测：只在接受这次拖动的目标里找指针所在的那个。 */
+/**
+ * Collision detection: only considers the droppable targets that accept this drag, and finds the one under the pointer.
+ */
 export const collision: CollisionDetection = (args) => {
   const d = args.active.data.current as Drag;
   const droppableContainers = args.droppableContainers.filter((c) => accepts(d, c.data.current!.target));
   return pointerWithin({ ...args, droppableContainers });
 };
 
-/** 为 true 时（拖动残影里）可拖项和放置目标只渲染外观，不注册到 dnd-kit。 */
+
+/** 
+ * When Ghost is true (in the drag preview), draggable items and drop zones only render their appearance and do not register with dnd-kit. 
+ **/
 export const Ghost = createContext(false);
 
 type DraggableProps = { d: Drag; className: string; onClick?: () => void; label?: string; children: ReactNode };

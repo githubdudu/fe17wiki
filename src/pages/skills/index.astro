@@ -8,10 +8,10 @@ import InfoTip from "../../components/InfoTip.astro";
 const skills = (await getCollection("skills")).sort(
   (a, b) => a.data.order - b.data.order,
 );
-// 分组和组的先后都来自 CSV：「特技类型」列 + 行序
+// Grouped by skill type (the "特技类型" column in skills.csv) and row order is preserved within each group.
 const groups = [...Map.groupBy(skills, (s) => s.data["特技类型"])];
 
-// 各特技类型的说明（分组标题旁的「i」）
+// Explanations for each skill type (shown next to the group title as an "i" icon)
 const TYPE_TIPS: Record<string, string[]> = {
   个人特技: ["每个角色独有的特技，始终生效，不能更换，也不能继承给其他角色。"],
   兵种特技: [

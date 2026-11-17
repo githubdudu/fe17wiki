@@ -1,9 +1,11 @@
-/** 把队伍表格画成 png（data URL）。带 no-export 的元素（把手、删除按钮）不进图片。 */
+/**
+ * Renders a team table as a PNG (data URL). Elements with the "no-export" class (handles, delete buttons) are excluded from the image.
+ */
 import { toCanvas } from "html-to-image";
 
 export async function renderImage(table: HTMLTableElement): Promise<string> {
-  // 高分屏（缩放 125%/150%）下边框按设备像素取整，截图里每行会比页面上高零点几像素，
-  // 行多了最后一行就被截掉。所以画布按每行 1px 多留高度、表格保持自然高度，画完再裁掉底部空白。
+  // High resolution screens (125%/150% scaling) cause the bottom border to be rounded to device pixels, making each row slightly taller in the screenshot than on the page.
+  // Last row might get cut off, so we add extra height for each row and trim the bottom later.
   const canvas = await toCanvas(table, {
     backgroundColor: "#fff",
     height: table.offsetHeight + table.rows.length,
@@ -13,7 +15,7 @@ export async function renderImage(table: HTMLTableElement): Promise<string> {
   return trimBottom(canvas).toDataURL("image/png");
 }
 
-/** 裁掉画布底部的空白（白色）行。 */
+/** Trims the blank (white) rows at the bottom of the canvas. */
 function trimBottom(c: HTMLCanvasElement): HTMLCanvasElement {
   const { data } = c.getContext("2d")!.getImageData(0, 0, c.width, c.height);
   const blank = (y: number) => {

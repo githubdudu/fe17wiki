@@ -4,7 +4,8 @@ import { Zone } from "./dnd";
 import type { Row, Tab } from "./rules";
 import type { Character, Named } from "./types";
 
-/** 下方的标签页：列出还没用过的可拖项，也是「拖回清掉」的目标。hint 是拖动时的高亮类名。 */
+/** Pool component: displays tabs for unused draggable items and serves as a drop target for clearing items. */
+// Prop hint is the CSS class applied to the pool container for highlighting during drag operations.
 export function Pool({
   characters,
   classes,
@@ -67,7 +68,7 @@ export function Pool({
     )),
     weapon: (
       <Group>
-        {/* 武器的 value 是它带的刻印，新武器没有刻印 */}
+        {/* The value of a weapon is its engrave; new weapons have no engrave. */}
         <Chip d={{ kind: "weapon", value: "" }} label="武器待定" />
       </Group>
     ),

@@ -1,7 +1,9 @@
 import { type RefObject, useRef, useState } from "react";
 import { renderImage } from "./exportImage";
 
-/** 「导出图片」按钮和预览弹框：先弹框预览，再选下载或复制到剪贴板；点遮罩或按 Esc 关闭。 */
+/**
+ * "Export Image" button and preview dialog: first shows the preview, then allows download or copy to clipboard; click the overlay or press Esc to close.
+ */
 export function ExportImage({
   tableRef,
   disabled,
@@ -25,7 +27,7 @@ export function ExportImage({
   };
   const copyImage = async () => {
     try {
-      // Safari 要求在点击时同步创建 ClipboardItem，所以传 Promise 而不是先 await 出 Blob
+      // Safari requires ClipboardItem to be created synchronously during a user gesture, so we pass a Promise instead of awaiting the Blob first.
       await navigator.clipboard.write([
         new ClipboardItem({ "image/png": fetch(image).then((r) => r.blob()) }),
       ]);

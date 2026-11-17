@@ -1,12 +1,12 @@
-/** 队伍的保存（localStorage）和分享链接（#s=）。 */
+/** Save the team lineup to localStorage and encode it in share links (#s=). */
 import type { Row } from "./rules";
 
 const KEY = "team-planner";
 
-/** 链接里用序号代替名字：各列表按 CSV 行序排好，传进来。 */
+/** Links use indexes instead of names; pass in each list in CSV row order. */
 export type Dict = { chars: string[]; classes: string[]; emblems: string[] };
 
-/** 本地保存的队伍。 */
+/** A locally saved team lineup. */
 export function load(ids: Set<string>): Row[] {
   try {
     return normalize(JSON.parse(localStorage.getItem(KEY) ?? "[]"), ids);
@@ -22,9 +22,11 @@ export function save(rows: Row[]) {
 }
 
 /**
- * 分享链接：每行存成 [角色, 定位, 职业, [纹章士…], [刻印…]]，角色 / 职业 / 纹章士 / 刻印都用在 CSV 里的序号（-1 = 空），
- * 转 JSON 后用浏览器自带的 deflate 压缩，再转成网址安全的 base64。
- * ponytail: 序号依赖 CSV 行序；只在末尾加行不影响旧链接，中间插行或调序会让旧链接错位（要稳定就给 CSV 加短码列）。
+ * Share links store each row as [character, role, class, [emblems...], [engraves...]].
+ * Character, class, emblem, and engraving values are CSV indexes (-1 = empty).
+ * The data is serialized as JSON, compressed with the browser's built-in deflate, then encoded as URL-safe base64.
+ * Note: Indexes depend on CSV row order. Appending rows does not affect existing links, but inserting or reordering rows can
+ * shift indexes and break them. For stable links, add short-code columns to the CSV.
  */
 export async function shareLink(rows: Row[], d: Dict) {
   const packed = rows.map((r) => [
@@ -37,7 +39,7 @@ export async function shareLink(rows: Row[], d: Dict) {
   return `${location.origin}${location.pathname}#s=${await zip(JSON.stringify(packed))}`;
 }
 
-/** 读取链接里的队伍（没有就返回 null），读完去掉 hash，之后的修改存 localStorage，刷新不会被链接覆盖。 */
+/** Read the lineup from the link (return null if absent), then remove the hash so refreshes won't overwrite local changes. */
 export async function loadLink(d: Dict): Promise<Row[] | null> {
   const hash = location.hash;
   if (!hash.startsWith("#s=")) return null;
@@ -58,7 +60,7 @@ export async function loadLink(d: Dict): Promise<Row[] | null> {
   }
 }
 
-/** 数据可能来自别人的链接或旧版本，逐项整理：不认识 / 重复的角色丢掉，类型不对的字段清空。 */
+/** Normalize data from shared links or older versions: discard unknown or duplicate characters and clear fields with invalid types. */
 function normalize(rows: unknown, ids: Set<string>): Row[] {
   if (!Array.isArray(rows)) return [];
   const strs = (a: unknown) => (Array.isArray(a) ? a.filter((x) => typeof x === "string") : []);

@@ -9,7 +9,8 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- 数字字体：Barlow 数字窄而清楚、有等宽数字，用于表格里的数值 -->
+    <!-- Preload fonts for better performance -->
+    <!-- Barlow for digitals  -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,7 +22,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
       name="description"
       content="《火焰纹章结合》全部章节流程：主线序章到第26章，外传与神龙之章、邪龙之章 DLC 在哪一章解锁，以及每一章加入的角色和纹章士。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.Bveu4gPw.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.Bg5eZHwI.css" />
     <style>
       .timeline-dot[data-astro-cid-mloacws5]:before {
         content: "";
@@ -2450,6 +2451,16 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
               </div>
             </li>
           </ol>
+          <h2 class="text-xl font-medium my-4">章节列表</h2>
+          <p>胜利条件/Objectives</p>
+          <p>失败条件/Defeat</p>
+          <p>奖励</p>
+          <p>新角色</p>
+          <p>新纹章士</p>
+          <p>回归纹章士</p>
+          <p>可获得物品</p>
+          <p>日志开始</p>
+          <p>故事概要</p>
         </div>
       </main>
     </div>

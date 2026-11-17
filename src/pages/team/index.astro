@@ -10,7 +10,7 @@ const byOrder = (
   b: { data: { order: number } },
 ) => a.data.order - b.data.order;
 
-// 和 Thumb.astro 一样按 CSV 里的路径找图，这里只要 URL 交给 React。
+// Import all images under src/assets for use in the team planner.
 const images = import.meta.glob<{ default: ImageMetadata }>(
   "/src/assets/**/*.webp",
   { eager: true },
@@ -26,7 +26,8 @@ const characters = (await getCollection("characters"))
     initClass: c.data["初始职业"],
     group: c.data["分组"],
   }));
-// 同名兵种在 CSV 里按变体分多行，这里每个名字只要一个。
+
+// Only one entry per class name, even if there are multiple variants in the CSV.
 const classes = [
   ...new Map(
     (await getCollection("classes")).sort(byOrder).map((c) => [
@@ -39,7 +40,7 @@ const classes = [
     ]),
   ).values(),
 ];
-// 共用戒指的纹章士（如「库洛武/鲁弗莱」）取第一人的头像。
+// The emblems shared the same ring (e.g., "Kurthnaga/Rufurei") use the first character's image.
 const emblems = (await getCollection("emblems")).sort(byOrder).map((e) => ({
   name: e.data["纹章士"],
   img: url(`src/assets/emblems/${e.data["纹章士"].split("/")[0]}.webp`),
