@@ -20,7 +20,7 @@ import {
     <div class="chapters">
       <h1 class="text-2xl font-medium my-4">章节</h1>
       <ChapterSubnav />
-      <div class="overflow-x-auto">
+      <div class="overflow-x-auto flex flex-col gap-6">
         <section class="main-chapters">
           <h2 class="text-xl font-medium my-1">主线章节</h2>
           <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
@@ -69,8 +69,126 @@ import {
             </tbody>
           </table>
         </section>
+        <section class="paralogue-chapters">
+          <h2 class="text-xl font-medium my-1">外传</h2>
+          <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
+            <thead class="text-base">
+              <tr class="border-y border-brand-border bg-brand-lightblue">
+                <th class="px-3 py-2 font-medium">标题</th>
+                <th class="px-3 py-2 font-medium">胜利条件</th>
+                <th class="px-3 py-2 font-medium">新角色</th>
+                <th class="px-3 py-2 font-medium">奖励</th>
+              </tr>
+            </thead>
+            <tbody class="text-sm">
+              {paralogueChapters.map((chapter) => (
+                <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                  <td class="whitespace-nowrap px-3 py-2 flex flex-row gap-1 flex-wrap">
+                    <div>{chapter["name"]}</div>
+                    <div>{chapter["title"] || "—"}</div>
+                  </td>
+                  <td class="px-3 py-2">{chapter["objective"] || "—"}</td>
+                  <td class="px-3 py-2">
+                    <ul class="flex items-center gap-1 flex-wrap">
+                      {chapter["newChars"].map((ch) => (
+                        <li id={ch.name} title={ch.name}>
+                          <a class="flex flex-row items-center text-nowrap">
+                            <Thumb size={24} src={ch.img} alt={ch.name} />
+                            <span>{ch.name}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </td>
+                  <td class="px-3 py-2">
+                    <ul class="flex items-center gap-1 flex-wrap">
+                      {chapter["newEmblems"].map((em) => (
+                        <li id={em.name} title={em.name}>
+                          <a class="flex flex-row">
+                            <Thumb size={24} src={em.img} alt={em.name} />
+                            <span>{em.name}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+        <section class="divine-chapters">
+          <h2 class="text-xl font-medium my-1">神龙之章</h2>
+          <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
+            <thead class="text-base">
+              <tr class="border-y border-brand-border bg-brand-lightblue">
+                <th class="px-3 py-2 font-medium">标题</th>
+                <th class="px-3 py-2 font-medium">胜利条件</th>
+                <th class="px-3 py-2 font-medium">新纹章士</th>
+              </tr>
+            </thead>
+            <tbody class="text-sm">
+              {divineChapters.map((chapter) => (
+                <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                  <td class="whitespace-nowrap px-3 py-2 flex flex-row gap-1 flex-wrap">
+                    <div>{chapter["name"]}</div>
+                    <div>{chapter["title"] || "—"}</div>
+                  </td>
+                  <td class="px-3 py-2">{chapter["objective"] || "—"}</td>
+                  <td class="px-3 py-2">
+                    <ul class="flex items-center gap-1 flex-wrap">
+                      {chapter["newEmblems"].map((em) => (
+                        <li id={em.name} title={em.name}>
+                          <a class="flex flex-row">
+                            <Thumb size={24} src={em.img} alt={em.name} />
+                            <span>{em.name}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+        <section class="xenologue-chapters">
+          <h2 class="text-xl font-medium my-1">邪龙之章</h2>
+          <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
+            <thead class="text-base">
+              <tr class="border-y border-brand-border bg-brand-lightblue">
+                <th class="px-3 py-2 font-medium">标题</th>
+                <th class="px-3 py-2 font-medium">胜利条件</th>
+                <th class="px-3 py-2 font-medium">新角色</th>
+                <th class="px-3 py-2 font-medium">奖励物品</th>
+              </tr>
+            </thead>
+            <tbody class="text-sm">
+              {xenologueChapters.map((chapter) => (
+                <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                  <td class="whitespace-nowrap px-3 py-2 flex flex-row gap-1 flex-wrap">
+                    <div>{chapter["name"]}</div>
+                    <div>{chapter["title"] || "—"}</div>
+                  </td>
+                  <td class="px-3 py-2">{chapter["objective"] || "—"}</td>
+                  <td class="px-3 py-2">
+                    <ul class="flex items-center gap-1 flex-wrap">
+                      {chapter["newChars"].map((ch) => (
+                        <li id={ch.name} title={ch.name}>
+                          <a class="flex flex-row items-center text-nowrap">
+                            <Thumb size={24} src={ch.img} alt={ch.name} />
+                            <span>{ch.name}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
       </div>
     </div>
   </NavLayout>
 </BaseLayout>
-
