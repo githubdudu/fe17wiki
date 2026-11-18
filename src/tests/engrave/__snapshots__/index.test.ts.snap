@@ -62,16 +62,159 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
       }
     </style>
     <style>
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/6bce4b6958a28d47.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 100;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/9ef5321bb3932f42.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 300;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/99fd83d6d6fbfcf3.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/c7b101e8d6b487b5.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/fd12903b8798809e.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/f4fb24af4cfa11bb.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 800;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/8fd19fc0170871e1.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 900;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 100;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 300;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 400;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 800;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 900;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
       :root {
-        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+        --font-fzlthei:
+          方正兰亭黑-05e3cf66e95c866c,
+          "方正兰亭黑-05e3cf66e95c866c fallback: Arial",
+          "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold", sans-serif;
       }
     </style>
+    <link
+      rel="preload"
+      href="/_astro/fonts/99fd83d6d6fbfcf3.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/_astro/fonts/fd12903b8798809e.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
     <title>纹章刻印 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="纹章刻印系统是火焰纹章Engage中的武器强化机制。玩家可以通过纹章士为武器添加专属刻印，改变武器的威力、重量、命中率、必杀率、回避率等属性。如何根据角色特点选择合适的刻印，成为武器培养与战术搭配中的一环。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.C2FDkZuk.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -103,8 +246,8 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
         <main>
           <table class="w-full table-fixed">
             <colgroup>
-              <col class="w-18" />
-              <col class="w-24" />
+              <col class="w-16" />
+              <col class="w-20" />
               <col class="w-32" />
               <col span="6" class="w-16" />
             </colgroup>
@@ -282,20 +425,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1iTlFh.webp"
-                    srcset="
-                      /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1iTlFh.webp 1x,
-                      /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1a5iIn.webp 2x
-                    "
-                    alt="初始"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1iTlFh.webp"
+                      srcset="
+                        /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1iTlFh.webp 1x,
+                        /_astro/%E5%88%9D%E5%A7%8B.D4cw0vNn_1a5iIn.webp 2x
+                      "
+                      alt="初始"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">初始</td>
                 <td class="text-sm">
@@ -305,30 +450,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +1
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +5
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +5
                 </td>
@@ -337,20 +484,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1hIics.webp"
-                    srcset="
-                      /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1hIics.webp 1x,
-                      /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1qxl9m.webp 2x
-                    "
-                    alt="声响"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1hIics.webp"
+                      srcset="
+                        /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1hIics.webp 1x,
+                        /_astro/%E5%A3%B0%E5%93%8D.hDNVvrq3_Z1qxl9m.webp 2x
+                      "
+                      alt="声响"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">声响</td>
                 <td class="text-sm">
@@ -360,26 +509,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -1
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +50
                 </td>
@@ -388,20 +543,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1514a3.webp"
-                    srcset="
-                      /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1514a3.webp 1x,
-                      /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_Vc1d9.webp  2x
-                    "
-                    alt="圣战"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1514a3.webp"
+                      srcset="
+                        /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_1514a3.webp 1x,
+                        /_astro/%E5%9C%A3%E6%88%98.BmQKPM2v_Vc1d9.webp  2x
+                      "
+                      alt="圣战"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">圣战</td>
                 <td class="text-sm">
@@ -411,27 +568,33 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -1
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
               </tr>
@@ -439,20 +602,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1ApRlb.webp"
-                    srcset="
-                      /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1ApRlb.webp 1x,
-                      /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1JeUi5.webp 2x
-                    "
-                    alt="系谱"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1ApRlb.webp"
+                      srcset="
+                        /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1ApRlb.webp 1x,
+                        /_astro/%E7%B3%BB%E8%B0%B1.Di2QTexV_Z1JeUi5.webp 2x
+                      "
+                      alt="系谱"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">系谱</td>
                 <td class="text-sm">
@@ -462,29 +627,33 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
               </tr>
@@ -492,20 +661,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_2SdKd.webp"
-                    srcset="
-                      /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_2SdKd.webp  1x,
-                      /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_Z5UObG.webp 2x
-                    "
-                    alt="封印"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_2SdKd.webp"
+                      srcset="
+                        /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_2SdKd.webp  1x,
+                        /_astro/%E5%B0%81%E5%8D%B0.CGQnMtaA_Z5UObG.webp 2x
+                      "
+                      alt="封印"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">封印</td>
                 <td class="text-sm">
@@ -515,27 +686,33 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +2
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   +8
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -30
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
               </tr>
@@ -543,20 +720,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E7%83%88%E7%81%AB.BRTzGc_g_IilbE.webp"
-                    srcset="
-                      /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_IilbE.webp 1x,
-                      /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_ztieK.webp 2x
-                    "
-                    alt="烈火"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E7%83%88%E7%81%AB.BRTzGc_g_IilbE.webp"
+                      srcset="
+                        /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_IilbE.webp 1x,
+                        /_astro/%E7%83%88%E7%81%AB.BRTzGc_g_ztieK.webp 2x
+                      "
+                      alt="烈火"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">烈火</td>
                 <td class="text-sm">
@@ -564,29 +743,33 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   <p class="text-brand-gray">第11章通关后</p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -3
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -2
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +40
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
               </tr>
@@ -594,49 +777,55 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZBWCQ2.webp"
-                    srcset="
-                      /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZBWCQ2.webp 1x,
-                      /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZKLFMV.webp 2x
-                    "
-                    alt="圣魔"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZBWCQ2.webp"
+                      srcset="
+                        /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZBWCQ2.webp 1x,
+                        /_astro/%E5%9C%A3%E9%AD%94.D88gO0ij_ZKLFMV.webp 2x
+                      "
+                      alt="圣魔"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">圣魔</td>
                 <td class="text-sm">
                   艾莉可
                   <p class="text-brand-gray">第16章通关后</p>
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +40
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
@@ -645,20 +834,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1PCnHc.webp"
-                    srcset="
-                      /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1PCnHc.webp 1x,
-                      /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1GNkKi.webp 2x
-                    "
-                    alt="苍炎"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1PCnHc.webp"
+                      srcset="
+                        /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1PCnHc.webp 1x,
+                        /_astro/%E8%8B%8D%E7%82%8E.DEtaR4bl_1GNkKi.webp 2x
+                      "
+                      alt="苍炎"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">苍炎</td>
                 <td class="text-sm">
@@ -666,25 +857,33 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   <p class="text-brand-gray">第13章通关后</p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +3
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   +15
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
               </tr>
@@ -692,20 +891,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2nQiKp.webp"
-                    srcset="
-                      /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2nQiKp.webp 1x,
-                      /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2f2fNv.webp 2x
-                    "
-                    alt="拂晓"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2nQiKp.webp"
+                      srcset="
+                        /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2nQiKp.webp 1x,
+                        /_astro/%E6%8B%82%E6%99%93.B7mhtYLS_2f2fNv.webp 2x
+                      "
+                      alt="拂晓"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">拂晓</td>
                 <td class="text-sm">
@@ -715,28 +916,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -3
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -1
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +40
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
@@ -745,20 +950,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E8%A7%89%E9%86%92.BVCHTv8I_2dWvD3.webp"
-                    srcset="
-                      /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_2dWvD3.webp 1x,
-                      /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_258sG9.webp 2x
-                    "
-                    alt="觉醒"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E8%A7%89%E9%86%92.BVCHTv8I_2dWvD3.webp"
+                      srcset="
+                        /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_2dWvD3.webp 1x,
+                        /_astro/%E8%A7%89%E9%86%92.BVCHTv8I_258sG9.webp 2x
+                      "
+                      alt="觉醒"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">觉醒</td>
                 <td class="text-sm">
@@ -766,29 +973,33 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   <p class="text-brand-gray">第11章通关后</p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +30
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +30
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
               </tr>
@@ -796,20 +1007,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZOxNPa.webp"
-                    srcset="
-                      /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZOxNPa.webp 1x,
-                      /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZXmQM4.webp 2x
-                    "
-                    alt="选择"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZOxNPa.webp"
+                      srcset="
+                        /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZOxNPa.webp 1x,
+                        /_astro/%E9%80%89%E6%8B%A9.CpjhTV0e_ZXmQM4.webp 2x
+                      "
+                      alt="选择"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">选择</td>
                 <td class="text-sm">
@@ -817,28 +1030,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   <p class="text-brand-gray">第15章通关后</p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -2
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +30
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +30
                 </td>
@@ -847,51 +1064,55 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Xf9is.webp"
-                    srcset="
-                      /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Xf9is.webp 1x,
-                      /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Oq6ly.webp 2x
-                    "
-                    alt="风花"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Xf9is.webp"
+                      srcset="
+                        /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Xf9is.webp 1x,
+                        /_astro/%E9%A3%8E%E8%8A%B1.EhgUJmQt_Oq6ly.webp 2x
+                      "
+                      alt="风花"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">风花</td>
                 <td class="text-sm">
                   贝雷特
                   <p class="text-brand-gray">第14章通关后</p>
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   +2
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +30
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +30
                 </td>
@@ -900,20 +1121,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_25JDxO.webp"
-                    srcset="
-                      /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_25JDxO.webp 1x,
-                      /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_1VUAAU.webp 2x
-                    "
-                    alt="绊炎"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_25JDxO.webp"
+                      srcset="
+                        /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_25JDxO.webp 1x,
+                        /_astro/%E7%BB%8A%E7%82%8E.BKOOlYD5_1VUAAU.webp 2x
+                      "
+                      alt="绊炎"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">绊炎</td>
                 <td class="text-sm">
@@ -921,32 +1144,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   <p class="text-brand-gray">第22章通关后</p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
@@ -955,20 +1178,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1NACdF.webp"
-                    srcset="
-                      /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1NACdF.webp 1x,
-                      /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1ELzgL.webp 2x
-                    "
-                    alt="三鼎"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1NACdF.webp"
+                      srcset="
+                        /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1NACdF.webp 1x,
+                        /_astro/%E4%B8%89%E9%BC%8E.CyOUYaRZ_1ELzgL.webp 2x
+                      "
+                      alt="三鼎"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">
                   三鼎<span
@@ -983,31 +1208,33 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +10
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
               </tr>
@@ -1015,20 +1242,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1yIBwI.webp"
-                    srcset="
-                      /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1yIBwI.webp 1x,
-                      /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1HxEtC.webp 2x
-                    "
-                    alt="龙姬"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1yIBwI.webp"
+                      srcset="
+                        /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1yIBwI.webp 1x,
+                        /_astro/%E9%BE%99%E5%A7%AC.Bd8Nxbqg_Z1HxEtC.webp 2x
+                      "
+                      alt="龙姬"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">
                   龙姬<span
@@ -1043,26 +1272,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +2
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
@@ -1071,20 +1306,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_MfnjP.webp"
-                    srcset="
-                      /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_MfnjP.webp 1x,
-                      /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_DqkmV.webp 2x
-                    "
-                    alt="天雷"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_MfnjP.webp"
+                      srcset="
+                        /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_MfnjP.webp 1x,
+                        /_astro/%E5%A4%A9%E9%9B%B7.7KoQ2BLq_DqkmV.webp 2x
+                      "
+                      alt="天雷"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">
                   天雷<span
@@ -1099,28 +1336,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +3
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   +3
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -30
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -30
                 </td>
@@ -1129,20 +1370,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1Bcsn5.webp"
-                    srcset="
-                      /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1Bcsn5.webp 1x,
-                      /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1snpqb.webp 2x
-                    "
-                    alt="贤风"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1Bcsn5.webp"
+                      srcset="
+                        /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1Bcsn5.webp 1x,
+                        /_astro/%E8%B4%A4%E9%A3%8E.BNK8KkbZ_1snpqb.webp 2x
+                      "
+                      alt="贤风"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">
                   贤风<span
@@ -1157,26 +1400,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +2
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -10
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
@@ -1185,20 +1434,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_18alJ8.webp"
-                    srcset="
-                      /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_18alJ8.webp 1x,
-                      /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_YliMe.webp  2x
-                    "
-                    alt="暗夜"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_18alJ8.webp"
+                      srcset="
+                        /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_18alJ8.webp 1x,
+                        /_astro/%E6%9A%97%E5%A4%9C.CBBiYQq4_YliMe.webp  2x
+                      "
+                      alt="暗夜"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">
                   暗夜<span
@@ -1213,30 +1464,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   +1
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +30
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
@@ -1245,20 +1498,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_27lAJc.webp"
-                    srcset="
-                      /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_27lAJc.webp 1x,
-                      /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_1XwxMi.webp 2x
-                    "
-                    alt="牵绊"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_27lAJc.webp"
+                      srcset="
+                        /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_27lAJc.webp 1x,
+                        /_astro/%E7%89%B5%E7%BB%8A.BzJGvyHC_1XwxMi.webp 2x
+                      "
+                      alt="牵绊"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">
                   牵绊<span
@@ -1271,28 +1526,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   <p class="text-brand-gray">【DLC】神龙之章 圣王 通关后。</p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -1
                 </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
-                  0
-                </td>
-                <td class="font-nums tabular-nums text-right tracking-wider">
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
                   0
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider"
+                >
+                  0
+                </td>
+                <td
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
@@ -1301,20 +1560,22 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                 class="[&amp;&gt;td]:py-2 [&amp;&gt;td]:px-3 [&amp;&gt;td]:border [&amp;&gt;td]:border-brand-border hover:bg-brand-lightblue"
               >
                 <td>
-                  <img
-                    src="/_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_19DMAb.webp"
-                    srcset="
-                      /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_19DMAb.webp 1x,
-                      /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_10OJDh.webp 2x
-                    "
-                    alt="英雄"
-                    data-astro-cid-zennbdu3="true"
-                    loading="lazy"
-                    decoding="async"
-                    width="48"
-                    height="48"
-                    class="thumb"
-                  />
+                  <div class="flex justify-center">
+                    <img
+                      src="/_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_19DMAb.webp"
+                      srcset="
+                        /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_19DMAb.webp 1x,
+                        /_astro/%E8%8B%B1%E9%9B%84.Nl9Ku2bQ_10OJDh.webp 2x
+                      "
+                      alt="英雄"
+                      data-astro-cid-zennbdu3="true"
+                      loading="lazy"
+                      decoding="async"
+                      width="48"
+                      height="48"
+                      class="thumb"
+                    />
+                  </div>
                 </td>
                 <td class="text-xl font-medium">
                   英雄<span
@@ -1329,32 +1590,32 @@ exports[`built emgrave page snapshots > matches the full HTML snapshot for engra
                   </p>
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +1
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   -2
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-emblem"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-emblem"
                 >
                   -20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>
                 <td
-                  class="font-nums tabular-nums text-right tracking-wider text-kind-character"
+                  class="font-nums tabular-nums text-[1.25rem] text-right tracking-wider text-kind-character"
                 >
                   +20
                 </td>

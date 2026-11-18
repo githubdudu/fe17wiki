@@ -42,8 +42,9 @@ the target folder should be src/data
 [] Chapters list
   [x] Mine chapters data from github
   [x] Add log, emblems, characters
-  [] Add Master Seal info to the Chapters
-  [] Add Chapter list on Chapter pages
+  [x] Add Chapter list on Chapter pages
+  [] Add return emblems
+  [] Add Master Seal, items info to the Chapters
   [] Add individual Chapter pages
   [x] Chapters timeline
   [x] DLC tag

@@ -1,0 +1,76 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NavLayout from "../../components/NavLayout.astro";
+import ChapterSubnav from "../../components/ChapterSubnav.astro";
+import Thumb from "../../components/Thumb.astro";
+
+import {
+  mainChapters,
+  paralogueChapters,
+  divineChapters,
+  xenologueChapters,
+} from "./_data";
+---
+
+<BaseLayout
+  title="章节列表"
+  description="《火焰纹章结合》全部主线、外传、神龙之章与邪龙之章章节列表，包含地点、胜利条件、失败条件和解锁条件。"
+>
+  <NavLayout>
+    <div class="chapters">
+      <h1 class="text-2xl font-medium my-4">章节</h1>
+      <ChapterSubnav />
+      <div class="overflow-x-auto">
+        <section class="main-chapters">
+          <h2 class="text-xl font-medium my-1">主线章节</h2>
+          <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
+            <thead class="text-base">
+              <tr class="border-y border-brand-border bg-brand-lightblue">
+                <th class="px-3 py-2 font-medium">标题</th>
+                <th class="px-3 py-2 font-medium">胜利条件</th>
+                <th class="px-3 py-2 font-medium">新角色</th>
+                <th class="px-3 py-2 font-medium">新纹章士</th>
+              </tr>
+            </thead>
+            <tbody class="text-sm">
+              {mainChapters.map((chapter) => (
+                <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                  <td class="whitespace-nowrap px-3 py-2 flex flex-row gap-1 flex-wrap">
+                    <div>{chapter["name"]}</div>
+                    <div>{chapter["title"] || "—"}</div>
+                  </td>
+                  <td class="px-3 py-2">{chapter["objective"] || "—"}</td>
+                  <td class="px-3 py-2">
+                    <ul class="flex items-center gap-1 flex-wrap">
+                      {chapter["newChars"].map((ch) => (
+                        <li id={ch.name} title={ch.name}>
+                          <a class="flex flex-row items-center text-nowrap">
+                            <Thumb size={24} src={ch.img} alt={ch.name} />
+                            <span>{ch.name}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </td>
+                  <td class="px-3 py-2">
+                    <ul class="flex items-center gap-1 flex-wrap">
+                      {chapter["newEmblems"].map((em) => (
+                        <li id={em.name} title={em.name}>
+                          <a class="flex flex-row">
+                            <Thumb size={24} src={em.img} alt={em.name} />
+                            <span>{em.name}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+  </NavLayout>
+</BaseLayout>
+

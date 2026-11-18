@@ -62,16 +62,159 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
       }
     </style>
     <style>
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/6bce4b6958a28d47.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 100;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/9ef5321bb3932f42.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 300;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/99fd83d6d6fbfcf3.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/c7b101e8d6b487b5.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/fd12903b8798809e.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/f4fb24af4cfa11bb.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 800;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/8fd19fc0170871e1.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 900;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 100;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 300;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 400;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 800;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 900;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
       :root {
-        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+        --font-fzlthei:
+          方正兰亭黑-05e3cf66e95c866c,
+          "方正兰亭黑-05e3cf66e95c866c fallback: Arial",
+          "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold", sans-serif;
       }
     </style>
+    <link
+      rel="preload"
+      href="/_astro/fonts/99fd83d6d6fbfcf3.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/_astro/fonts/fd12903b8798809e.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
     <title>特技列表 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="火焰纹章 Engage 中的特技系统概览，包含个人特技、兵种特技、纹章士同步特技、继承特技、结合特技及结合指令技等分类。《火焰纹章 Engage》的技能系统强调技能继承与自由搭配。除了角色自身和职业所提供的固有技能外，玩家还可以通过纹章士羁绊解锁各种特殊能力，并消耗 SP 将其永久继承。不同纹章士提供的技能涵盖属性强化、攻击、防御和机动性等多个方面。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.C2FDkZuk.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;

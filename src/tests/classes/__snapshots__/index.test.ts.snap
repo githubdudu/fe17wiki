@@ -62,16 +62,159 @@ exports[`built classes page snapshots > matches the full HTML snapshot for the c
       }
     </style>
     <style>
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/6bce4b6958a28d47.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 100;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/9ef5321bb3932f42.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 300;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/99fd83d6d6fbfcf3.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/c7b101e8d6b487b5.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/fd12903b8798809e.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/f4fb24af4cfa11bb.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 800;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 方正兰亭黑-05e3cf66e95c866c;
+        src: url("/_astro/fonts/8fd19fc0170871e1.ttf") format("truetype");
+        font-display: swap;
+        font-weight: 900;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 100;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 300;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 400;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 107.7766%;
+        ascent-override: 82.9987%;
+        descent-override: 24.2835%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 800;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 900;
+        font-style: normal;
+        size-adjust: 100.1017%;
+        ascent-override: 89.3622%;
+        descent-override: 26.1453%;
+        line-gap-override: 0%;
+      }
       :root {
-        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+        --font-fzlthei:
+          方正兰亭黑-05e3cf66e95c866c,
+          "方正兰亭黑-05e3cf66e95c866c fallback: Arial",
+          "方正兰亭黑-05e3cf66e95c866c fallback: Arial Bold", sans-serif;
       }
     </style>
+    <link
+      rel="preload"
+      href="/_astro/fonts/99fd83d6d6fbfcf3.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/_astro/fonts/fd12903b8798809e.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
     <title>兵种列表 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="兵种列表页面 |《火焰纹章结合》采用初级兵种与高级兵种相结合的职业系统，包含 20 种初级兵种和 27 种高级兵种，其中一些是王子公主们的专属职业。涵盖骑士、弓箭手、魔法师、飞行单位、重甲兵等多种类型。每种职业都有独特的武器、战斗定位和专属技能。玩家可以自由搭配角色和职业。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.C2FDkZuk.css" />
     <style>
       .ranks[data-astro-cid-je7xwjqt] {
         flex-wrap: wrap;

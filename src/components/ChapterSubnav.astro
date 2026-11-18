@@ -1,0 +1,24 @@
+---
+const isListPage = Astro.url.pathname === "/chapters/list";
+const linkClass =
+  "flex-1 border-b-2 px-3 py-2 text-center font-medium hover:bg-brand-hover hover:text-brand-black focus-visible:outline-2 focus-visible:outline-brand-orange";
+const inactiveClass = "border-transparent text-brand-gray";
+const activeClass = "border-brand-orange text-brand-black";
+---
+
+<nav aria-label="章节导航" class="my-3 flex border-y border-brand-border">
+  <a
+    href="/chapters"
+    aria-current={!isListPage ? "page" : undefined}
+    class={`${linkClass} ${!isListPage ? activeClass : inactiveClass}`}
+  >
+    章节流程
+  </a>
+  <a
+    href="/chapters/list"
+    aria-current={isListPage ? "page" : undefined}
+    class={`${linkClass} ${isListPage ? activeClass : inactiveClass}`}
+  >
+    章节列表
+  </a>
+</nav>

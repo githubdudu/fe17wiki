@@ -28,12 +28,12 @@ export default defineConfig({
       options: {
         variants: [
           {
-            src: ["src/assets/fonts/方正兰亭纤黑_GBK.TTF"],
+            src: ["src/assets/fonts/方正兰亭纤黑_GBK.ttf"],
             weight: 100,
             display: "swap",
           },
           {
-            src: ["src/assets/fonts/方正兰亭细黑_GBK_M.TTF"],
+            src: ["src/assets/fonts/方正兰亭细黑_GBK_M.ttf"],
             weight: 300,
             display: "swap",
           },
@@ -43,12 +43,12 @@ export default defineConfig({
             display: "swap",
           },
           {
-            src: ["src/assets/fonts/方正兰亭中黑_GBK.TTF"],
+            src: ["src/assets/fonts/方正兰亭中黑_GBK.ttf"],
             weight: 500,
             display: "swap",
           },
           {
-            src: ["src/assets/fonts/方正兰亭粗黑_GBK.TTF"],
+            src: ["src/assets/fonts/方正兰亭粗黑_GBK.ttf"],
             weight: 700,
             display: "swap",
           },
@@ -58,7 +58,7 @@ export default defineConfig({
             display: "swap",
           },
           {
-            src: ["src/assets/fonts/方正兰亭特黑_GBK.TTF"],
+            src: ["src/assets/fonts/方正兰亭特黑_GBK.ttf"],
             weight: 900,
             display: "swap",
           },

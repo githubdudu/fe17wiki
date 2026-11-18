@@ -1,0 +1,22 @@
+---
+
+// <p>胜利条件/Objectives</p>
+// <p>失败条件/Defeat</p>
+// <p>地点/Place</p>
+// <p>奖励</p>
+// <p>新角色</p>
+// <p>新纹章士</p>
+// <p>回归纹章士</p>
+// <p>可获得物品</p>
+// <p>日志开始begining log</p>
+// <p>故事概要plot</p>
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  const chapters = await getCollection("chapters");
+  return chapters.map((c) => ({
+    params: { id: c.id },
+    props: { chapter: c },
+  }));
+}
+---
