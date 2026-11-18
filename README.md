@@ -52,10 +52,11 @@ the target folder should be src/data
 [] Tools
   [x] Team builder
 
+## Miscellaneous
 [x] Remove non-english comments
-  
 [x] Add meta data for all pages
 [x] Fonts for Simplified Chinese and Numbers
+[x] Use Astro fonts import
 
 ## Map to Master 大师证
 第六章外传：秘密地旅行商人，地图下方靠右边宝箱可获取
