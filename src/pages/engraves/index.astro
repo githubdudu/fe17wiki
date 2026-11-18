@@ -31,8 +31,8 @@ const negtiveSign = (val: number) => {
     <main>
       <table class="w-full table-fixed">
         <colgroup>
-          <col class="w-18" />
-          <col class="w-24" />
+          <col class="w-16" />
+          <col class="w-20" />
           <col class="w-32" />
           <col span="6" class="w-16" />
         </colgroup>
@@ -103,11 +103,13 @@ const negtiveSign = (val: number) => {
           {engraves.map((engrave) => (
             <tr class="[&>td]:py-2 [&>td]:px-3 [&>td]:border [&>td]:border-brand-border hover:bg-brand-lightblue">
               <td>
+                <div class="flex justify-center">
                   <Thumb
                     src={engrave.data["图标"]}
                     alt={engrave.data["刻印"]}
                     size={48}
                   />
+                </div>
               </td>
               <td class="text-xl font-medium">
                 {engrave.data["刻印"]}
@@ -117,9 +119,10 @@ const negtiveSign = (val: number) => {
                 {engrave.data["id"]}
                 <p class="text-brand-gray">{engrave.data["availablility"]}</p>
               </td>
+              {/* Adjust the numbers bigger to align with 16px. Because the Barlow font digits are smaller that Hanzi */}
               <td
                 class:list={[
-                  "font-nums tabular-nums text-right tracking-wider",
+                  "font-nums tabular-nums text-[1.25rem] text-right tracking-wider",
                   positiveSign(parseInt(engrave.data["威力"])),
                 ]}
               >
@@ -127,7 +130,7 @@ const negtiveSign = (val: number) => {
               </td>
               <td
                 class:list={[
-                  "font-nums tabular-nums text-right tracking-wider",
+                  "font-nums tabular-nums text-[1.25rem] text-right tracking-wider",
                   negtiveSign(parseInt(engrave.data["重量"])),
                 ]}
               >
@@ -135,7 +138,7 @@ const negtiveSign = (val: number) => {
               </td>
               <td
                 class:list={[
-                  "font-nums tabular-nums text-right tracking-wider",
+                  "font-nums tabular-nums text-[1.25rem] text-right tracking-wider",
                   positiveSign(parseInt(engrave.data["命中"])),
                 ]}
               >
@@ -143,7 +146,7 @@ const negtiveSign = (val: number) => {
               </td>
               <td
                 class:list={[
-                  "font-nums tabular-nums text-right tracking-wider",
+                  "font-nums tabular-nums text-[1.25rem] text-right tracking-wider",
                   positiveSign(parseInt(engrave.data["必杀"])),
                 ]}
               >
@@ -151,7 +154,7 @@ const negtiveSign = (val: number) => {
               </td>
               <td
                 class:list={[
-                  "font-nums tabular-nums text-right tracking-wider",
+                  "font-nums tabular-nums text-[1.25rem] text-right tracking-wider",
                   positiveSign(parseInt(engrave.data["回避"])),
                 ]}
               >
@@ -159,7 +162,7 @@ const negtiveSign = (val: number) => {
               </td>
               <td
                 class:list={[
-                  "font-nums tabular-nums text-right tracking-wider",
+                  "font-nums tabular-nums text-[1.25rem] text-right tracking-wider",
                   positiveSign(parseInt(engrave.data["必避"])),
                 ]}
               >
