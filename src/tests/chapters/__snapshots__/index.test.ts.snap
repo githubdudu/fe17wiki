@@ -9,20 +9,69 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>章节流程 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="《火焰纹章结合》全部章节流程：主线序章到第26章，外传与神龙之章、邪龙之章 DLC 在哪一章解锁，以及每一章加入的角色和纹章士。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .timeline-dot[data-astro-cid-mloacws5]:before {
         content: "";
@@ -4187,17 +4236,6 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
               </div>
             </li>
           </ol>
-          <h2 class="text-xl font-medium my-4">章节列表</h2>
-          <p>胜利条件/Objectives</p>
-          <p>失败条件/Defeat</p>
-          <p>地点/Place</p>
-          <p>奖励</p>
-          <p>新角色</p>
-          <p>新纹章士</p>
-          <p>回归纹章士</p>
-          <p>可获得物品</p>
-          <p>日志开始begining log</p>
-          <p>故事概要plot</p>
         </div>
       </main>
     </div>

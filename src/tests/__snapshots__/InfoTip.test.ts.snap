@@ -2,7 +2,7 @@
 
 exports[`InfoTip markup > renders an accessible popover with its title and content 1`] = `
 "<button
-  class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+  class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
   type="button"
   popovertarget="tip-test"
   aria-label="战斗类型：说明"

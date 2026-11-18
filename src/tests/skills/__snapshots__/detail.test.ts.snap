@@ -9,17 +9,66 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 战之血 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="HP未达到最大值时，必杀+10。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -181,17 +230,66 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 神龙团结 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="相邻我方单位的造成伤害+3，所受伤害-1。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -351,20 +449,69 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 月光 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="攻击时，一定几率无视敌人1/2的防守与魔防（几率为“技巧”%）"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -503,20 +650,69 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 背理之法 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="自身发动攻击时，若敌人的攻击类型（物理攻击、魔道书）与自身不同，速度+3"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -655,20 +851,69 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 神雷 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="自身使用雷电攻击时，将连续攻击两次（狂雷、托隆除外）"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -807,17 +1052,66 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 风神 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="自身的HP为最大值时，弓的射程+1" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -956,17 +1250,66 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 再移动 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="行动后可额外移动2格。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1103,20 +1446,69 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 身体接触 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="行动结束或待命时，回复相邻我方单位5HP，并稍微提升支援值。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1255,17 +1647,66 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 计策：女神之舞 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="使相邻4格内的我方单位再次行动。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1417,20 +1858,69 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 霸克·天空 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="舍弃反击使防守、魔防+5，并于下回合对周围2格施展范围攻击，回复伤害30%的HP，仅限持剑、斧。（可清除地形“瘴气”效果）"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1576,20 +2066,69 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 牵绊之盾 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="可使用“牵绊之盾”指令，80%几率使敌人对相邻我方单位的首次攻击无效"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1736,17 +2275,66 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 神龙加护 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="使所有对自身的克制效果无效。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1885,17 +2473,66 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 回避+30 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="回避提升30。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -2032,17 +2669,66 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技: 速度+3 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="速度提升3。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;

@@ -9,20 +9,69 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content="Astro v7.4.2" />
-    <!-- Preload fonts for better performance -->
-    <!-- Barlow for digitals  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap"
-    />
+    <!-- fonts now handled by Astro config -->
+    <style>
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/0ffb0f71223a0f20.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 500;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: Barlow-7a848496f417e3c5;
+        src: url("/_astro/fonts/8fb839e5aa1fbd4d.woff2") format("woff2");
+        font-display: swap;
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial";
+        src: local("Arial");
+        font-display: swap;
+        font-weight: 500;
+        font-style: normal;
+        size-adjust: 97.8015%;
+        ascent-override: 102.2479%;
+        descent-override: 20.4496%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Barlow-7a848496f417e3c5 fallback: Arial Bold";
+        src: local("Arial Bold");
+        font-display: swap;
+        font-weight: 700;
+        font-style: normal;
+        size-adjust: 90.837%;
+        ascent-override: 110.0873%;
+        descent-override: 22.0175%;
+        line-gap-override: 0%;
+      }
+      :root {
+        --font-barlow:
+          Barlow-7a848496f417e3c5, "Barlow-7a848496f417e3c5 fallback: Arial",
+          "Barlow-7a848496f417e3c5 fallback: Arial Bold", sans-serif;
+      }
+    </style>
+    <style>
+      :root {
+        --font-fzlthei: 方正兰亭黑-26c323de350f88e7, sans-serif;
+      }
+    </style>
     <title>特技列表 - 火焰纹章结合 Engage Wiki</title>
     <meta
       name="description"
       content="火焰纹章 Engage 中的特技系统概览，包含个人特技、兵种特技、纹章士同步特技、继承特技、结合特技及结合指令技等分类。《火焰纹章 Engage》的技能系统强调技能继承与自由搭配。除了角色自身和职业所提供的固有技能外，玩家还可以通过纹章士羁绊解锁各种特殊能力，并消耗 SP 将其永久继承。不同纹章士提供的技能涵盖属性强化、攻击、防御和机动性等多个方面。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.BeDpXJ0B.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.BAjprhNF.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -91,7 +140,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
           >
             个人特技<span class="ml-2 font-medium text-black/70">共41个</span
             ><button
-              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
               type="button"
               popovertarget="info-type-0"
               aria-label="个人特技：说明"
@@ -1676,7 +1725,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
           >
             兵种特技<span class="ml-2 font-medium text-black/70">共35个</span
             ><button
-              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
               type="button"
               popovertarget="info-type-1"
               aria-label="兵种特技：说明"
@@ -3142,7 +3191,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
             纹章士-同步特技<span class="ml-2 font-medium text-black/70"
               >共100个</span
             ><button
-              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
               type="button"
               popovertarget="info-type-2"
               aria-label="纹章士-同步特技：说明"
@@ -6987,7 +7036,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
             纹章士-继承特技<span class="ml-2 font-medium text-black/70"
               >共189个</span
             ><button
-              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
               type="button"
               popovertarget="info-type-3"
               aria-label="纹章士-继承特技：说明"
@@ -14017,7 +14066,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
             纹章士-结合特技<span class="ml-2 font-medium text-black/70"
               >共24个</span
             ><button
-              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
               type="button"
               popovertarget="info-type-4"
               aria-label="纹章士-结合特技：说明"
@@ -14951,7 +15000,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
             纹章士-结合指令技<span class="ml-2 font-medium text-black/70"
               >共20个</span
             ><button
-              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
               type="button"
               popovertarget="info-type-5"
               aria-label="纹章士-结合指令技：说明"
@@ -15754,7 +15803,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
             牵绊戒指特技<span class="ml-2 font-medium text-black/70"
               >共28个</span
             ><button
-              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-[Barlow] font-bold text-xs"
+              class="inline-grid place-items-center cursor-pointer inset-ring rounded-full size-4 mx-1 hover:bg-brand-gray hover:text-white focus-visible:outline-3 focus-visible:outline-brand-orange focus-visible:outline-offset-2 text-brand-gray font-nums font-bold text-xs"
               type="button"
               popovertarget="info-type-6"
               aria-label="牵绊戒指特技：说明"
