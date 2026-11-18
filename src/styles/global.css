@@ -98,5 +98,5 @@
   --color-kind-row: #5d6478;
   --color-kind-pool: #5d6478;
 
-  --font-nums: "Barlow", system-ui, sans-serif;
+  --font-nums: var(--font-barlow), system-ui, sans-serif;
 }
