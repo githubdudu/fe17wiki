@@ -50,6 +50,8 @@ the target folder should be src/data
   [x] DLC tag
 [x] Add engrave page
   [x] DLC tag
+[] Items list page
+[] Material List page
 [] Tools
   [x] Team builder
 
@@ -58,6 +60,20 @@ the target folder should be src/data
 [x] Add meta data for all pages
 [x] Fonts for Simplified Chinese and Numbers
 [x] Use Astro fonts import
+
+## Chapters Plan
+// <p>胜利条件/Objectives</p>
+// <p>失败条件/Defeat</p>
+// <p>地点/Place</p>
+// <p>奖励</p>
+// <p>新角色</p>
+// <p>新纹章士</p>
+// <p>回归纹章士</p>
+// <p>可获得物品</p>
+// <p>日志开始begining log</p>
+// <p>故事概要plot</p>
+// 可出场人数p
+// 敌人数量统计
 
 ## Map to Master 大师证
 第六章外传：秘密地旅行商人，地图下方靠右边宝箱可获取
