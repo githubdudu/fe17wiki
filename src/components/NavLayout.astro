@@ -46,6 +46,12 @@ const hasSidebar = Astro.slots.has("sidebar");
       章节流程
     </a>
     <a
+      href="/items"
+      aria-current={path.startsWith("/items") ? "page" : undefined}
+    >
+      物品
+    </a>
+    <a
       href="/team"
       aria-current={path.startsWith("/team") ? "page" : undefined}
     >

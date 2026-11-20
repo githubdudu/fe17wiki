@@ -236,6 +236,7 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -600,6 +601,7 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -965,6 +967,7 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -1309,6 +1312,7 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -1653,6 +1657,7 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -1994,6 +1999,7 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -2335,6 +2341,7 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -2677,6 +2684,7 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -3018,6 +3026,7 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -3375,6 +3384,7 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -3726,6 +3736,7 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -4075,6 +4086,7 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -4416,6 +4428,7 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>
@@ -4755,6 +4768,7 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>

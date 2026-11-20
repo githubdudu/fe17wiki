@@ -3,11 +3,13 @@ import { file } from "astro/loaders";
 import { z } from "astro/zod";
 import { parse } from "csv-parse/sync";
 
-const csvSchema = (headers: string[]) =>
-  z.object({
-    ...Object.fromEntries(headers.map((header) => [header, z.string()])),
-    order: z.number(),
-  });
+const csvSchema = <const Headers extends readonly string[]>(headers: Headers) => {
+  const fields = Object.fromEntries(
+    headers.map((header) => [header, z.string()]),
+  ) as { [Key in Headers[number]]: z.ZodString };
+
+  return z.object({ ...fields, order: z.number() });
+};
 
 const characters = defineCollection({
   loader: file('src/data/characters.csv',
@@ -99,10 +101,10 @@ const items = defineCollection({
     {
       parser: (text) =>
         parse<Record<string, string>>(text, { columns: true, bom: true, skip_empty_lines: true })
-          .map((r, i) => ({ ...r, id: String(i), order: i })),
+          .map((r, i) => ({ ...r, order: i })),
     }
   ),
-  schema: csvSchema(["Category", "Name", "Uses", "Price", "Notes/Description", "id"]),
+  schema: csvSchema(["id", "category", "name", "uses", "price", "notes/description", "image"]),
 })
 
 export const collections = { characters, skills, classes, emblems, chapters, engraves, emblemBonds, items };

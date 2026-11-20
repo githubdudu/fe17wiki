@@ -226,6 +226,7 @@ exports[`built team page snapshots > matches the full HTML snapshot for the team
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" aria-current="page" data-astro-cid-entc4gyn
           >阵容搭配</a
         >

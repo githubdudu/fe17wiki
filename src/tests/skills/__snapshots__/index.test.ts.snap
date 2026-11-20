@@ -239,6 +239,7 @@ exports[`built skills page snapshots > matches the full HTML snapshot for skills
         ><a href="/emblems" data-astro-cid-entc4gyn>纹章士</a
         ><a href="/engraves" data-astro-cid-entc4gyn>刻印</a
         ><a href="/chapters" data-astro-cid-entc4gyn>章节流程</a
+        ><a href="/items" data-astro-cid-entc4gyn>物品</a
         ><a href="/team" data-astro-cid-entc4gyn>阵容搭配</a>
       </nav>
       <main data-astro-cid-entc4gyn>

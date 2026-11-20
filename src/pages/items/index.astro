@@ -1,0 +1,55 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NavLayout from "../../components/NavLayout.astro";
+import { getCollection } from "astro:content";
+import Thumb from "../../components/Thumb.astro";
+
+// Astro collections
+const itemsCollection = (await getCollection("items"))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((item) => item.data);
+const consumables = itemsCollection.filter(
+  (item) => item.category === "consumables",
+);
+
+console.log(consumables);
+---
+
+<BaseLayout
+  title="物品"
+  description="游戏中详细物品信息，包括道具、材料和武器。说明了它们的用途，价格和获取方式。"
+>
+  <NavLayout>
+    <h1 class="text-2xl font-medium my-4">物品</h1>
+    <div class="overflow-x-auto flex flex-col gap-6">
+      <section class="consumables">
+        <h2 class="text-xl font-medium my-1">道具列表</h2>
+        <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
+          <thead class="text-base">
+            <tr class="border-y border-brand-border bg-brand-lightblue">
+              <th class="px-3 py-2 font-medium">名称</th>
+              <th class="px-3 py-2 font-medium">可用次数</th>
+              <th class="px-3 py-2 font-medium">价格</th>
+              <th class="px-3 py-2 font-medium">说明</th>
+            </tr>
+          </thead>
+          <tbody class="text-sm">
+            {consumables.map((co) => (
+              <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                <td class="whitespace-nowrap px-3 py-2 inline-flex gap-1">
+                  <Thumb src={co.image} alt={co.name} size={16} />
+                  {co.name}
+                </td>
+                <td class="px-3 py-2">{co.uses}</td>
+                <td class="px-3 py-2">{co.price}</td>
+                <td class="px-3 py-2">{co["notes/description"]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <!-- <h2>材料列表</h2>
+    <h2>武器列表</h2> -->
+  </NavLayout>
+</BaseLayout>
