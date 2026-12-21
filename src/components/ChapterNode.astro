@@ -36,12 +36,12 @@ const dlc = node.type === "divine" || node.type === "xenologue";
   data-description="chapter-node"
 >
   <div
-    class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+    class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
     data-description="chapter-header"
   >
     <div
       class:list={[
-        "timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2",
+        "timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap",
         {
           "dot-main": node.type === "main",
           "dot-paralogue": node.type === "paralogue",
@@ -50,26 +50,28 @@ const dlc = node.type === "divine" || node.type === "xenologue";
         },
       ]}
     >
-      <div class="flex gap-2">
+      <div class="flex gap-2 text-xl">
         <div class="font-bold">
           {node.name}
           {dlc && <DLCTag />}
         </div>
         <div>{node.title}</div>
       </div>
-      <ul class="flex items-center gap-1">
+      <ul class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue">
         {node.newChars.map((ch) => (
           <li id={ch.id} title={ch.name} class="hover:border-brand-blue border-2 border-transparent rounded-md">
-            <a href={`/characters/${ch.id}`}>
-              <Thumb size={36} src={ch.img} alt={ch.id} />
+            <a class="flex flex-row items-center" href={`/characters/${ch.id}`}>
+              <Thumb size={24} src={ch.img} alt={ch.id} />
+              {ch.name}
             </a>
           </li>
         ))}
 
         {node.newEmblems.map((em) => (
           <li id={em.name} title={em.name} class="hover:border-kind-emblem border-2 border-transparent rounded-md">
-            <a>
-              <Thumb size={36} src={em.img} alt={em.name} />
+            <a class="flex flex-row items-center">
+              <Thumb size={24} src={em.img} alt={em.name} />
+              {em.name}
             </a>
           </li>
         ))}
