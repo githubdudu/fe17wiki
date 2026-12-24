@@ -4,6 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import NavLayout from "../../components/NavLayout.astro";
 import Thumb from "../../components/Thumb.astro";
 import DLCTag from "../../components/DLCTag.astro";
+import { chapterList } from "./filters";
 
 const engravesCollection = await getCollection("engraves");
 const emblems = (await getCollection("emblems"))
@@ -40,10 +41,28 @@ const portraitsOf = (names: string) =>
       <span class="text-brand-gray text-md font-medium">{emblems.length}</span>
     </h1>
 
+    <label class="me-4">
+      可用性：
+      <select id="chapter-selector" class="ring-1">
+        {chapterList.map((chapter) => (
+          <option value={chapter.value}>{chapter.option}</option>
+        ))}
+      </select>
+      可使用的纹章士
+    </label>
+    <label>
+      <input id="DLC-selector" type="checkbox" checked />
+      包含DLC
+    </label>
+
     <ul class="emblems grid grid-cols-1 md:grid-cols-2 gap-3">
       {emblems.map((e) => {
         return (
-          <li class="card flex flex-col gap-3 border-2 border-brand-border rounded-md text-brand-black">
+          <li
+            data-name={e["纹章士"]}
+            data-dlc={Number(e["序号"]) >= 14}
+            class="card flex flex-col gap-3 border-2 border-brand-border rounded-md text-brand-black"
+          >
             <header class="flex whitespace-pre-line items-center gap-3 bg-brand-lightblue rounded-t-sm p-4">
               <div class="portraits flex flex-none [&>*+*]:-ml-3">
                 {portraitsOf(e["纹章士"]).map((src) => (
@@ -62,7 +81,7 @@ const portraitsOf = (names: string) =>
                       />
                     </span>
                   )}
-                  {e["序号"] >= 14 && <DLCTag />}
+                  {Number(e["序号"]) >= 14 && <DLCTag />}
                 </h2>
                 <p class="flex-2 flex flex-col justify-center text-xs text-brand-gray">
                   {e["登场作品"]}
@@ -101,3 +120,28 @@ const portraitsOf = (names: string) =>
     </ul>
   </NavLayout>
 </BaseLayout>
+
+<script>
+  import { availabilityCheck } from "./filters";
+
+  const chapterSelector =
+    document.querySelector<HTMLSelectElement>("#chapter-selector");
+  const DLCSelector = document.querySelector<HTMLInputElement>("#DLC-selector");
+  const emblemsList = document.querySelectorAll<HTMLLIElement>(".emblems li");
+
+  const callBack = () => {
+    const chapterOption = chapterSelector?.value;
+    const includeDLC = DLCSelector?.checked;
+
+    emblemsList.forEach((li) => {
+      const emblemName = li.dataset.name ?? "";
+      const isDLC = li.dataset.dlc === "true";
+      li.hidden =
+        (!!chapterOption && !availabilityCheck(chapterOption, emblemName)) ||
+        (!includeDLC && isDLC);
+    });
+  };
+  chapterSelector?.addEventListener("change", callBack);
+  DLCSelector?.addEventListener("change", callBack);
+  callBack();
+</script>
