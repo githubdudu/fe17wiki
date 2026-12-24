@@ -7,8 +7,10 @@ import DLCTag from "../../components/DLCTag.astro";
 
 import { getCollection } from "astro:content";
 
+import { chapterList } from "../emblems/filters";
+
 const engraves = (await getCollection("engraves")).sort(
-  (a, b) => a.data["序号"] - b.data["序号"],
+  (a, b) => Number(a.data["序号"]) - Number(b.data["序号"]),
 );
 
 const positiveSign = (val: number) => {
@@ -29,6 +31,21 @@ const negtiveSign = (val: number) => {
   <NavLayout>
     <h1 class="text-2xl font-medium my-4">纹章刻印</h1>
     <main>
+      <label class="me-4">
+        可用性：
+        <select id="chapter-selector" class="ring-1">
+          <option value="0">全部</option>
+          <option disabled>锻造店第6章解锁</option>
+          {chapterList.slice(7).map((chapter) => (
+            <option value={chapter.value}>{chapter.option}</option>
+          ))}
+        </select>
+        可在锻造店选择的刻印
+      </label>
+      <label>
+        <input id="DLC-selector" type="checkbox" checked />
+        包含DLC
+      </label>
       <table class="w-full table-fixed">
         <colgroup>
           <col class="w-16" />
@@ -99,9 +116,13 @@ const negtiveSign = (val: number) => {
             </th>
           </tr>
         </thead>
-        <tbody class="text-xl">
+        <tbody class="engraves text-xl">
           {engraves.map((engrave) => (
-            <tr class="[&>td]:py-2 [&>td]:px-3 [&>td]:border [&>td]:border-brand-border hover:bg-brand-lightblue">
+            <tr
+              data-name={engrave.data["id"]}
+              data-dlc={Number(engrave.data["序号"]) >= 14}
+              class="[&>td]:py-2 [&>td]:px-3 [&>td]:border [&>td]:border-brand-border hover:bg-brand-lightblue"
+            >
               <td>
                 <div class="flex justify-center">
                   <Thumb
@@ -174,3 +195,28 @@ const negtiveSign = (val: number) => {
     </main>
   </NavLayout>
 </BaseLayout>
+
+<script>
+  import { availabilityCheck } from "../emblems/filters";
+
+  const chapterSelector =
+    document.querySelector<HTMLSelectElement>("#chapter-selector");
+  const DLCSelector = document.querySelector<HTMLInputElement>("#DLC-selector");
+  const engravesList = document.querySelectorAll<HTMLLIElement>(".engraves tr");
+
+  const callBack = () => {
+    const chapterOption = chapterSelector?.value;
+    const includeDLC = DLCSelector?.checked;
+
+    engravesList.forEach((li) => {
+      const emblemName = li.dataset.name ?? "";
+      const isDLC = li.dataset.dlc === "true";
+      li.hidden =
+        (!!chapterOption && !availabilityCheck(chapterOption, emblemName)) ||
+        (!includeDLC && isDLC);
+    });
+  };
+  chapterSelector?.addEventListener("change", callBack);
+  DLCSelector?.addEventListener("change", callBack);
+  callBack();
+</script>

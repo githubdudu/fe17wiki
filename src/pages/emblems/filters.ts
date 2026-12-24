@@ -30,7 +30,7 @@ export const chapterList: { value: number; option: string }[] = [
   { value: 26, option: "第26章" },
 ];
 
-// Check the availability of an emblem or its engravein a specific chapter
+// Check the availability of an emblem or its engrave in a specific chapter
 export function availabilityCheck(chapterOption: string, emblemName: string): boolean {
   // null, undefined, or empty string means all chapters are available.
   if (!chapterOption) return true;
