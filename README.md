@@ -24,7 +24,7 @@ the target folder should be src/data
 4. Add index column if not present
 5. Some rows served as group names or types. Delete these rows and add columns to indicate the group or type.
 
-# Progress
+# Plan & Progress
 [x] Home page
   [x] Characters
   [] Classes
@@ -39,6 +39,7 @@ the target folder should be src/data
   [] grid layout
 [x] Emblems list
   [x] DLC tag
+  [x] Filter by chapter and DLC
 [] Chapters list
   [x] Mine chapters data from github
   [x] Add log, emblems, characters
@@ -50,7 +51,17 @@ the target folder should be src/data
   [x] DLC tag
 [x] Add engrave page
   [x] DLC tag
+  [x] Filter by chapter and DLC
 [] Items list page
+  [x] Weapons
+  [x] Staves
+  [x] Consumables
+  [] Materials
+  [] Food Ingredients
+  [] Miscellaneous
+  [] Meals
+  [] Key items
+  [] engage weapons
 [] Material List page
 [] Tools
   [x] Team builder
@@ -60,6 +71,10 @@ the target folder should be src/data
 [x] Add meta data for all pages
 [x] Fonts for Simplified Chinese and Numbers
 [x] Use Astro fonts import
+
+## Tasks queue
+1. Chapter walk through
+2. Key items on each chapter
 
 ## Chapters Plan
 // <p>胜利条件/Objectives</p>

@@ -101,10 +101,12 @@ const items = defineCollection({
     {
       parser: (text) =>
         parse<Record<string, string>>(text, { columns: true, bom: true, skip_empty_lines: true })
-          .map((r, i) => ({ ...r, order: i })),
+          .map((r, i) => ({ ...r, id: String(i), order: i })),
     }
   ),
-  schema: csvSchema(["id", "category", "name", "uses", "price", "notes/description", "image"]),
+  // table header of items.csv
+  // columns with lower case names are merged data from cn and en language. Upper case columns are original attributes from the Item_dump.xml.
+  schema: csvSchema(["key", "cn_name", "en_name", "help", "Tutorial", "Aid", "Kind", "group", "UseType", "WeaponAttr", "Icon", "Endurance", "Power", "Weight", "RangeI", "RangeO", "Distance", "Hit", "Critical", "Avoid", "Secure", "Enhance.Hp", "Enhance.Str", "Enhance.Tech", "Enhance.Quick", "Enhance.Luck", "Enhance.Def", "Enhance.Magic", "Enhance.Mdef", "Enhance.Phys", "Enhance.Move", "GrowRatio.Hp", "GrowRatio.Str", "GrowRatio.Tech", "GrowRatio.Quick", "GrowRatio.Luck", "GrowRatio.Def", "GrowRatio.Magic", "GrowRatio.Mdef", "GrowRatio.Phys", "GrowRatio.Move", "Price", "WeaponLevel", "RodType", "RodExp", "RateArena", "ShootEffect", "HitEffect", "CannonEffect", "AttackMotion", "OverlapTerrain", "EquipCondition", "Flag", "EquipSids", "PassiveSids", "GiveSids", "AddTarget", "AddRange", "AddType", "AddPower", "AddSids", "AddEffect", "AddHelp", "HighRankItem"])
 })
 
 export const collections = { characters, skills, classes, emblems, chapters, engraves, emblemBonds, items };
