@@ -211,7 +211,7 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
     />
     <title>特技: 战之血 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="HP未达到最大值时，必杀+10。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -255,8 +255,8 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
               /_astro/%E6%88%98%E4%B9%8B%E8%A1%80.C9i1sBvh_enCTL.webp   2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -286,8 +286,8 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
                 /_astro/panette.CVIzBhZE_1eugRh.webp  2x
               "
               alt
-              data-astro-cid-zennbdu3="true"
               loading="lazy"
+              data-astro-cid-zennbdu3="true"
               decoding="async"
               width="40"
               height="40"
@@ -576,7 +576,7 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
     />
     <title>特技: 神龙团结 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="相邻我方单位的造成伤害+3，所受伤害-1。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -620,8 +620,8 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
               /_astro/%E7%A5%9E%E9%BE%99%E5%9B%A2%E7%BB%93.Bv-7jsZL_2vScuL.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -651,8 +651,8 @@ exports[`built skill detail page snapshots > 个人特技: matches the full HTML
                 /_astro/alear.D0o6GltF_1aX8Ai.webp 2x
               "
               alt
-              data-astro-cid-zennbdu3="true"
               loading="lazy"
+              data-astro-cid-zennbdu3="true"
               decoding="async"
               width="40"
               height="40"
@@ -942,7 +942,7 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
       name="description"
       content="攻击时，一定几率无视敌人1/2的防守与魔防（几率为“技巧”%）"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -986,8 +986,8 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
               /_astro/%E6%9C%88%E5%85%89.HRxczNRg_ZUwRNS.webp  2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -1287,7 +1287,7 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
       name="description"
       content="自身发动攻击时，若敌人的攻击类型（物理攻击、魔道书）与自身不同，速度+3"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1331,8 +1331,8 @@ exports[`built skill detail page snapshots > 兵种特技: matches the full HTML
               /_astro/%E8%83%8C%E7%90%86%E4%B9%8B%E6%B3%95.DU7VmR2k_Z111ySi.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -1632,7 +1632,7 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
       name="description"
       content="自身使用雷电攻击时，将连续攻击两次（狂雷、托隆除外）"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -1676,8 +1676,8 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
               /_astro/%E7%A5%9E%E9%9B%B7.5wheYi5U_2rK8Xd.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -1974,7 +1974,7 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
     />
     <title>特技: 风神 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="自身的HP为最大值时，弓的射程+1" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -2018,8 +2018,8 @@ exports[`built skill detail page snapshots > 牵绊戒指特技: matches the ful
               /_astro/%E9%A3%8E%E7%A5%9E.pYRFelqS_26SOsj.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -2316,7 +2316,7 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
     />
     <title>特技: 再移动 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="行动后可额外移动2格。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -2360,8 +2360,8 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
               /_astro/%E5%86%8D%E7%A7%BB%E5%8A%A8.BCdd0KoY_1rPAlH.webp  2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -2659,7 +2659,7 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
       name="description"
       content="行动结束或待命时，回复相邻我方单位5HP，并稍微提升支援值。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -2703,8 +2703,8 @@ exports[`built skill detail page snapshots > 纹章士-同步特技: matches the
               /_astro/%E8%BA%AB%E4%BD%93%E6%8E%A5%E8%A7%A6.C6SkAHng_Z2fpnKy.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -3001,7 +3001,7 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
     />
     <title>特技: 计策：女神之舞 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="使相邻4格内的我方单位再次行动。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -3045,8 +3045,8 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
               /_astro/%E8%AE%A1%E7%AD%96%EF%BC%9A%E5%A5%B3%E7%A5%9E%E4%B9%8B%E8%88%9E.B6K3QqIt_VeDI5.webp  2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -3359,7 +3359,7 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
       name="description"
       content="舍弃反击使防守、魔防+5，并于下回合对周围2格施展范围攻击，回复伤害30%的HP，仅限持剑、斧。（可清除地形“瘴气”效果）"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -3403,8 +3403,8 @@ exports[`built skill detail page snapshots > 纹章士-结合指令技: matches 
               /_astro/%E9%9C%B8%E5%85%8B%C2%B7%E5%A4%A9%E7%A9%BA.CWW8nFlU_Z160GT6.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -3711,7 +3711,7 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
       name="description"
       content="可使用“牵绊之盾”指令，80%几率使敌人对相邻我方单位的首次攻击无效"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -3755,8 +3755,8 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
               /_astro/%E7%89%B5%E7%BB%8A%E4%B9%8B%E7%9B%BE.DSp1cNpB_1gmSwL.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -4061,7 +4061,7 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
     />
     <title>特技: 神龙加护 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="使所有对自身的克制效果无效。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -4105,8 +4105,8 @@ exports[`built skill detail page snapshots > 纹章士-结合特技: matches the
               /_astro/%E7%A5%9E%E9%BE%99%E5%8A%A0%E6%8A%A4.BCRIKj8d_ZKrHvA.webp 2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -4403,7 +4403,7 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
     />
     <title>特技: 回避+30 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="回避提升30。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -4447,8 +4447,8 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
               /_astro/%E5%9B%9E%E9%81%BF_30.DJlYyRU9_1IUXCc.webp  2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"
@@ -4743,7 +4743,7 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
     />
     <title>特技: 速度+3 - 火焰纹章结合 Engage Wiki</title>
     <meta name="description" content="速度提升3。" />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .thumb[data-astro-cid-zennbdu3] {
         aspect-ratio: 1;
@@ -4787,8 +4787,8 @@ exports[`built skill detail page snapshots > 纹章士-继承特技: matches the
               /_astro/%E9%80%9F%E5%BA%A6_3.CdYApWRo_28Isyv.webp  2x
             "
             alt
-            data-astro-cid-zennbdu3="true"
             loading="lazy"
+            data-astro-cid-zennbdu3="true"
             decoding="async"
             width="64"
             height="64"

@@ -214,7 +214,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
       name="description"
       content="《火焰纹章结合》全部章节流程：主线序章到第26章，外传与神龙之章、邪龙之章 DLC 在哪一章解锁，以及每一章加入的角色和纹章士。"
     />
-    <link rel="stylesheet" href="/_astro/NavLayout.CfBn3RzJ.css" />
+    <link rel="stylesheet" href="/_astro/NavLayout.CsiNuKrD.css" />
     <style>
       .timeline-dot[data-astro-cid-mloacws5]:before {
         content: "";
@@ -356,40 +356,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>序章</div>
                       <div data-astro-cid-mloacws5>纹章士</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="alear"
                         title="琉尔"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/alear" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/alear"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/alear.D0o6GltF_Z1mc5B1.webp"
+                            src="/_astro/alear.D0o6GltF_1aS3Ac.webp"
                             srcset="
-                              /_astro/alear.D0o6GltF_Z1mc5B1.webp 1x,
-                              /_astro/alear.D0o6GltF_Z1m8JcO.webp 2x
+                              /_astro/alear.D0o6GltF_1aS3Ac.webp 1x,
+                              /_astro/alear.D0o6GltF_1aTT0H.webp 2x
                             "
                             alt="alear"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />琉尔</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -421,40 +428,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第1章</div>
                       <div data-astro-cid-mloacws5>苏醒</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="vander"
                         title="凡德雷"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/vander" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/vander"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/vander.IWN6ZmoA_1mKJaw.webp"
+                            src="/_astro/vander.IWN6ZmoA_Z5KR1b.webp"
                             srcset="
-                              /_astro/vander.IWN6ZmoA_1mKJaw.webp  1x,
-                              /_astro/vander.IWN6ZmoA_Z2wDKl4.webp 2x
+                              /_astro/vander.IWN6ZmoA_Z5KR1b.webp  1x,
+                              /_astro/vander.IWN6ZmoA_Z2eSMrH.webp 2x
                             "
                             alt="vander"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />凡德雷</a
+                        >
                       </li>
                       <li
                         id="马尔斯"
@@ -462,21 +476,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_15DPwU.webp"
+                            src="/_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_1kI8b2.webp"
                             srcset="
-                              /_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_15DPwU.webp  1x,
-                              /_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_Z1DVN5t.webp 2x
+                              /_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_1kI8b2.webp 1x,
+                              /_astro/%E9%A9%AC%E5%B0%94%E6%96%AF.B2SL3fuy_PzxSN.webp  2x
                             "
                             alt="马尔斯"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />马尔斯</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -508,40 +525,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第2章</div>
                       <div data-astro-cid-mloacws5>神龙王琉弥艾尔</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="clanne"
                         title="柯岚"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/clanne" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/clanne"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/clanne.DvnngJFi_1betPE.webp"
+                            src="/_astro/clanne.DvnngJFi_Zhi7l3.webp"
                             srcset="
-                              /_astro/clanne.DvnngJFi_1betPE.webp 1x,
-                              /_astro/clanne.DvnngJFi_2m1890.webp 2x
+                              /_astro/clanne.DvnngJFi_Zhi7l3.webp  1x,
+                              /_astro/clanne.DvnngJFi_Z2qq2Lz.webp 2x
                             "
                             alt="clanne"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />柯岚</a
+                        >
                       </li>
                       <li
                         id="framme"
@@ -549,21 +573,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/framme" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/framme"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/framme.ClXDbBjV_1r9psG.webp"
+                            src="/_astro/framme.ClXDbBjV_Z1nbI1.webp"
                             srcset="
-                              /_astro/framme.ClXDbBjV_1r9psG.webp  1x,
-                              /_astro/framme.ClXDbBjV_Z2sg52T.webp 2x
+                              /_astro/framme.ClXDbBjV_Z1nbI1.webp  1x,
+                              /_astro/framme.ClXDbBjV_Z2av79x.webp 2x
                             "
                             alt="framme"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />芙岚</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -595,40 +623,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第3章</div>
                       <div data-astro-cid-mloacws5>袭击者</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="alfred"
                         title="阿尔弗雷德"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/alfred" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/alfred"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/alfred.C_OTbDZi_FtYa9.webp"
+                            src="/_astro/alfred.C_OTbDZi_ZM2C1y.webp"
                             srcset="
-                              /_astro/alfred.C_OTbDZi_FtYa9.webp  1x,
-                              /_astro/alfred.C_OTbDZi_1QgCsu.webp 2x
+                              /_astro/alfred.C_OTbDZi_ZM2C1y.webp 1x,
+                              /_astro/alfred.C_OTbDZi_291AlQ.webp 2x
                             "
                             alt="alfred"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />阿尔弗雷德</a
+                        >
                       </li>
                       <li
                         id="etie"
@@ -636,21 +671,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/etie" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/etie"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/etie.Cb8OSJT3_Z1ro7dI.webp"
+                            src="/_astro/etie.Cb8OSJT3_2cBIwx.webp"
                             srcset="
-                              /_astro/etie.Cb8OSJT3_Z1ro7dI.webp 1x,
-                              /_astro/etie.Cb8OSJT3_XqXbd.webp   2x
+                              /_astro/etie.Cb8OSJT3_2cBIwx.webp 1x,
+                              /_astro/etie.Cb8OSJT3_Z1cOa3.webp 2x
                             "
                             alt="etie"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />艾媞耶</a
+                        >
                       </li>
                       <li
                         id="boucheron"
@@ -658,21 +697,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/boucheron" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/boucheron"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/boucheron.BCNr7IjN_ZjIyFH.webp"
+                            src="/_astro/boucheron.BCNr7IjN_Z2bL5p1.webp"
                             srcset="
-                              /_astro/boucheron.BCNr7IjN_ZjIyFH.webp 1x,
-                              /_astro/boucheron.BCNr7IjN_a8s9.webp   2x
+                              /_astro/boucheron.BCNr7IjN_Z2bL5p1.webp 1x,
+                              /_astro/boucheron.BCNr7IjN_1xiW2B.webp  2x
                             "
                             alt="boucheron"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />布修隆</a
+                        >
                       </li>
                       <li
                         id="西格尔特"
@@ -680,21 +723,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_Z1f7dHU.webp"
+                            src="/_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_2oSC2l.webp"
                             srcset="
-                              /_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_Z1f7dHU.webp 1x,
-                              /_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_1aHQG1.webp  2x
+                              /_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_2oSC2l.webp 1x,
+                              /_astro/%E8%A5%BF%E6%A0%BC%E5%B0%94%E7%89%B9.Dx6V8xOE_b44kK.webp  2x
                             "
                             alt="西格尔特"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />西格尔特</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -726,40 +772,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第4章</div>
                       <div data-astro-cid-mloacws5>花之风车村</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="celine"
                         title="锡莉奴"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/celine" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/celine"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/celine.B_abHfDp_Z1TqQCJ.webp"
+                            src="/_astro/celine.B_abHfDp_1HdEYu.webp"
                             srcset="
-                              /_astro/celine.B_abHfDp_Z1TqQCJ.webp 1x,
-                              /_astro/celine.B_abHfDp_ZIEdko.webp  2x
+                              /_astro/celine.B_abHfDp_1HdEYu.webp 1x,
+                              /_astro/celine.B_abHfDp_ZqTfr2.webp 2x
                             "
                             alt="celine"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />锡莉奴</a
+                        >
                       </li>
                       <li
                         id="chloe"
@@ -767,21 +820,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/chloe" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/chloe"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/chloe.oEjp4sj1_1lsU6U.webp"
+                            src="/_astro/chloe.oEjp4sj1_Z1bD4uN.webp"
                             srcset="
-                              /_astro/chloe.oEjp4sj1_1lsU6U.webp 1x,
-                              /_astro/chloe.oEjp4sj1_1lwgv7.webp 2x
+                              /_astro/chloe.oEjp4sj1_Z1bD4uN.webp 1x,
+                              /_astro/chloe.oEjp4sj1_Z1bBe5i.webp 2x
                             "
                             alt="chloe"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />克萝艾</a
+                        >
                       </li>
                       <li
                         id="louis"
@@ -789,21 +846,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/louis" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/louis"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/louis.CvsRb13S_ZW1pxD.webp"
+                            src="/_astro/louis.CvsRb13S_1A3IDz.webp"
                             srcset="
-                              /_astro/louis.CvsRb13S_ZW1pxD.webp 1x,
-                              /_astro/louis.CvsRb13S_ZVX49r.webp 2x
+                              /_astro/louis.CvsRb13S_1A3IDz.webp 1x,
+                              /_astro/louis.CvsRb13S_1A5z45.webp 2x
                             "
                             alt="louis"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />路易</a
+                        >
                       </li>
                       <li
                         id="赛莉卡"
@@ -811,21 +872,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_1S5LCQ.webp"
+                            src="/_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_28a4gX.webp"
                             srcset="
-                              /_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_1S5LCQ.webp 1x,
-                              /_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_ZQuQYx.webp 2x
+                              /_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_28a4gX.webp 1x,
+                              /_astro/%E8%B5%9B%E8%8E%89%E5%8D%A1.Jw-Kv7Nq_1D1tYJ.webp 2x
                             "
                             alt="赛莉卡"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />赛莉卡</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -857,20 +921,20 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第5章</div>
                       <div data-astro-cid-mloacws5>夺回王城</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
@@ -904,22 +968,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传1
                               </div>
                               <div data-astro-cid-mloacws5>大器晚成</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             >
                               <li
@@ -929,22 +996,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <a
+                                  class="flex flex-row items-center"
                                   href="/characters/jean"
                                   data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/jean.CSC5gi_A_Z1JzMpj.webp"
+                                    src="/_astro/jean.CSC5gi_A_1Tq3kW.webp"
                                     srcset="
-                                      /_astro/jean.CSC5gi_A_Z1JzMpj.webp 1x,
-                                      /_astro/jean.CSC5gi_A_FfhYC.webp   2x
+                                      /_astro/jean.CSC5gi_A_1Tq3kW.webp 1x,
+                                      /_astro/jean.CSC5gi_A_ZjoulD.webp 2x
                                     "
                                     alt="jean"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />贾恩</a
+                                >
                               </li>
                             </ul>
                           </div>
@@ -981,40 +1050,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第6章</div>
                       <div data-astro-cid-mloacws5>被夺走的戒指</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="yunaka"
                         title="尤娜卡"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/yunaka" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/yunaka"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/yunaka.Byr5_MEK_1ko2uj.webp"
+                            src="/_astro/yunaka.Byr5_MEK_Z88yGo.webp"
                             srcset="
-                              /_astro/yunaka.Byr5_MEK_1ko2uj.webp 1x,
-                              /_astro/yunaka.Byr5_MEK_2vaFME.webp 2x
+                              /_astro/yunaka.Byr5_MEK_Z88yGo.webp  1x,
+                              /_astro/yunaka.Byr5_MEK_Z2hgu7U.webp 2x
                             "
                             alt="yunaka"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />尤娜卡</a
+                        >
                       </li>
                       <li
                         id="米卡雅"
@@ -1022,21 +1098,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_1916lL.webp"
+                            src="/_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_1o5nYS.webp"
                             srcset="
-                              /_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_1916lL.webp  1x,
-                              /_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_Z1AzxgC.webp 2x
+                              /_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_1o5nYS.webp 1x,
+                              /_astro/%E7%B1%B3%E5%8D%A1%E9%9B%85.CESRusiq_SVNHE.webp  2x
                             "
                             alt="米卡雅"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />米卡雅</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -1070,15 +1149,18 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-xenologue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-xenologue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 邪龙之章1<span
                                   class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
@@ -1088,7 +1170,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                               <div data-astro-cid-mloacws5>异国双龙</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -1120,15 +1202,18 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-xenologue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-xenologue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 邪龙之章2<span
                                   class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
@@ -1138,7 +1223,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                               <div data-astro-cid-mloacws5>动荡不安的花城</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -1170,15 +1255,18 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-xenologue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-xenologue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 邪龙之章3<span
                                   class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
@@ -1190,7 +1278,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                               </div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -1222,15 +1310,18 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-xenologue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-xenologue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 邪龙之章4<span
                                   class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
@@ -1240,7 +1331,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                               <div data-astro-cid-mloacws5>王者之战</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -1272,15 +1363,18 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-xenologue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-xenologue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 邪龙之章5<span
                                   class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
@@ -1290,7 +1384,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                               <div data-astro-cid-mloacws5>邪龙继承者</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -1322,15 +1416,18 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-xenologue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-xenologue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 邪龙之章6<span
                                   class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
@@ -1340,7 +1437,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                               <div data-astro-cid-mloacws5>七手镯</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             >
                               <li
@@ -1350,22 +1447,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <a
+                                  class="flex flex-row items-center"
                                   href="/characters/zelestia"
                                   data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/zelestia.mqHLNm-Y_Z1PwGGt.webp"
+                                    src="/_astro/zelestia.mqHLNm-Y_lJr6M.webp"
                                     srcset="
-                                      /_astro/zelestia.mqHLNm-Y_Z1PwGGt.webp 1x,
-                                      /_astro/zelestia.mqHLNm-Y_1eWYXf.webp  2x
+                                      /_astro/zelestia.mqHLNm-Y_lJr6M.webp  1x,
+                                      /_astro/zelestia.mqHLNm-Y_12nijc.webp 2x
                                     "
                                     alt="zelestia"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />赛勒斯提雅</a
+                                >
                               </li>
                               <li
                                 id="gregory"
@@ -1374,22 +1473,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <a
+                                  class="flex flex-row items-center"
                                   href="/characters/gregory"
                                   data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/gregory.BnO20XRS_Me5nQ.webp"
+                                    src="/_astro/gregory.BnO20XRS_28tvv3.webp"
                                     srcset="
-                                      /_astro/gregory.BnO20XRS_Me5nQ.webp   1x,
-                                      /_astro/gregory.BnO20XRS_Z2g4jOH.webp 2x
+                                      /_astro/gregory.BnO20XRS_28tvv3.webp 1x,
+                                      /_astro/gregory.BnO20XRS_Zy1kIl.webp 2x
                                     "
                                     alt="gregory"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />孤雷葛里</a
+                                >
                               </li>
                               <li
                                 id="madeline"
@@ -1398,22 +1499,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <a
+                                  class="flex flex-row items-center"
                                   href="/characters/madeline"
                                   data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/madeline.CsuYdZHV_Z2muWGM.webp"
+                                    src="/_astro/madeline.CsuYdZHV_ZadNSw.webp"
                                     srcset="
-                                      /_astro/madeline.CsuYdZHV_Z2muWGM.webp 1x,
-                                      /_astro/madeline.CsuYdZHV_HYIWV.webp   2x
+                                      /_astro/madeline.CsuYdZHV_ZadNSw.webp 1x,
+                                      /_astro/madeline.CsuYdZHV_vp2iS.webp  2x
                                     "
                                     alt="madeline"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />玛德琳</a
+                                >
                               </li>
                               <li
                                 id="nel"
@@ -1422,22 +1525,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <a
+                                  class="flex flex-row items-center"
                                   href="/characters/nel"
                                   data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/nel.DXv5ARLT_2jlD6B.webp"
+                                    src="/_astro/nel.DXv5ARLT_2hu9JX.webp"
                                     srcset="
-                                      /_astro/nel.DXv5ARLT_2jlD6B.webp 1x,
-                                      /_astro/nel.DXv5ARLT_1uHTvQ.webp 2x
+                                      /_astro/nel.DXv5ARLT_2hu9JX.webp 1x,
+                                      /_astro/nel.DXv5ARLT_2ld7sf.webp 2x
                                     "
                                     alt="nel"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />爱尔</a
+                                >
                               </li>
                               <li
                                 id="rafal"
@@ -1446,22 +1551,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <a
+                                  class="flex flex-row items-center"
                                   href="/characters/rafal"
                                   data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/rafal.DiaHm7AT_iONzc.webp"
+                                    src="/_astro/rafal.DiaHm7AT_xT6dj.webp"
                                     srcset="
-                                      /_astro/rafal.DiaHm7AT_iONzc.webp   1x,
-                                      /_astro/rafal.DiaHm7AT_Z2qKP3c.webp 2x
+                                      /_astro/rafal.DiaHm7AT_xT6dj.webp 1x,
+                                      /_astro/rafal.DiaHm7AT_3KvV5.webp 2x
                                     "
                                     alt="rafal"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />拉法尔</a
+                                >
                               </li>
                             </ul>
                           </div>
@@ -1498,22 +1605,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传2
                               </div>
                               <div data-astro-cid-mloacws5>秘密的旅行商人</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             >
                               <li
@@ -1523,22 +1633,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <a
+                                  class="flex flex-row items-center"
                                   href="/characters/anna"
                                   data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/anna.Dexv5UCp_ZlJuwb.webp"
+                                    src="/_astro/anna.Dexv5UCp_Z1LUMzQ.webp"
                                     srcset="
-                                      /_astro/anna.Dexv5UCp_ZlJuwb.webp 1x,
-                                      /_astro/anna.Dexv5UCp_245zRK.webp 2x
+                                      /_astro/anna.Dexv5UCp_Z1LUMzQ.webp 1x,
+                                      /_astro/anna.Dexv5UCp_14qMwu.webp  2x
                                     "
                                     alt="anna"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />安娜</a
+                                >
                               </li>
                             </ul>
                           </div>
@@ -1576,15 +1688,18 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-divine"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-divine"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 神龙之章<span
                                   class="ml-1 px-2 rounded-sm bg-brand-lightblue text-brand-gray text-xs align-middle font-medium"
@@ -1594,7 +1709,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                               <div data-astro-cid-mloacws5>先祖神龙</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             >
                               <li
@@ -1603,21 +1718,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                                 data-astro-cid-mloacws5
                               >
-                                <a data-astro-cid-mloacws5
+                                <a
+                                  class="flex flex-row items-center"
+                                  data-astro-cid-mloacws5
                                   ><img
-                                    src="/_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Z1vFTfp.webp"
+                                    src="/_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Z1njMxA.webp"
                                     srcset="
-                                      /_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Z1vFTfp.webp 1x,
-                                      /_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Zai4jR.webp  2x
+                                      /_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Z1njMxA.webp 1x,
+                                      /_astro/%E7%90%AA%E5%A7%AC.DT-baRyV_Z1E30We.webp 2x
                                     "
                                     alt="琪姬"
-                                    data-astro-cid-zennbdu3="true"
                                     loading="lazy"
+                                    data-astro-cid-zennbdu3="true"
                                     decoding="async"
-                                    width="36"
-                                    height="36"
+                                    width="24"
+                                    height="24"
                                     class="thumb"
-                                /></a>
+                                  />琪姬</a
+                                >
                               </li>
                             </ul>
                           </div>
@@ -1650,16 +1768,16 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <div
-                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                                   data-description="chapter-header"
                                   data-astro-cid-mloacws5
                                 >
                                   <div
-                                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-divine"
+                                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-divine"
                                     data-astro-cid-mloacws5
                                   >
                                     <div
-                                      class="flex gap-2"
+                                      class="flex gap-2 text-xl"
                                       data-astro-cid-mloacws5
                                     >
                                       <div
@@ -1676,7 +1794,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       </div>
                                     </div>
                                     <ul
-                                      class="flex items-center gap-1"
+                                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                                       data-astro-cid-mloacws5
                                     >
                                       <li
@@ -1685,21 +1803,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                                         data-astro-cid-mloacws5
                                       >
-                                        <a data-astro-cid-mloacws5
+                                        <a
+                                          class="flex flex-row items-center"
+                                          data-astro-cid-mloacws5
                                           ><img
-                                            src="/_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_1OYMvF.webp"
+                                            src="/_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_oNus0.webp"
                                             srcset="
-                                              /_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_1OYMvF.webp 1x,
-                                              /_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_ZOmfSk.webp 2x
+                                              /_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_oNus0.webp   1x,
+                                              /_astro/%E6%B5%B7%E5%85%8B%E6%89%98%E5%B0%94.CC-WXcdE_Z1O13eA.webp 2x
                                             "
                                             alt="海克托尔"
-                                            data-astro-cid-zennbdu3="true"
                                             loading="lazy"
+                                            data-astro-cid-zennbdu3="true"
                                             decoding="async"
-                                            width="36"
-                                            height="36"
+                                            width="24"
+                                            height="24"
                                             class="thumb"
-                                        /></a>
+                                          />海克托尔</a
+                                        >
                                       </li>
                                     </ul>
                                   </div>
@@ -1736,16 +1857,16 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <div
-                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                                   data-description="chapter-header"
                                   data-astro-cid-mloacws5
                                 >
                                   <div
-                                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-divine"
+                                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-divine"
                                     data-astro-cid-mloacws5
                                   >
                                     <div
-                                      class="flex gap-2"
+                                      class="flex gap-2 text-xl"
                                       data-astro-cid-mloacws5
                                     >
                                       <div
@@ -1762,7 +1883,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       </div>
                                     </div>
                                     <ul
-                                      class="flex items-center gap-1"
+                                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                                       data-astro-cid-mloacws5
                                     >
                                       <li
@@ -1771,21 +1892,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                                         data-astro-cid-mloacws5
                                       >
-                                        <a data-astro-cid-mloacws5
+                                        <a
+                                          class="flex flex-row items-center"
+                                          data-astro-cid-mloacws5
                                           ><img
-                                            src="/_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_Z1C9FcC.webp"
+                                            src="/_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_21QaxD.webp"
                                             srcset="
-                                              /_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_Z1C9FcC.webp 1x,
-                                              /_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_MFpcj.webp   2x
+                                              /_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_21QaxD.webp 1x,
+                                              /_astro/%E5%A1%9E%E6%B6%85%E9%87%8C%E6%AC%A7.RL0c0Kx2_ZbXn8W.webp 2x
                                             "
                                             alt="塞涅里欧"
-                                            data-astro-cid-zennbdu3="true"
                                             loading="lazy"
+                                            data-astro-cid-zennbdu3="true"
                                             decoding="async"
-                                            width="36"
-                                            height="36"
+                                            width="24"
+                                            height="24"
                                             class="thumb"
-                                        /></a>
+                                          />塞涅里欧</a
+                                        >
                                       </li>
                                     </ul>
                                   </div>
@@ -1822,16 +1946,16 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <div
-                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                                   data-description="chapter-header"
                                   data-astro-cid-mloacws5
                                 >
                                   <div
-                                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-divine"
+                                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-divine"
                                     data-astro-cid-mloacws5
                                   >
                                     <div
-                                      class="flex gap-2"
+                                      class="flex gap-2 text-xl"
                                       data-astro-cid-mloacws5
                                     >
                                       <div
@@ -1848,7 +1972,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       </div>
                                     </div>
                                     <ul
-                                      class="flex items-center gap-1"
+                                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                                       data-astro-cid-mloacws5
                                     >
                                       <li
@@ -1857,21 +1981,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                                         data-astro-cid-mloacws5
                                       >
-                                        <a data-astro-cid-mloacws5
+                                        <a
+                                          class="flex flex-row items-center"
+                                          data-astro-cid-mloacws5
                                           ><img
-                                            src="/_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_cfmgm.webp"
+                                            src="/_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_rjDTt.webp"
                                             srcset="
-                                              /_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_cfmgm.webp  1x,
-                                              /_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_2wPQrT.webp 2x
+                                              /_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_rjDTt.webp  1x,
+                                              /_astro/%E5%8D%A1%E7%BE%8E%E6%8B%89.DCyjfOX9_Z2NUmK.webp 2x
                                             "
                                             alt="卡美拉"
-                                            data-astro-cid-zennbdu3="true"
                                             loading="lazy"
+                                            data-astro-cid-zennbdu3="true"
                                             decoding="async"
-                                            width="36"
-                                            height="36"
+                                            width="24"
+                                            height="24"
                                             class="thumb"
-                                        /></a>
+                                          />卡美拉</a
+                                        >
                                       </li>
                                     </ul>
                                   </div>
@@ -1908,16 +2035,16 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <div
-                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                                   data-description="chapter-header"
                                   data-astro-cid-mloacws5
                                 >
                                   <div
-                                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-divine"
+                                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-divine"
                                     data-astro-cid-mloacws5
                                   >
                                     <div
-                                      class="flex gap-2"
+                                      class="flex gap-2 text-xl"
                                       data-astro-cid-mloacws5
                                     >
                                       <div
@@ -1932,7 +2059,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       <div data-astro-cid-mloacws5>圣王</div>
                                     </div>
                                     <ul
-                                      class="flex items-center gap-1"
+                                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                                       data-astro-cid-mloacws5
                                     >
                                       <li
@@ -1941,21 +2068,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                                         data-astro-cid-mloacws5
                                       >
-                                        <a data-astro-cid-mloacws5
+                                        <a
+                                          class="flex flex-row items-center"
+                                          data-astro-cid-mloacws5
                                           ><img
-                                            src="/_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_Z3KONF.webp"
+                                            src="/_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_birOr.webp"
                                             srcset="
-                                              /_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_Z3KONF.webp 1x,
-                                              /_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_2gOEmR.webp 2x
+                                              /_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_birOr.webp  1x,
+                                              /_astro/%E5%BA%93%E6%B4%9B%E6%AD%A6.0TRcJ9my_ZiP7rM.webp 2x
                                             "
                                             alt="库洛武/鲁弗莱"
-                                            data-astro-cid-zennbdu3="true"
                                             loading="lazy"
+                                            data-astro-cid-zennbdu3="true"
                                             decoding="async"
-                                            width="36"
-                                            height="36"
+                                            width="24"
+                                            height="24"
                                             class="thumb"
-                                        /></a>
+                                          />库洛武/鲁弗莱</a
+                                        >
                                       </li>
                                     </ul>
                                   </div>
@@ -1992,16 +2122,16 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                 data-astro-cid-mloacws5
                               >
                                 <div
-                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                                   data-description="chapter-header"
                                   data-astro-cid-mloacws5
                                 >
                                   <div
-                                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-divine"
+                                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-divine"
                                     data-astro-cid-mloacws5
                                   >
                                     <div
-                                      class="flex gap-2"
+                                      class="flex gap-2 text-xl"
                                       data-astro-cid-mloacws5
                                     >
                                       <div
@@ -2018,7 +2148,7 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                       </div>
                                     </div>
                                     <ul
-                                      class="flex items-center gap-1"
+                                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                                       data-astro-cid-mloacws5
                                     >
                                       <li
@@ -2027,21 +2157,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                                         data-astro-cid-mloacws5
                                       >
-                                        <a data-astro-cid-mloacws5
+                                        <a
+                                          class="flex flex-row items-center"
+                                          data-astro-cid-mloacws5
                                           ><img
-                                            src="/_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_Z2eI1dr.webp"
+                                            src="/_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_1phOwO.webp"
                                             srcset="
-                                              /_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_Z2eI1dr.webp 1x,
-                                              /_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_b74bu.webp   2x
+                                              /_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_1phOwO.webp 1x,
+                                              /_astro/%E7%BB%B4%E6%B4%9B%E5%A6%AE%E5%8D%A1.JBY0aKSb_ZNwI9L.webp 2x
                                             "
                                             alt="维洛妮卡"
-                                            data-astro-cid-zennbdu3="true"
                                             loading="lazy"
+                                            data-astro-cid-zennbdu3="true"
                                             decoding="async"
-                                            width="36"
-                                            height="36"
+                                            width="24"
+                                            height="24"
                                             class="thumb"
-                                        /></a>
+                                          />维洛妮卡</a
+                                        >
                                       </li>
                                     </ul>
                                   </div>
@@ -2081,40 +2214,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第7章</div>
                       <div data-astro-cid-mloacws5>黑暗纹章士</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="alcryst"
                         title="史塔卢克"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/alcryst" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/alcryst"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/alcryst.Bc8PRCt-_4MDJi.webp"
+                            src="/_astro/alcryst.Bc8PRCt-_1q34Qu.webp"
                             srcset="
-                              /_astro/alcryst.Bc8PRCt-_4MDJi.webp  1x,
-                              /_astro/alcryst.Bc8PRCt-_26GnkF.webp 2x
+                              /_astro/alcryst.Bc8PRCt-_1q34Qu.webp  1x,
+                              /_astro/alcryst.Bc8PRCt-_Z1grLmT.webp 2x
                             "
                             alt="alcryst"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />史塔卢克</a
+                        >
                       </li>
                       <li
                         id="citrinne"
@@ -2122,21 +2262,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/citrinne" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/citrinne"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/citrinne.CpW7Ei3r_2iHyzN.webp"
+                            src="/_astro/citrinne.CpW7Ei3r_ZzcqpR.webp"
                             srcset="
-                              /_astro/citrinne.CpW7Ei3r_2iHyzN.webp 1x,
-                              /_astro/citrinne.CpW7Ei3r_j17qA.webp  2x
+                              /_astro/citrinne.CpW7Ei3r_ZzcqpR.webp 1x,
+                              /_astro/citrinne.CpW7Ei3r_6qpLx.webp  2x
                             "
                             alt="citrinne"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />希特丽妮卡</a
+                        >
                       </li>
                       <li
                         id="lapis"
@@ -2144,43 +2288,50 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/lapis" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/lapis"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/lapis.Dj8djGDD_1inpT9.webp"
+                            src="/_astro/lapis.Dj8djGDD_Z1eIyHz.webp"
                             srcset="
-                              /_astro/lapis.Dj8djGDD_1inpT9.webp 1x,
-                              /_astro/lapis.Dj8djGDD_1iqLil.webp 2x
+                              /_astro/lapis.Dj8djGDD_Z1eIyHz.webp 1x,
+                              /_astro/lapis.Dj8djGDD_Z1eGIi4.webp 2x
                             "
                             alt="lapis"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />菈琵思</a
+                        >
                       </li>
                       <li
-                        id="艾黛尔贾特/帝弥托利/库罗德"
-                        title="艾黛尔贾特/帝弥托利/库罗德"
+                        id="三鼎"
+                        title="三鼎"
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E8%89%BE%E9%BB%9B%E5%B0%94%E8%B4%BE%E7%89%B9.BBBHXKNq_Z29qcRD.webp"
+                            src="/_astro/%E4%B8%89%E9%BC%8E.BBBHXKNq_1UKSQx.webp"
                             srcset="
-                              /_astro/%E8%89%BE%E9%BB%9B%E5%B0%94%E8%B4%BE%E7%89%B9.BBBHXKNq_Z29qcRD.webp 1x,
-                              /_astro/%E8%89%BE%E9%BB%9B%E5%B0%94%E8%B4%BE%E7%89%B9.BBBHXKNq_Z29mQtr.webp 2x
+                              /_astro/%E4%B8%89%E9%BC%8E.BBBHXKNq_1UKSQx.webp 1x,
+                              /_astro/%E4%B8%89%E9%BC%8E.BBBHXKNq_1E2FrT.webp 2x
                             "
-                            alt="艾黛尔贾特/帝弥托利/库罗德"
-                            data-astro-cid-zennbdu3="true"
+                            alt="三鼎"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />三鼎</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -2213,40 +2364,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第8章</div>
                       <div data-astro-cid-mloacws5>英勇尚武的王国</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="diamant"
                         title="帝亚曼德"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/diamant" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/diamant"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/diamant.C5XSmYqm_PLwqy.webp"
+                            src="/_astro/diamant.C5XSmYqm_2c1WxK.webp"
                             srcset="
-                              /_astro/diamant.C5XSmYqm_PLwqy.webp   1x,
-                              /_astro/diamant.C5XSmYqm_Z2cvRM0.webp 2x
+                              /_astro/diamant.C5XSmYqm_2c1WxK.webp 1x,
+                              /_astro/diamant.C5XSmYqm_ZusSFD.webp 2x
                             "
                             alt="diamant"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />帝亚曼德</a
+                        >
                       </li>
                       <li
                         id="amber"
@@ -2254,21 +2412,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/amber" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/amber"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/amber.CsU4qBbN_Ia3nA.webp"
+                            src="/_astro/amber.CsU4qBbN_Z1NVVe8.webp"
                             srcset="
-                              /_astro/amber.CsU4qBbN_Ia3nA.webp 1x,
-                              /_astro/amber.CsU4qBbN_IdoLM.webp 2x
+                              /_astro/amber.CsU4qBbN_Z1NVVe8.webp 1x,
+                              /_astro/amber.CsU4qBbN_Z1NU5NC.webp 2x
                             "
                             alt="amber"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />安巴</a
+                        >
                       </li>
                       <li
                         id="里弗"
@@ -2276,21 +2438,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_ZI6SBN.webp"
+                            src="/_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_ZzJLTY.webp"
                             srcset="
-                              /_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_ZI6SBN.webp 1x,
-                              /_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_CgViJ.webp  2x
+                              /_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_ZzJLTY.webp 1x,
+                              /_astro/%E9%87%8C%E5%BC%97.DXAPMz1k_ZQt0jC.webp 2x
                             "
                             alt="里弗"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />里弗</a
+                        >
                       </li>
                       <li
                         id="罗伊"
@@ -2298,21 +2463,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_Z2c1CJu.webp"
+                            src="/_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_Z23Ew2F.webp"
                             srcset="
-                              /_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_Z2c1CJu.webp 1x,
-                              /_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_ZPCMNW.webp  2x
+                              /_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_Z23Ew2F.webp 1x,
+                              /_astro/%E7%BD%97%E4%BC%8A.Ox63akQ9_Z2knJrj.webp 2x
                             "
                             alt="罗伊"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />罗伊</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -2344,40 +2512,47 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>第9章</div>
                       <div data-astro-cid-mloacws5>冲突</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="jade"
                         title="洁德"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/jade" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/jade"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/jade.hl2dc11I_28cMul.webp"
+                            src="/_astro/jade.hl2dc11I_H1uqF.webp"
                             srcset="
-                              /_astro/jade.hl2dc11I_28cMul.webp 1x,
-                              /_astro/jade.hl2dc11I_Zw9fTE.webp 2x
+                              /_astro/jade.hl2dc11I_H1uqF.webp   1x,
+                              /_astro/jade.hl2dc11I_Z1vN3fU.webp 2x
                             "
                             alt="jade"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />洁德</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -2410,22 +2585,22 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第10章
                       </div>
                       <div data-astro-cid-mloacws5>邪龙尚卜尔</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
@@ -2458,42 +2633,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第11章
                       </div>
                       <div data-astro-cid-mloacws5>撤退</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="ivy"
                         title="艾比"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/ivy" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/ivy"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/ivy.CUynVUfN_1BR0ue.webp"
+                            src="/_astro/ivy.CUynVUfN_1QVi8l.webp"
                             srcset="
-                              /_astro/ivy.CUynVUfN_1BR0ue.webp  1x,
-                              /_astro/ivy.CUynVUfN_Z17ID8a.webp 2x
+                              /_astro/ivy.CUynVUfN_1QVi8l.webp 1x,
+                              /_astro/ivy.CUynVUfN_1mMHQ7.webp 2x
                             "
                             alt="ivy"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />艾比</a
+                        >
                       </li>
                       <li
                         id="kagetsu"
@@ -2501,21 +2683,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/kagetsu" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/kagetsu"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/kagetsu.CAFIJNs__7KGKB.webp"
+                            src="/_astro/kagetsu.CAFIJNs__1t17RN.webp"
                             srcset="
-                              /_astro/kagetsu.CAFIJNs__7KGKB.webp  1x,
-                              /_astro/kagetsu.CAFIJNs__29EqlY.webp 2x
+                              /_astro/kagetsu.CAFIJNs__1t17RN.webp  1x,
+                              /_astro/kagetsu.CAFIJNs__Z1dtIlA.webp 2x
                             "
                             alt="kagetsu"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />花月</a
+                        >
                       </li>
                       <li
                         id="zelkov"
@@ -2523,21 +2709,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/zelkov" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/zelkov"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/zelkov.D9LMLuf2_Z2dEpP6.webp"
+                            src="/_astro/zelkov.D9LMLuf2_1o06M8.webp"
                             srcset="
-                              /_astro/zelkov.D9LMLuf2_Z2dEpP6.webp 1x,
-                              /_astro/zelkov.D9LMLuf2_Z12RLwK.webp 2x
+                              /_astro/zelkov.D9LMLuf2_1o06M8.webp 1x,
+                              /_astro/zelkov.D9LMLuf2_ZK7NDo.webp 2x
                             "
                             alt="zelkov"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />杰尔科巴</a
+                        >
                       </li>
                       <li
                         id="琳"
@@ -2545,21 +2735,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E7%90%B3.DQMiuETL_1BY7h9.webp"
+                            src="/_astro/%E7%90%B3.DQMiuETL_1A7CUv.webp"
                             srcset="
-                              /_astro/%E7%90%B3.DQMiuETL_1BY7h9.webp 1x,
-                              /_astro/%E7%90%B3.DQMiuETL_NlnGo.webp  2x
+                              /_astro/%E7%90%B3.DQMiuETL_1A7CUv.webp 1x,
+                              /_astro/%E7%90%B3.DQMiuETL_1DPACM.webp 2x
                             "
                             alt="琳"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />琳</a
+                        >
                       </li>
                       <li
                         id="露琪娜"
@@ -2567,21 +2760,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_Z1GI91L.webp"
+                            src="/_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_Z1rDQnE.webp"
                             srcset="
-                              /_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_Z1GI91L.webp 1x,
-                              /_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_CRl9L.webp   2x
+                              /_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_Z1rDQnE.webp 1x,
+                              /_astro/%E9%9C%B2%E7%90%AA%E5%A8%9C.CHTpsBNs_Z1VMqES.webp 2x
                             "
                             alt="露琪娜"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />露琪娜</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -2614,22 +2810,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传3
                               </div>
                               <div data-astro-cid-mloacws5>圣公主</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -2665,42 +2864,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第12章
                       </div>
                       <div data-astro-cid-mloacws5>沙漠自卫团</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="fogato"
                         title="佛贾特"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/fogato" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/fogato"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/fogato.DBkOp4qK_Z1PTSUk.webp"
+                            src="/_astro/fogato.DBkOp4qK_1KJCGT.webp"
                             srcset="
-                              /_astro/fogato.DBkOp4qK_Z1PTSUk.webp 1x,
-                              /_astro/fogato.DBkOp4qK_ZF8fBY.webp  2x
+                              /_astro/fogato.DBkOp4qK_1KJCGT.webp 1x,
+                              /_astro/fogato.DBkOp4qK_ZnnhIC.webp 2x
                             "
                             alt="fogato"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />佛贾特</a
+                        >
                       </li>
                       <li
                         id="pandreo"
@@ -2708,21 +2914,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/pandreo" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/pandreo"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/pandreo.lPM_m8PM_Z27ztR2.webp"
+                            src="/_astro/pandreo.lPM_m8PM_ZLk3JP.webp"
                             srcset="
-                              /_astro/pandreo.lPM_m8PM_Z27ztR2.webp 1x,
-                              /_astro/pandreo.lPM_m8PM_Z5FKgE.webp  2x
+                              /_astro/pandreo.lPM_m8PM_ZLk3JP.webp 1x,
+                              /_astro/pandreo.lPM_m8PM_1BmdOH.webp 2x
                             "
                             alt="pandreo"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />庞德罗</a
+                        >
                       </li>
                       <li
                         id="bunet"
@@ -2730,21 +2940,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/bunet" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/bunet"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/bunet.D2s99OQN_ZQs2P3.webp"
+                            src="/_astro/bunet.D2s99OQN_1FC6ma.webp"
                             srcset="
-                              /_astro/bunet.D2s99OQN_ZQs2P3.webp 1x,
-                              /_astro/bunet.D2s99OQN_ZQoGqQ.webp 2x
+                              /_astro/bunet.D2s99OQN_1FC6ma.webp 1x,
+                              /_astro/bunet.D2s99OQN_1FDVLF.webp 2x
                             "
                             alt="bunet"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />波聂</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -2777,22 +2991,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传4
                               </div>
                               <div data-astro-cid-mloacws5>草原女爵</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -2828,42 +3045,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第13章
                       </div>
                       <div data-astro-cid-mloacws5>绿洲勇者</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="timerra"
                         title="蜜丝提拉"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/timerra" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/timerra"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/timerra.KOIKG7ci_22jHDg.webp"
+                            src="/_astro/timerra.KOIKG7ci_Z1GC03t.webp"
                             srcset="
-                              /_astro/timerra.KOIKG7ci_22jHDg.webp  1x,
-                              /_astro/timerra.KOIKG7ci_Z10XGzi.webp 2x
+                              /_astro/timerra.KOIKG7ci_Z1GC03t.webp 1x,
+                              /_astro/timerra.KOIKG7ci_G4hw4.webp   2x
                             "
                             alt="timerra"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />蜜丝提拉</a
+                        >
                       </li>
                       <li
                         id="panette"
@@ -2871,21 +3095,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/panette" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/panette"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/panette.CVIzBhZE_1sFzU0.webp"
+                            src="/_astro/panette.CVIzBhZE_Z2gg7LJ.webp"
                             srcset="
-                              /_astro/panette.CVIzBhZE_1sFzU0.webp  1x,
-                              /_astro/panette.CVIzBhZE_Z1zBOiy.webp 2x
+                              /_astro/panette.CVIzBhZE_Z2gg7LJ.webp 1x,
+                              /_astro/panette.CVIzBhZE_7q9MN.webp   2x
                             "
                             alt="panette"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />帕涅托涅</a
+                        >
                       </li>
                       <li
                         id="merrin"
@@ -2893,21 +3121,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/merrin" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/merrin"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/merrin.BsCmDjQZ_pguYd.webp"
+                            src="/_astro/merrin.BsCmDjQZ_Z13g6cu.webp"
                             srcset="
-                              /_astro/merrin.BsCmDjQZ_pguYd.webp  1x,
-                              /_astro/merrin.BsCmDjQZ_1A39hy.webp 2x
+                              /_astro/merrin.BsCmDjQZ_Z13g6cu.webp 1x,
+                              /_astro/merrin.BsCmDjQZ_1RN7aU.webp  2x
                             "
                             alt="merrin"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />玫琳</a
+                        >
                       </li>
                       <li
                         id="艾克"
@@ -2915,21 +3147,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_Z238VA8.webp"
+                            src="/_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_Z1TLOSj.webp"
                             srcset="
-                              /_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_Z238VA8.webp 1x,
-                              /_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_ZGK6EA.webp  2x
+                              /_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_Z1TLOSj.webp 1x,
+                              /_astro/%E8%89%BE%E5%85%8B.gVuX0IlM_Z2bv3hW.webp 2x
                             "
                             alt="艾克"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />艾克</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -2962,22 +3197,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传5
                               </div>
                               <div data-astro-cid-mloacws5>苍炎勇者</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3013,42 +3251,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第14章
                       </div>
                       <div data-astro-cid-mloacws5>索尔姆攻防战</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="hortensia"
                         title="奥尔坦希亚"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/hortensia" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/hortensia"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/hortensia.B1CiY6f7_Z1OA0PL.webp"
+                            src="/_astro/hortensia.B1CiY6f7_1nyBeQ.webp"
                             srcset="
-                              /_astro/hortensia.B1CiY6f7_Z1OA0PL.webp 1x,
-                              /_astro/hortensia.B1CiY6f7_Z1uGiGU.webp 2x
+                              /_astro/hortensia.B1CiY6f7_1nyBeQ.webp 1x,
+                              /_astro/hortensia.B1CiY6f7_2ruRx.webp  2x
                             "
                             alt="hortensia"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />奥尔坦希亚</a
+                        >
                       </li>
                       <li
                         id="贝雷特"
@@ -3056,21 +3301,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_Z2rOgb2.webp"
+                            src="/_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_Z2cJXwU.webp"
                             srcset="
-                              /_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_Z2rOgb2.webp 1x,
-                              /_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_Z7dKYu.webp  2x
+                              /_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_Z2cJXwU.webp 1x,
+                              /_astro/%E8%B4%9D%E9%9B%B7%E7%89%B9.BV3zHhC8_2nizYM.webp  2x
                             "
                             alt="贝雷特"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />贝雷特</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -3104,22 +3352,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传6
                               </div>
                               <div data-astro-cid-mloacws5>引领者</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3155,42 +3406,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第15章
                       </div>
                       <div data-astro-cid-mloacws5>废墟的舞蹈家</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="seadall"
                         title="赛安达斯"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/seadall" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/seadall"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/seadall.DesGnE_s_ZnRNfT.webp"
+                            src="/_astro/seadall.DesGnE_s_WmBQi.webp"
                             srcset="
-                              /_astro/seadall.DesGnE_s_ZnRNfT.webp 1x,
-                              /_astro/seadall.DesGnE_s_1D0Ukt.webp 2x
+                              /_astro/seadall.DesGnE_s_WmBQi.webp   1x,
+                              /_astro/seadall.DesGnE_s_Z1J8en6.webp 2x
                             "
                             alt="seadall"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />赛安达斯</a
+                        >
                       </li>
                       <li
                         id="神威"
@@ -3198,21 +3456,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_ZJ74Sx.webp"
+                            src="/_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_ZAJXbI.webp"
                             srcset="
-                              /_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_ZJ74Sx.webp 1x,
-                              /_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_BgK20.webp  2x
+                              /_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_ZAJXbI.webp 1x,
+                              /_astro/%E7%A5%9E%E5%A8%81.tpFAvUuR_ZRtbAm.webp 2x
                             "
                             alt="神威"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />神威</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -3245,22 +3506,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传7
                               </div>
                               <div data-astro-cid-mloacws5>选择未来之人</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3296,42 +3560,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第16章
                       </div>
                       <div data-astro-cid-mloacws5>穿越海岸线</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="rosado"
                         title="罗萨德"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/rosado" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/rosado"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/rosado.DIa6FUie_1osQ0V.webp"
+                            src="/_astro/rosado.DIa6FUie_Z43KaL.webp"
                             srcset="
-                              /_astro/rosado.DIa6FUie_1osQ0V.webp  1x,
-                              /_astro/rosado.DIa6FUie_Z2uVDuE.webp 2x
+                              /_astro/rosado.DIa6FUie_Z43KaL.webp  1x,
+                              /_astro/rosado.DIa6FUie_Z2dbFBi.webp 2x
                             "
                             alt="rosado"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />罗萨德</a
+                        >
                       </li>
                       <li
                         id="goldmary"
@@ -3339,21 +3610,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/goldmary" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/goldmary"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/goldmary.Psko70CW_Z2e1Qyh.webp"
+                            src="/_astro/goldmary.Psko70CW_Z1JHK1.webp"
                             srcset="
-                              /_astro/goldmary.Psko70CW_Z2e1Qyh.webp 1x,
-                              /_astro/goldmary.Psko70CW_QsP6r.webp   2x
+                              /_astro/goldmary.Psko70CW_Z1JHK1.webp 1x,
+                              /_astro/goldmary.Psko70CW_DS8ro.webp  2x
                             "
                             alt="goldmary"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />戈尔德玛莉</a
+                        >
                       </li>
                       <li
                         id="艾莉可"
@@ -3361,21 +3636,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_1d7gX1.webp"
+                            src="/_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_1sbyB8.webp"
                             srcset="
-                              /_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_1d7gX1.webp  1x,
-                              /_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_Z1wtmEn.webp 2x
+                              /_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_1sbyB8.webp 1x,
+                              /_astro/%E8%89%BE%E8%8E%89%E5%8F%AF.DGuU3Twk_X2YjT.webp  2x
                             "
                             alt="艾莉可"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />艾莉可</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -3409,22 +3687,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传8
                               </div>
                               <div data-astro-cid-mloacws5>碧绿风空</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3460,22 +3741,22 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第17章
                       </div>
                       <div data-astro-cid-mloacws5>粉碎的和平</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
@@ -3508,22 +3789,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传9
                               </div>
                               <div data-astro-cid-mloacws5>圣战骑士</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3560,22 +3844,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传10
                               </div>
                               <div data-astro-cid-mloacws5>贤王</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3611,42 +3898,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第18章
                       </div>
                       <div data-astro-cid-mloacws5>冰冷的航线</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="linden"
                         title="霖丹"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/linden" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/linden"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/linden.0QGYI2gk_KRwlN.webp"
+                            src="/_astro/linden.0QGYI2gk_ZGE4OT.webp"
                             srcset="
-                              /_astro/linden.0QGYI2gk_KRwlN.webp  1x,
-                              /_astro/linden.0QGYI2gk_1VEaE9.webp 2x
+                              /_astro/linden.0QGYI2gk_ZGE4OT.webp 1x,
+                              /_astro/linden.0QGYI2gk_2ep8xv.webp 2x
                             "
                             alt="linden"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />霖丹</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -3679,42 +3973,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第19章
                       </div>
                       <div data-astro-cid-mloacws5>死之海港</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="saphir"
                         title="札菲亚"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/saphir" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/saphir"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/saphir.CbK0o_aH_ZMOjpl.webp"
+                            src="/_astro/saphir.CbK0o_aH_Z2glUB3.webp"
                             srcset="
-                              /_astro/saphir.CbK0o_aH_ZMOjpl.webp 1x,
-                              /_astro/saphir.CbK0o_aH_mWjS0.webp  2x
+                              /_astro/saphir.CbK0o_aH_Z2glUB3.webp 1x,
+                              /_astro/saphir.CbK0o_aH_EHhLm.webp   2x
                             "
                             alt="saphir"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />札菲亚</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -3747,22 +4048,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传11
                               </div>
                               <div data-astro-cid-mloacws5>拂晓巫女</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3799,22 +4103,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传12
                               </div>
                               <div data-astro-cid-mloacws5>幼狮</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3850,22 +4157,22 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第20章
                       </div>
                       <div data-astro-cid-mloacws5>无王之城</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
@@ -3899,22 +4206,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传13
                               </div>
                               <div data-astro-cid-mloacws5>慈悲公主</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -3950,42 +4260,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第21章
                       </div>
                       <div data-astro-cid-mloacws5>归来</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="mauvier"
                         title="莫布"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/mauvier" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/mauvier"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/mauvier.CWF5VUvt_1u3wkA.webp"
+                            src="/_astro/mauvier.CWF5VUvt_Z2eSbm9.webp"
                             srcset="
-                              /_astro/mauvier.CWF5VUvt_1u3wkA.webp  1x,
-                              /_astro/mauvier.CWF5VUvt_Z1yeRRX.webp 2x
+                              /_astro/mauvier.CWF5VUvt_Z2eSbm9.webp 1x,
+                              /_astro/mauvier.CWF5VUvt_8N6do.webp   2x
                             "
                             alt="mauvier"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />莫布</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -4018,42 +4335,49 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第22章
                       </div>
                       <div data-astro-cid-mloacws5>神龙与邪龙</div>
                     </div>
-                    <ul class="flex items-center gap-1" data-astro-cid-mloacws5>
+                    <ul
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
+                      data-astro-cid-mloacws5
+                    >
                       <li
                         id="veyle"
                         title="贝珥"
                         class="hover:border-brand-blue border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a href="/characters/veyle" data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          href="/characters/veyle"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/veyle.BnFUUUPK_2pj3Lu.webp"
+                            src="/_astro/veyle.BnFUUUPK_Z7MUPe.webp"
                             srcset="
-                              /_astro/veyle.BnFUUUPK_2pj3Lu.webp 1x,
-                              /_astro/veyle.BnFUUUPK_2pmpaG.webp 2x
+                              /_astro/veyle.BnFUUUPK_Z7MUPe.webp 1x,
+                              /_astro/veyle.BnFUUUPK_Z7L5pI.webp 2x
                             "
                             alt="veyle"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />贝珥</a
+                        >
                       </li>
                       <li
                         id="琉尔"
@@ -4061,21 +4385,24 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         class="hover:border-kind-emblem border-2 border-transparent rounded-md"
                         data-astro-cid-mloacws5
                       >
-                        <a data-astro-cid-mloacws5
+                        <a
+                          class="flex flex-row items-center"
+                          data-astro-cid-mloacws5
                           ><img
-                            src="/_astro/alear.D0o6GltF_Z1mc5B1.webp"
+                            src="/_astro/alear.D0o6GltF_1aS3Ac.webp"
                             srcset="
-                              /_astro/alear.D0o6GltF_Z1mc5B1.webp 1x,
-                              /_astro/alear.D0o6GltF_Z1m8JcO.webp 2x
+                              /_astro/alear.D0o6GltF_1aS3Ac.webp 1x,
+                              /_astro/alear.D0o6GltF_1aTT0H.webp 2x
                             "
                             alt="琉尔"
-                            data-astro-cid-zennbdu3="true"
                             loading="lazy"
+                            data-astro-cid-zennbdu3="true"
                             decoding="async"
-                            width="36"
-                            height="36"
+                            width="24"
+                            height="24"
                             class="thumb"
-                        /></a>
+                          />琉尔</a
+                        >
                       </li>
                     </ul>
                   </div>
@@ -4108,22 +4435,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传14
                               </div>
                               <div data-astro-cid-mloacws5>英雄王</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -4160,22 +4490,25 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                         data-astro-cid-mloacws5
                       >
                         <div
-                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                          class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                           data-description="chapter-header"
                           data-astro-cid-mloacws5
                         >
                           <div
-                            class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-paralogue"
+                            class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-paralogue"
                             data-astro-cid-mloacws5
                           >
-                            <div class="flex gap-2" data-astro-cid-mloacws5>
+                            <div
+                              class="flex gap-2 text-xl"
+                              data-astro-cid-mloacws5
+                            >
                               <div class="font-bold" data-astro-cid-mloacws5>
                                 外传15
                               </div>
                               <div data-astro-cid-mloacws5>编织者</div>
                             </div>
                             <ul
-                              class="flex items-center gap-1"
+                              class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                               data-astro-cid-mloacws5
                             ></ul>
                           </div>
@@ -4212,22 +4545,22 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第23章
                       </div>
                       <div data-astro-cid-mloacws5>四狗</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
@@ -4260,22 +4593,22 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第24章
                       </div>
                       <div data-astro-cid-mloacws5>回忆</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
@@ -4308,22 +4641,22 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第25章
                       </div>
                       <div data-astro-cid-mloacws5>最后的门卫</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
@@ -4355,22 +4688,22 @@ exports[`built chapters page snapshots > matches the full HTML snapshot for the 
                 data-astro-cid-mloacws5
               >
                 <div
-                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2"
+                  class="grid grid-cols-[24px_1fr] sm:grid-cols-[32px_1fr] relative mt-2 text-brand-black"
                   data-description="chapter-header"
                   data-astro-cid-mloacws5
                 >
                   <div
-                    class="timeline-dot col-start-2 flex justify-between gap-2 text-xl pt-2 dot-main"
+                    class="timeline-dot col-start-2 flex justify-between gap-2 pt-2 flex-wrap dot-main"
                     data-astro-cid-mloacws5
                   >
-                    <div class="flex gap-2" data-astro-cid-mloacws5>
+                    <div class="flex gap-2 text-xl" data-astro-cid-mloacws5>
                       <div class="font-bold" data-astro-cid-mloacws5>
                         第26章
                       </div>
                       <div data-astro-cid-mloacws5>最终结合</div>
                     </div>
                     <ul
-                      class="flex items-center gap-1"
+                      class="flex flex-auto justify-end items-center gap-1 text-base mb-2 text-brand-blue"
                       data-astro-cid-mloacws5
                     ></ul>
                   </div>
