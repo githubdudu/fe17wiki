@@ -57,6 +57,12 @@ const hasSidebar = Astro.slots.has("sidebar");
     >
       阵容搭配
     </a>
+    <a
+      href="/guides"
+      aria-current={path.startsWith("/guides") ? "page" : undefined}
+    >
+      攻略心得
+    </a>
   </nav>
   {hasSidebar && (
     <aside>
