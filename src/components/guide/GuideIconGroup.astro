@@ -9,7 +9,7 @@ interface Props {
 const { iconGroups } = Astro.props;
 ---
 
-<div class="flex gap-2">
+<div class="flex gap-2 flex-wrap">
   {iconGroups.map(([icon, name]) => (
     <div class="">
       <h3 class="flex items-center gap-2 text-base leading-6 text-brand-blue">
@@ -20,7 +20,7 @@ const { iconGroups } = Astro.props;
           width={32}
           height={32}
         />
-        <span>{name}</span>
+        <span class="text-nowrap">{name}</span>
       </h3>
     </div>
   ))}
