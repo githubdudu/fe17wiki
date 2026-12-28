@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import NavLayout from "../../components/NavLayout.astro";
 import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
-import { getItemImage } from "../../utils/item-image";
+import { getItemImage } from "../../utils/image";
 
 // Astro collections
 const itemsCollection = (await getCollection("items"))
@@ -152,10 +152,10 @@ const otherGroups = [
               {weapons.map((w) => (
                 <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
                   <td class="whitespace-nowrap px-3 py-2 inline-flex gap-1 items-center">
-                    {getItemImage(w.Icon) ? (
+                    {getItemImage(`/src/assets/items/${w.Icon}`) ? (
                       <Image
                         class="size-4 shrink-0"
-                        src={getItemImage(w.Icon)!}
+                        src={getItemImage(`/src/assets/items/${w.Icon}`)!}
                         alt={w.cn_name}
                         width={16}
                         height={16}
@@ -210,10 +210,10 @@ const otherGroups = [
             {itemGroups[0].items.map((co) => (
               <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
                 <td class="whitespace-nowrap px-3 py-2 inline-flex gap-1 items-center">
-                  {getItemImage(co.Icon) ? (
+                  {getItemImage(`/src/assets/items/${co.Icon}`) ? (
                     <Image
                       class="size-4 shrink-0 rounded-md"
-                      src={getItemImage(co.Icon)!}
+                      src={getItemImage(`/src/assets/items/${co.Icon}`)!}
                       alt={co.cn_name}
                       width={16}
                       height={16}
@@ -257,10 +257,10 @@ const otherGroups = [
             {itemGroups[1].items.map((co) => (
               <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
                 <td class="whitespace-nowrap px-3 py-2 inline-flex gap-1 items-center">
-                  {getItemImage(co.Icon) ? (
+                  {getItemImage(`/src/assets/items/${co.Icon}`) ? (
                     <Image
                       class="size-4 shrink-0 rounded-md"
-                      src={getItemImage(co.Icon)!}
+                      src={getItemImage(`/src/assets/items/${co.Icon}`)!}
                       alt={co.cn_name}
                       width={16}
                       height={16}

@@ -9,45 +9,47 @@ import GuideIconGroup from "../../components/guide/GuideIconGroup.astro";
 
 const itemGroups = {
   recovery: [
-    ["Vulnerary", "伤药", "可回复自身 15 HP。"],
-    ["Antidote", "解毒剂", "可回复自身 15 HP，并解除中毒状态。"],
-    ["Medicine", "特效药", "可回复自身 30 HP。"],
+    ["/src/assets/items/Vulnerary", "伤药", "可回复自身 15 HP。"],
+    ["/src/assets/items/Antidote", "解毒剂", "可回复自身 15 HP，并解除中毒状态。"],
+    ["/src/assets/items/Medicine", "特效药", "可回复自身 30 HP。"],
   ],
   utility: [
-    ["HolyWater", "圣水", "自身的魔防 +7（每回合递减）。"],
-    ["Torch", "火把", "可照亮周围 7 格（范围每回合缩小）。"],
+    ["/src/assets/items/HolyWater", "圣水", "自身的魔防 +7（每回合递减）。"],
+    ["/src/assets/items/Torch", "火把", "可照亮周围 7 格（范围每回合缩小）。"],
   ],
   permanent: [
-    ["SeraphRobe", "天使之衣", "使用后 HP 最大值 +5。"],
-    ["EnergyDrop", "力量水滴", "使用后力量 +2。"],
-    ["SpiritDust", "精灵之粉", "使用后魔力 +2。"],
-    ["SecretBook", "秘传之书", "使用后技巧 +2。"],
-    ["Speedwing", "疾风羽毛", "使用后速度 +2。"],
-    ["GoddessIcon", "女神像", "使用后幸运 +2。"],
-    ["Dracoshield", "龙盾", "使用后防守 +2。"],
-    ["Talisman", "避邪物", "使用后魔防 +2。"],
-    ["Boots", "靴子", "使用后移动 +1。"],
+    ["/src/assets/items/SeraphRobe", "天使之衣", "使用后 HP 最大值 +5。"],
+    ["/src/assets/items/EnergyDrop", "力量水滴", "使用后力量 +2。"],
+    ["/src/assets/items/SpiritDust", "精灵之粉", "使用后魔力 +2。"],
+    ["/src/assets/items/SecretBook", "秘传之书", "使用后技巧 +2。"],
+    ["/src/assets/items/Speedwing", "疾风羽毛", "使用后速度 +2。"],
+    ["/src/assets/items/GoddessIcon", "女神像", "使用后幸运 +2。"],
+    ["/src/assets/items/Dracoshield", "龙盾", "使用后防守 +2。"],
+    ["/src/assets/items/Talisman", "避邪物", "使用后魔防 +2。"],
+    ["/src/assets/items/Boots", "靴子", "使用后移动 +1。"],
   ],
   temporary: [
-    ["Tonic", "HP 药", "战斗结束前 HP 最大值 +5。"],
-    ["Tonic", "力量药", "战斗结束前力量 +2。"],
-    ["Tonic", "技巧药", "战斗结束前技巧 +2。"],
-    ["Tonic", "速度药", "战斗结束前速度 +2。"],
-    ["Tonic", "幸运药", "战斗结束前幸运 +2。"],
-    ["Tonic", "防守药", "战斗结束前防守 +2。"],
-    ["Tonic", "魔力药", "战斗结束前魔力 +2。"],
-    ["Tonic", "魔防药", "战斗结束前魔防 +2。"],
+    ["/src/assets/items/Tonic", "HP 药", "战斗结束前 HP 最大值 +5。"],
+    ["/src/assets/items/Tonic", "力量药", "战斗结束前力量 +2。"],
+    ["/src/assets/items/Tonic", "技巧药", "战斗结束前技巧 +2。"],
+    ["/src/assets/items/Tonic", "速度药", "战斗结束前速度 +2。"],
+    ["/src/assets/items/Tonic", "幸运药", "战斗结束前幸运 +2。"],
+    ["/src/assets/items/Tonic", "防守药", "战斗结束前防守 +2。"],
+    ["/src/assets/items/Tonic", "魔力药", "战斗结束前魔力 +2。"],
+    ["/src/assets/items/Tonic", "魔防药", "战斗结束前魔防 +2。"],
   ],
   sp: [
-    ["SPBook1", "特技之书·守", "可获得 100 SP。"],
-    ["SPBook2", "特技之书·破", "可获得 500 SP。"],
-    ["SPBook3", "特技之书·离", "可获得 1000 SP。"],
+    ["/src/assets/items/SPBook1", "特技之书·守", "可获得 100 SP。"],
+    ["/src/assets/items/SPBook2", "特技之书·破", "可获得 500 SP。"],
+    ["/src/assets/items/SPBook3", "特技之书·离", "可获得 1000 SP。"],
   ],
   promotion: [
-    ["MasterSeal", "大师证", "可转职成高级职业。"],
-    ["ChangeSeal", "转职证", "可转职为相同职位的其他兵种。"],
+    ["/src/assets/items/MasterSeal", "大师证", "可转职成高级职业。"],
+    ["/src/assets/items/ChangeSeal", "转职证", "可转职为相同职位的其他兵种。"],
   ],
 } as Record<string, [string, string, string][]>;
+
+
 ---
 
 <BaseLayout

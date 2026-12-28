@@ -1,21 +1,22 @@
 ---
 import { Image } from "astro:assets";
-import { getItemImage } from "../../utils/item-image";
+import { getItemImage } from "../../utils/image";
 
 interface Props {
   iconGroups: [string, string, string][];
 }
 
 const { iconGroups } = Astro.props;
+console.log({ iconGroups })
 ---
 
 <div class="flex gap-2 flex-wrap">
-  {iconGroups.map(([icon, name]) => (
+  {iconGroups.map(([url, name]) => (
     <div class="">
       <h3 class="flex items-center gap-2 text-base leading-6 text-brand-blue">
         <Image
           class="shrink-0 object-contain"
-          src={getItemImage(icon)!}
+          src={getItemImage(url)!}
           alt=""
           width={32}
           height={32}

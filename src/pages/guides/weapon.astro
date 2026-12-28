@@ -1,0 +1,155 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NavLayout from "../../components/NavLayout.astro";
+
+import GuideH1 from "../../components/guide/GuideH1.astro";
+import GuideH2 from "../../components/guide/GuideH2.astro";
+import GuideAside from "../../components/guide/GuideAside.astro";
+import GuideIconGroup from "../../components/guide/GuideIconGroup.astro";
+import { getCollection } from "astro:content";
+
+const weaponGroups = {
+  melee: [
+    ["/src/assets/weapons/剑.webp", "剑", "近战武器，适合攻击敌方单位。"],
+    ["/src/assets/weapons/枪.webp", "枪", "近战武器，克制骑兵单位。"],
+    ["/src/assets/weapons/斧.webp", "斧", "近战武器，克制步兵单位。"],
+  ],
+} as Record<string, [string, string, string][]>;
+
+const meleeWeapons: string[] = [
+  "细剑",
+  "细枪",
+  "铁剑",
+  "铁枪",
+  "铁斧",
+  "钢剑",
+  "钢枪",
+  "钢斧",
+  "银剑",
+  "银枪",
+  "银斧",
+  "必杀剑",
+  "必杀枪",
+  "必杀斧",
+  "勇者之剑",
+  "勇者之枪",
+  "勇者之斧",
+];
+// get from data collection
+const weaponGroup = await getCollection("items");
+
+const meleeMap = meleeWeapons.reduce<
+  Record<string, (typeof weaponGroup)[number] | undefined>
+>((map, weapon) => {
+  map[weapon] = weaponGroup.find((item) => item.data.cn_name === weapon);
+  return map;
+}, {});
+---
+
+<BaseLayout
+  title="《火焰纹章 Engage》武器解析及锻造建议：剑枪斧、弓刀魔法、及体术"
+  description="《火焰纹章 Engage》各系武器的分析，使用建议和锻造建议。包括剑、枪、斧、弓、刀、魔法及体术等武器。"
+>
+  <NavLayout>
+    <article class="text-brand-black text-base [&_p]:my-3 [&_p]:text-justify">
+      <GuideH1>武器解析及锻造建议：剑枪斧、弓刀魔法、及体术</GuideH1>
+      <a href="/guides" class="text-blue-500 hover:underline text-sm">
+        返回攻略页面
+      </a>
+      <GuideH2>剑、枪、斧</GuideH2>
+      <GuideIconGroup iconGroups={weaponGroups.melee} />
+      <p>
+        剑、枪、斧是经典的三角相克关系，剑克斧，斧克枪，枪克剑。克制会有打破
+        break 效果，没有增伤效果。
+      </p>
+      <table>
+        <thead>
+          <tr class="border-y border-brand-border">
+            <th class="px-2 py-1">武器名称</th>
+            <th class="px-2 py-1">威力</th>
+            <th class="px-2 py-1">命中</th>
+            <th class="px-2 py-1">必杀</th>
+            <th class="px-2 py-1">重量</th>
+          </tr>
+        </thead>
+        <tbody>
+          {meleeWeapons.map((weapon) => (
+            <tr class="border-b border-brand-border">
+              <td class="px-2 py-1">{meleeMap[weapon]?.data?.cn_name ?? ""}</td>
+              <td class="px-2 py-1">{meleeMap[weapon]?.data?.Power ?? ""}</td>
+              <td class="px-2 py-1">{meleeMap[weapon]?.data?.Hit ?? ""}</td>
+              <td class="px-2 py-1">
+                {meleeMap[weapon]?.data?.Critical ?? ""}
+              </td>
+              <td class="px-2 py-1">{meleeMap[weapon]?.data?.Weight ?? ""}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p>
+        剑、枪、斧有这么几类，细武器（真不知道怎么称呼）、铁系、钢系、银系、必杀系和勇者系。同系武器之间，从剑到枪到斧，威力逐渐增大（大约2），命中逐渐减少（5点），重量逐渐增大（大约3）。
+      </p>
+      <p>
+        细剑细枪，和铁系钢系武器基本就是过渡使用的。银系武器没特别用处，在需要高命中的情况下，不如钢系；对比输出的话，不如必杀系武器；锻造的话又比钢系贵。勇者武器大大削弱了威力，不如必杀武器。同时勇者武器获取的太晚，要到20章左右才有，而必杀武器在10章就可以拿到了。
+      </p>
+      <p>
+        但是如果要结合戒指的玩法的话，勇者武器非常适合快速积累结合计量条，最快可以在1
+        回合内攒满。考虑到后期戒指的结合状态可以持续 4 个回合，那么每5
+        个回合，结合状态就覆盖了4个，还是非常强力的。如果只依赖勇者武器积累结合条，而不依靠勇者武器输出的话，不要锻造，即使攻击no damage，也能积累结合条。
+      </p>
+      <GuideAside class="border-brand-orange">
+        勇者武器会使原先的一次攻击变成两次攻击。而这两次攻击都可以获得结合计量条。假使还有追击的话，那么原先的两次攻击变成四次攻击，一回合可以获得四次攻击
+        + 一次被攻击， 五个计量条。
+      </GuideAside>
+      <GuideAside class="border-brand-orange">
+        结合计量条会通过攻击，被攻击，使用法杖来积累。结合计量条一般为6格，和纹章士羁绊达到20级后，计量条为5格。
+      </GuideAside>
+      <p>
+        其他的特效武器有破甲剑，屠龙剑，骑士杀手，战锤，长斧。他们对重甲敌人、骑马敌人或是龙有额外伤害。这几种武器的选择我觉得取决于你的队伍搭配。如果你的队伍缺少某些职业，比如法师，那么这些特效武器就可以弥补队伍短板。另外游戏中会有大量的骑士，很多骑士敌人的防御和魔防都较高，那么长斧和骑士杀手会很好用，并且值得锻造+5。至于屠龙剑，感觉有些鸡肋，游戏中的龙并不多。
+      </p>
+
+      <p>
+        雷之剑，炎枪，风大斧。几个提供魔法伤害的近战武器。雷之剑，值得锻造
+        +5，其厉害之处是搭配格里芬骑士。某一种打法即是剑格里芬安娜，锡利奴，贝珥，希特丽妮卡，并搭配血仇和埋伏技能。
+        风大斧，值得锻造
+        +5，本作的增援部队有大量的飞行单位，如果弓箭手不多，风大斧就提供了一个伤害补充手段。对于防御高魔防低的飞龙骑士，效果也比较好。炎枪，伤害比银枪投枪低，重量又比它们高，可替代性太强。
+      </p>
+      <p>
+        标枪，投枪，手斧，投斧。高贵的远程武器。拿在自己手里可以开开心心的反击敌人、连携敌人，如果出现在敌人手里，比如一个带着投斧的飞龙骑士，那很容易没看见导致翻车。如果使用投枪投斧的话，建议锻造
+        +1/+2，不推荐锻造+5，因为消耗的材料太贵了。凭个人喜好，喜欢的
+        +5也没问题的。
+      </p>
+      <p>
+        后攻武器：各种大剑、大枪、大斧。伤害很高，适合搭配结合技获得高伤害。也适合break
+        流打法，无需武器相克就可以出break，规避了高伤害敌人的反击，也可以利用勇士的无慈悲技能打出150%
+        伤害。也可以配合狂斗士的猛击+，来移动对方两格，有战术价值。铁系钢系不值得锻造，银系可以锻造+1/+2。可参考搭配：重甲
+        + 银大斧 + 天刻。
+      </p>
+      <GuideAside class="border-brand-orange">
+        猛击：
+        能够发动猛击的武器，如铁/钢/银大剑，不会触发追击。当发动猛击时有概率将对手往后推1格，如果后面有障碍物或其他物体，对手就会进入Break状态。
+      </GuideAside>
+      <p>
+        必杀系是最佳的输出选择，也是最值得锻造的武器。建议锻造
+        +5。必杀武器（必杀30），配合刻印+30，配合愤怒技能（最多30），角色的必杀值，在满血即可达到70以上，残血很容易达到100。
+      </p>
+      <p>
+        还有一些有名字的武器。
+        里贝拉锡翁：其属性不怎么样，唯一一点就是可以增加结合计量条。弗尔克范格，芬萨里尔，诺欧通：火焰纹章Hero
+        的联动武器，这几个武器都属性都非常好，值得前期使用，如果要锻造的话，锻造+3
+        是性价比比较高的选择。
+      </p>
+      <p>
+        毕雷古兰兹：游戏快结束才有，喜欢就用吧。克拉德霍格 ， 盖欧吉欧斯，
+        布里欧奈克， 恶毒枪， 佛拉格拉克， 乌哥巴萨拉：
+        都是S级的武器。其中盖欧吉欧斯，乌哥巴萨拉也是游戏快结束才获得。恶毒枪是投资费列聂，LV5获得（成本90000G）。这三个都是后攻武器。这些S级的武器，除S短刀外，锻造+5
+        后均
+        +5威力+10命中+10必杀。锻造+2后，比相应银武器锻造+3仅多出1威力，再往上锻造的成本又非常高。这些武器的特点都是威力巨大，但也非常重。你可以携带武器，在使用结合级时充分利用武器的高威力。这些武器呢也适合于重甲使用，配合天刻来弥补低命中，来追求极致的暴力输出打法，也是可以的。
+      </p>
+      <GuideH2>结语</GuideH2>
+      <p>
+        没有差的武器，只有不合适的武器。武器选择要根据队伍搭配、戒指、技能和敌人来灵活搭配。祝大家出招不miss，刀刀有暴击。
+      </p>
+    </article>
+  </NavLayout>
+</BaseLayout>
