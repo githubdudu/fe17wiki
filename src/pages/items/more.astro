@@ -8,7 +8,7 @@ import {
   weaponGroups,
   itemGroups,
   otherWeapons,
-  weaponGroups2 as itemGroup,
+  weaponGroups2,
   itemGroup2,
 } from "./data";
 ---
@@ -33,7 +33,7 @@ import {
           </a>
         ),
       )}
-      {[...itemGroup, ...itemGroup2].map(({ hrefId, displayName }, i) => (
+      {[...weaponGroups2, ...itemGroup2].map(({ hrefId, displayName }, i) => (
         <a
           href={`#${hrefId}`}
           class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
@@ -42,8 +42,16 @@ import {
         </a>
       ))}
     </nav>
+    <p class="text-sm">
+      说明：1.很多结合武器都是有两个至三个版本。普通的版本是在外传中使用的，弱一些的版本是在神龙之章DLC中用的。还有一些是维罗妮卡召唤出来的。这些武器无法主动选择，其攻略意义不大，本攻略未对其详细标注。2.
+      糖果武器，包括糖果魔杖（为了方便把魔杖也放这里了），都是DLC
+      中新增的，获取办法是通过水井产出。3.
+      三个贝雷特的结合道具。其实和结合武器应该属于一类，可能因为无需装备即可有效果，所以归为了物品。
+      4.
+      便当的数量相当巨大，虽然效果都完全一样。乐趣应该都在物品的说明中，每个人都有不同的风格，蛮有趣的。
+    </p>
     <div class="overflow-x-auto flex flex-col gap-6">
-      {itemGroup.map(({ hrefId, displayName, weapons }) =>
+      {weaponGroups2.map(({ hrefId, displayName, weapons }) =>
         weapons && weapons.length > 0 ? (
           <section id={hrefId}>
             <h2 class="text-xl font-medium my-1">{displayName}</h2>

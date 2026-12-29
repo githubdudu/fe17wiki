@@ -100,13 +100,18 @@ export const otherWeapons = [
 export const weaponGroups2 = [
   {
     hrefId: "weapon-dragonstones",
-    displayName: "武器-龙石",
+    displayName: "武器-龙石（DLC）",
     weapons: itemsCollection.filter((item) => item.Kind === "101"),
   },
   {
     hrefId: "weapon-Blast",
-    displayName: "武器-加农炮弹",
+    displayName: "武器-加农炮弹（DLC）",
     weapons: itemsCollection.filter((item) => item.Kind === "100"),
+  },
+  {
+    hrefId: "weapon-candy",
+    displayName: "糖果武器及异世界武器（DLC）",
+    weapons: itemsCollection.filter((item) => item.Kind === "102"),
   },
   {
     hrefId: "weapon-swords-engage",
@@ -147,6 +152,11 @@ export const weaponGroups2 = [
     hrefId: "staves-engage",
     displayName: "结合法杖",
     weapons: itemsCollection.filter((item) => item.Kind === "7" && item.group === "engage-weapon"),
+  },
+  {
+     hrefId: "weapon-dragon-engage",
+    displayName: "结合龙化武器（DLC）",
+    weapons: itemsCollection.filter((item) => item.Kind === "103"),
   },
   {
     hrefId: "engage-item",
