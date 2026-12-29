@@ -134,11 +134,6 @@ export const weaponGroups2 = [
     weapons: itemsCollection.filter((item) => item.Kind === "4" && item.group === "engage-weapon"),
   },
   {
-    hrefId: "weapon-daggers-engage",
-    displayName: "结合武器-小刀",
-    weapons: itemsCollection.filter((item) => item.Kind === "5" && item.group === "engage-weapon"),
-  },
-  {
     hrefId: "weapon-tomes-engage",
     displayName: "结合武器-魔道书",
     weapons: itemsCollection.filter((item) => item.Kind === "6" && item.group === "engage-weapon"),
