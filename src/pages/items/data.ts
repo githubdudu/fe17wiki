@@ -99,6 +99,11 @@ export const otherWeapons = [
 
 export const weaponGroups2 = [
   {
+    hrefId: "weapon-dragonstones",
+    displayName: "武器-龙石",
+    weapons: itemsCollection.filter((item) => item.Kind === "101"),
+  },
+  {
     hrefId: "weapon-Blast",
     displayName: "武器-加农炮弹",
     weapons: itemsCollection.filter((item) => item.Kind === "100"),
@@ -144,19 +149,36 @@ export const weaponGroups2 = [
     weapons: itemsCollection.filter((item) => item.Kind === "7" && item.group === "engage-weapon"),
   },
   {
+    hrefId: "engage-item",
+    displayName: "结合道具",
+    weapons: itemsCollection.filter((item) => item.Kind == "10" && item.group === "engage-weapon"),
+  }];
+
+
+export const itemGroup2 = [
+  {
+    hrefId: "special",
+    displayName: "特别道具",
+    items: itemsCollection.filter((item) => item.Kind === "13" || item.Kind === "10" && item.group == "others")
+  },
+  {
     hrefId: "materials",
     displayName: "材料",
+    items: itemsCollection.filter((item) => item.Kind === "10" && item.group === "material" || ["14", "15", "16"].includes(item.Kind)),
   },
   {
     hrefId: "food-ingredients",
     displayName: "食材",
+    items: itemsCollection.filter((item) => item.Kind === "10" && item.group === "food")
   },
   {
     hrefId: "meals",
     displayName: "便当",
+    items: itemsCollection.filter((item) => item.Kind === "10" && item.group === "bento")
   },
   {
     hrefId: "miscellaneous",
-    displayName: "杂项",
+    displayName: "礼物",
+    items: itemsCollection.filter((item) => item.Kind === "10" && item.group === "gift")
   },
 ];

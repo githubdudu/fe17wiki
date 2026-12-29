@@ -4,12 +4,18 @@ import NavLayout from "../../components/NavLayout.astro";
 import { Image } from "astro:assets";
 import { getItemImage } from "../../utils/image";
 
-import { weaponGroups, itemGroups, otherWeapons, weaponGroups2 } from "./data";
+import {
+  weaponGroups,
+  itemGroups,
+  otherWeapons,
+  weaponGroups2 as itemGroup,
+  itemGroup2,
+} from "./data";
 ---
 
 <BaseLayout
-  title="物品"
-  description="游戏中详细物品信息，包括道具、材料和武器。说明了它们的用途，价格和获取方式。"
+  title="武器道具（2）"
+  description="游戏中详细物品信息，包括武器：剑、枪、斧、弓、魔道书、小刀、体术，道具类: 补给品、属性药、大师证和转职证。包括各式的结合武器的详细数据。包括各种升级需要的材料和食品材料。说明了它们的用途，价格和获取方式。"
 >
   <NavLayout>
     <h1 class="text-2xl font-medium my-4">武器道具（2）</h1>
@@ -17,15 +23,17 @@ import { weaponGroups, itemGroups, otherWeapons, weaponGroups2 } from "./data";
       class="flex flex-wrap gap-2 mb-4 text-brand-blue text-xs"
       aria-label="物品类型"
     >
-      {[...weaponGroups, ...itemGroups, ...otherWeapons].map(({ hrefId, displayName }, i) => (
-        <a
-          href={`/items/#${hrefId}`}
-          class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
-        >
-          {displayName}
-        </a>
-      ))}
-      {[...weaponGroups2].map(({ hrefId, displayName }, i) => (
+      {[...weaponGroups, ...itemGroups, ...otherWeapons].map(
+        ({ hrefId, displayName }, i) => (
+          <a
+            href={`/items/#${hrefId}`}
+            class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
+          >
+            {displayName}
+          </a>
+        ),
+      )}
+      {[...itemGroup, ...itemGroup2].map(({ hrefId, displayName }, i) => (
         <a
           href={`#${hrefId}`}
           class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
@@ -35,18 +43,113 @@ import { weaponGroups, itemGroups, otherWeapons, weaponGroups2 } from "./data";
       ))}
     </nav>
     <div class="overflow-x-auto flex flex-col gap-6">
-      <section id="materials">
-        <h2 class="text-xl font-medium my-1">材料</h2>
-      </section>
-      <section id="food-ingredients">
-        <h2 class="text-xl font-medium my-1">食材</h2>
-      </section>
-      <section id="meals">
-        <h2 class="text-xl font-medium my-1">便当</h2>
-      </section>
-      <section id="miscellaneous">
-        <h2 class="text-xl font-medium my-1">杂项</h2>
-      </section>
+      {itemGroup.map(({ hrefId, displayName, weapons }) =>
+        weapons && weapons.length > 0 ? (
+          <section id={hrefId}>
+            <h2 class="text-xl font-medium my-1">{displayName}</h2>
+            <div class="overflow-x-auto">
+              <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
+                <thead class="text-base">
+                  <tr class="border-y border-brand-border bg-brand-lightblue">
+                    <th class="px-3 py-2 font-medium">名称</th>
+                    <th class="w-12 px-1 py-2 text-center font-medium">等级</th>
+                    <th class="w-12 px-1 py-2 text-center font-medium">威力</th>
+                    <th class="w-12 px-1 py-2 text-center font-medium">命中</th>
+                    <th class="w-12 px-1 py-2 text-center font-medium">必杀</th>
+                    <th class="w-12 px-1 py-2 text-center font-medium">重量</th>
+                    <th class="w-14 px-1 py-2 text-center font-medium">射程</th>
+                    <th class="w-16 px-1 py-2 text-center font-medium">价格</th>
+                    <th class="px-3 py-2 font-medium">说明</th>
+                  </tr>
+                </thead>
+                <tbody class="text-sm">
+                  {weapons.map((w) => (
+                    <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                      <td class="whitespace-nowrap px-3 py-2 inline-flex gap-1 items-center">
+                        {getItemImage(`/src/assets/items/${w.Icon}`) ? (
+                          <Image
+                            class="size-4 shrink-0"
+                            src={getItemImage(`/src/assets/items/${w.Icon}`)!}
+                            alt={w.cn_name}
+                            width={16}
+                            height={16}
+                            densities={[1, 2]}
+                            loading="lazy"
+                          />
+                        ) : (
+                          <span
+                            class="size-4 shrink-0 rounded-md bg-brand-lightblue"
+                            aria-hidden="true"
+                          />
+                        )}
+                        {w.cn_name}
+                      </td>
+                      <td class="w-12 px-1 py-2 text-center">
+                        {w.WeaponLevel}
+                      </td>
+                      <td class="w-14 px-1 py-2 text-center">{w.Power}</td>
+                      <td class="w-12 px-1 py-2 text-center">{w.Hit}</td>
+                      <td class="w-12 px-1 py-2 text-center">{w.Critical}</td>
+                      <td class="w-12 px-1 py-2 text-center">{w.Weight}</td>
+                      <td class="w-14 px-1 py-2 text-center">
+                        {w.RangeI}
+                        {w.RangeO && w.RangeO != w.RangeI ? `-${w.RangeO}` : ""}
+                      </td>
+                      <td class="w-16 px-1 py-2 text-center">{w.Price}</td>
+                      <td class="px-3 py-2">{w.help}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        ) : null,
+      )}
+      {itemGroup2.map(({ hrefId, displayName, items }) =>
+        items && items.length > 0 ? (
+          <section id={hrefId}>
+            <h2 class="text-xl font-medium my-1">{displayName}</h2>
+            <div class="overflow-x-auto">
+              <table class="w-full min-w-[760px] table-fixed border-collapse text-left text-brand-black">
+                <thead class="text-base">
+                  <tr class="border-y border-brand-border bg-brand-lightblue">
+                    <th class="w-48 px-3 py-2 font-medium">名称</th>
+                    <th class="w-16 px-1 py-2 font-medium">价格</th>
+                    <th class="px-3 py-2 font-medium">说明</th>
+                  </tr>
+                </thead>
+                <tbody class="text-sm">
+                  {items.map((w) => (
+                    <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                      <td class="whitespace-nowrap px-3 py-2 inline-flex gap-1 items-center">
+                        {getItemImage(`/src/assets/items/${w.Icon}`) ? (
+                          <Image
+                            class="size-4 shrink-0"
+                            src={getItemImage(`/src/assets/items/${w.Icon}`)!}
+                            alt={w.cn_name}
+                            width={16}
+                            height={16}
+                            densities={[1, 2]}
+                            loading="lazy"
+                          />
+                        ) : (
+                          <span
+                            class="size-4 shrink-0 rounded-md bg-brand-lightblue"
+                            aria-hidden="true"
+                          />
+                        )}
+                        {w.cn_name}
+                      </td>
+                      <td class="px-1 py-2">{w.Price}</td>
+                      <td class="px-3 py-2">{w.help}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        ) : null,
+      )}
     </div>
   </NavLayout>
 </BaseLayout>
