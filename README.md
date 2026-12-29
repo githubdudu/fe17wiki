@@ -52,17 +52,16 @@ the target folder should be src/data
 [x] Add engrave page
   [x] DLC tag
   [x] Filter by chapter and DLC
-[] Items list page
+[x] Items list page
   [x] Weapons
   [x] Staves
   [x] Consumables
-  [] Materials
-  [] Food Ingredients
-  [] Miscellaneous
-  [] Meals
-  [] Key items
-  [] engage weapons
-[] Material List page
+  [x] Materials
+  [x] Food Ingredients
+  [x] Miscellaneous
+  [x] Meals
+  [x] Key items
+  [x] engage weapons
 [] Tools
   [x] Team builder
 
@@ -73,8 +72,8 @@ the target folder should be src/data
 [x] Use Astro fonts import
 
 ## Tasks queue
-1. Chapter walk through
-2. Key items on each chapter
+1. Key items on each chapter
+2. Chapter walk through
 
 ## Chapters Plan
 // <p>胜利条件/Objectives</p>
@@ -90,21 +89,6 @@ the target folder should be src/data
 // 可出场人数p
 // 敌人数量统计
 
-## Map to Master 大师证
-第六章外传：秘密地旅行商人，地图下方靠右边宝箱可获取
-第七章击败敌方boss奥尔坦希亚后可掉落获取
-第八章结束后，道具店可购买，限1次
-第十章击败敌方BOSS后可掉落获取
-第十一章击败敌方弓箭手后可掉落获取
-第十一章结束后，道具店可购买，限2次
-第十二章保护其中一位村民NPC并通关后可获得
-第十三章结束后，道具店可购买，限2次
-第十四章结束后，道具店可购买，限2次
-第十六章击败敌方玛伦后可掉落获取
-第十六章结束后，道具店可购买，限2次
-第十七章击败敌方最终BOSS可掉落获取
-第十七章结束后，道具店可无限购买
-第四弹DLC邪龙之章通关奖励（×1）
 
 ## Name trivial information
 The names of many characters in Engage can be sorted into themes, largely organized based on nationality. Many of the words used for character names are French in origin, as with the names of many unique weapons. Many of these names' meanings are more apparent in Japanese than in other languages.[clarification needed]
