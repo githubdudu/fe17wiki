@@ -19,7 +19,7 @@ import {
   description="游戏中详细物品信息，包括武器：剑、枪、斧、弓、魔道书、小刀、体术，道具类: 补给品、属性药、大师证和转职证。包括各式的结合武器的详细数据。包括各种升级需要的材料和食品材料。说明了它们的用途，价格和获取方式。"
 >
   <NavLayout>
-    <h1 class="text-2xl font-medium my-4">武器道具</h1>
+    <h1 id="top" class="text-2xl font-medium my-4">武器道具</h1>
     <nav
       class="flex flex-wrap gap-2 mb-4 text-brand-blue text-xs"
       aria-label="物品类型"
@@ -104,6 +104,10 @@ import {
               </tbody>
             </table>
           </div>
+          <a
+            href="#top"
+            class="mt-1 inline-block text-xs text-brand-blue underline focus-visible:outline-brand-orange focus-visible:outline-offset-4"
+          >回到顶部</a>
         </section>
       ))}
 
@@ -164,6 +168,10 @@ import {
             </tbody>
           </table>
         </div>
+        <a
+          href="#top"
+          class="mt-1 inline-block text-xs text-brand-blue underline focus-visible:outline-brand-orange focus-visible:outline-offset-4"
+        >回到顶部</a>
       </section>
       <section id="consumables">
         <h2 class="text-xl font-medium my-1">{itemGroups[1].displayName}</h2>
@@ -220,6 +228,10 @@ import {
             </tbody>
           </table>
         </div>
+        <a
+          href="#top"
+          class="mt-1 inline-block text-xs text-brand-blue underline focus-visible:outline-brand-orange focus-visible:outline-offset-4"
+        >回到顶部</a>
       </section>
       <section id="{otherWeapons[0].hrefId}">
         <h2 class="text-xl font-medium my-1">{otherWeapons[0].displayName}</h2>
@@ -277,6 +289,10 @@ import {
             </tbody>
           </table>
         </div>
+        <a
+          href="#top"
+          class="mt-1 inline-block text-xs text-brand-blue underline focus-visible:outline-brand-orange focus-visible:outline-offset-4"
+        >回到顶部</a>
       </section>
     </div>
   </NavLayout>
