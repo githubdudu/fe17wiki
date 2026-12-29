@@ -71,7 +71,7 @@ const chapters = defineCollection({
           .map((r, i) => ({ ...r, order: i })),
     }
   ),
-  schema: csvSchema(["序号", "id", "类型", "章节名称", "章节标题", "父节点", "解锁条件", "奖励", "备注", "place", "beginning_log_official", "beginning_log_fallback", "objective", "defeat"]),
+  schema: csvSchema(["序号", "id", "类型", "章节名称", "章节标题", "父节点", "解锁条件", "奖励", "备注", "place", "beginning_log_official", "beginning_log_fallback", "objective", "defeat", "大师证数量", "转职证数量"]),
 })
 
 const engraves = defineCollection({

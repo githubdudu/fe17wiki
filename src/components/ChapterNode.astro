@@ -5,6 +5,14 @@
  */
 import DLCTag from "./DLCTag.astro";
 import Thumb from "./Thumb.astro";
+import { Image } from "astro:assets";
+import { getItemImage } from "../utils/image";
+
+export interface Reward {
+  label: string;
+  icon?: string;
+  href?: string;
+}
 
 export interface Node {
   id: string;
@@ -15,6 +23,7 @@ export interface Node {
   objective: string;
   defeat: string;
   beginningLog: string;
+  rewards: Reward[];
   newChars: { id: string; name: string; img: string }[];
   newEmblems: { name: string; img: string }[];
   children: Node[];
@@ -92,6 +101,29 @@ const dlc = node.type === "divine" || node.type === "xenologue";
     <div class="col-start-2 text-base text-brand-gray mb-2 pb-2 border-b border-brand-border">
       {node.beginningLog}
     </div>
+    {node.rewards.length > 0 && (
+      <div class="col-start-2 flex gap-2 flex-wrap text-sm text-brand-blue mb-2">
+        <span class="font-medium">获得/可购买：</span>
+        {node.rewards.map((reward) => (
+          reward.href ? (
+            <a class="flex items-center gap-1 hover:underline" href={reward.href}>
+              {reward.icon && (
+                <Image
+                  class="object-contain"
+                  src={getItemImage(reward.icon)!}
+                  alt=""
+                  width={20}
+                  height={20}
+                />
+              )}
+              <span>{reward.label}</span>
+            </a>
+          ) : (
+            <span>{reward.label}</span>
+          )
+        ))}
+      </div>
+    )}
     {node.chain.length > 0 && (
       <ol class="timeline-curve ml-3 sm:ml-4 col-span-2">
         {node.chain.map((next, i, arr) => (

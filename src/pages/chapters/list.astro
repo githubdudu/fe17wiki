@@ -3,6 +3,8 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import NavLayout from "../../components/NavLayout.astro";
 import ChapterSubnav from "../../components/ChapterSubnav.astro";
 import Thumb from "../../components/Thumb.astro";
+import { Image } from "astro:assets";
+import { getItemImage } from "../../utils/image";
 
 import {
   mainChapters,
@@ -30,6 +32,7 @@ import {
                 <th class="px-3 py-2 font-medium">胜利条件</th>
                 <th class="px-3 py-2 font-medium">新角色</th>
                 <th class="px-3 py-2 font-medium">新纹章士</th>
+                <th class="px-3 py-2 font-medium">转职道具</th>
               </tr>
             </thead>
             <tbody class="text-sm">
@@ -64,6 +67,28 @@ import {
                       ))}
                     </ul>
                   </td>
+                  <td class="px-3 py-2">
+                    {chapter.rewards.length > 0 && (
+                      <ul class="flex items-center gap-1 flex-wrap">
+                        {chapter.rewards.map((reward) => (
+                          <li>
+                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
+                              {reward.icon && (
+                                <Image
+                                  class="size-5 object-contain"
+                                  src={getItemImage(reward.icon)!}
+                                  alt={reward.label}
+                                  width={24}
+                                  height={24}
+                                />
+                              )}
+                              <span>{reward.label}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </td>
                 </tr>
               ))}
             </tbody>
@@ -78,6 +103,7 @@ import {
                 <th class="px-3 py-2 font-medium">胜利条件</th>
                 <th class="px-3 py-2 font-medium">新角色</th>
                 <th class="px-3 py-2 font-medium">奖励</th>
+                <th class="px-3 py-2 font-medium">转职道具</th>
               </tr>
             </thead>
             <tbody class="text-sm">
@@ -100,6 +126,7 @@ import {
                       ))}
                     </ul>
                   </td>
+
                   <td class="px-3 py-2">
                     <ul class="flex items-center gap-1 flex-wrap">
                       {chapter["newEmblems"].map((em) => (
@@ -111,6 +138,28 @@ import {
                         </li>
                       ))}
                     </ul>
+                  </td>
+                  <td class="px-3 py-2">
+                    {chapter.rewards.length > 0 && (
+                      <ul class="flex items-center gap-1 flex-wrap">
+                        {chapter.rewards.map((reward) => (
+                          <li>
+                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
+                              {reward.icon && (
+                                <Image
+                                  class="size-5 object-contain"
+                                  src={getItemImage(reward.icon)!}
+                                  alt={reward.label}
+                                  width={24}
+                                  height={24}
+                                />
+                              )}
+                              <span>{reward.label}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </td>
                 </tr>
               ))}
@@ -125,6 +174,7 @@ import {
                 <th class="px-3 py-2 font-medium">标题</th>
                 <th class="px-3 py-2 font-medium">胜利条件</th>
                 <th class="px-3 py-2 font-medium">新纹章士</th>
+                <th class="px-3 py-2 font-medium">转职道具</th>
               </tr>
             </thead>
             <tbody class="text-sm">
@@ -147,6 +197,28 @@ import {
                       ))}
                     </ul>
                   </td>
+                  <td class="px-3 py-2">
+                    {chapter.rewards.length > 0 && (
+                      <ul class="flex items-center gap-1 flex-wrap">
+                        {chapter.rewards.map((reward) => (
+                          <li>
+                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
+                              {reward.icon && (
+                                <Image
+                                  class="size-5 object-contain"
+                                  src={getItemImage(reward.icon)!}
+                                  alt={reward.label}
+                                  width={24}
+                                  height={24}
+                                />
+                              )}
+                              <span>{reward.label}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </td>
                 </tr>
               ))}
             </tbody>
@@ -161,6 +233,7 @@ import {
                 <th class="px-3 py-2 font-medium">胜利条件</th>
                 <th class="px-3 py-2 font-medium">新角色</th>
                 <th class="px-3 py-2 font-medium">奖励物品</th>
+                <th class="px-3 py-2 font-medium">转职道具</th>
               </tr>
             </thead>
             <tbody class="text-sm">
@@ -182,6 +255,29 @@ import {
                         </li>
                       ))}
                     </ul>
+                  </td>
+                  <td class="px-3 py-2"></td>
+                  <td class="px-3 py-2">
+                    {chapter.rewards.length > 0 && (
+                      <ul class="flex items-center gap-1 flex-wrap">
+                        {chapter.rewards.map((reward) => (
+                          <li>
+                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
+                              {reward.icon && (
+                                <Image
+                                  class="object-contain"
+                                  src={getItemImage(reward.icon)!}
+                                  alt={reward.label}
+                                  width={24}
+                                  height={24}
+                                />
+                              )}
+                              <span>{reward.label}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </td>
                 </tr>
               ))}

@@ -1,5 +1,5 @@
 import { getCollection } from "astro:content";
-import { type Node } from "../../components/ChapterNode.astro";
+import { type Node, type Reward } from "../../components/ChapterNode.astro";
 
 
 const byOrder = (
@@ -9,6 +9,22 @@ const byOrder = (
 const chapters = (await getCollection("chapters")).sort(byOrder);
 const characters = (await getCollection("characters")).sort(byOrder);
 const emblems = (await getCollection("emblems")).sort(byOrder);
+
+const rewardItems: Record<string, { icon: string; href: string }> = {
+  大师证: { icon: "/src/assets/items/MasterSeal.png", href: "/guides/seal" },
+  转职证: { icon: "/src/assets/items/ChangeSeal.png", href: "/guides/seal" },
+};
+
+const getSealRewards = (masterCount: string, promotionCount: string): Reward[] =>
+  [
+    ["大师证", masterCount],
+    ["转职证", promotionCount],
+  ]
+    .filter(([, count]) => count !== "0")
+    .map(([name, count]) => ({
+      label: count === "无限购买" ? `${name}（无限购买）` : `${name} ×${count}`,
+      ...rewardItems[name],
+    }));
 
 // 1. Check the references of chapters ids. If the parent node is not found, print the error message.
 const ids = new Set(chapters.map((c) => c.id));
@@ -43,6 +59,7 @@ const mapFunc = (c: (typeof chapters)[number]): [string, Node] => [
     defeat: c.data.defeat,
     beginningLog:
       c.data.beginning_log_fallback || c.data.beginning_log_official,
+    rewards: getSealRewards(c.data["大师证数量"], c.data["转职证数量"]),
     newChars: characters
       .filter((ch) => ch.data["章节id"] === c.id)
       .map((ch) => ({
