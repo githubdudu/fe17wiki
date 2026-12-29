@@ -1,0 +1,52 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NavLayout from "../../components/NavLayout.astro";
+import { Image } from "astro:assets";
+import { getItemImage } from "../../utils/image";
+
+import { weaponGroups, itemGroups, otherWeapons, weaponGroups2 } from "./data";
+---
+
+<BaseLayout
+  title="物品"
+  description="游戏中详细物品信息，包括道具、材料和武器。说明了它们的用途，价格和获取方式。"
+>
+  <NavLayout>
+    <h1 class="text-2xl font-medium my-4">武器道具（2）</h1>
+    <nav
+      class="flex flex-wrap gap-2 mb-4 text-brand-blue text-xs"
+      aria-label="物品类型"
+    >
+      {[...weaponGroups, ...itemGroups, ...otherWeapons].map(({ hrefId, displayName }, i) => (
+        <a
+          href={`/items/#${hrefId}`}
+          class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
+        >
+          {displayName}
+        </a>
+      ))}
+      {[...weaponGroups2].map(({ hrefId, displayName }, i) => (
+        <a
+          href={`#${hrefId}`}
+          class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
+        >
+          {displayName}
+        </a>
+      ))}
+    </nav>
+    <div class="overflow-x-auto flex flex-col gap-6">
+      <section id="materials">
+        <h2 class="text-xl font-medium my-1">材料</h2>
+      </section>
+      <section id="food-ingredients">
+        <h2 class="text-xl font-medium my-1">食材</h2>
+      </section>
+      <section id="meals">
+        <h2 class="text-xl font-medium my-1">便当</h2>
+      </section>
+      <section id="miscellaneous">
+        <h2 class="text-xl font-medium my-1">杂项</h2>
+      </section>
+    </div>
+  </NavLayout>
+</BaseLayout>

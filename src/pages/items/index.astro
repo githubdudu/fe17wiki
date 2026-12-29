@@ -1,113 +1,13 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import NavLayout from "../../components/NavLayout.astro";
-import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
 import { getItemImage } from "../../utils/image";
 
-// Astro collections
-const itemsCollection = (await getCollection("items"))
-  .sort((a, b) => a.data.order - b.data.order)
-  .map((item) => item.data);
+import { weaponGroups, itemGroups, otherWeapons, weaponGroups2, CONSUMABLE_DLC_PATCH } from "./data";
 
-const weaponGroups = [
-  {
-    hrefId: "weapon-swords",
-    displayName: "武器-剑",
-    weapons: itemsCollection.filter(
-      (item) => item.Kind === "1" && item.group !== "engage-weapon",
-    ),
-  },
-  {
-    hrefId: "weapon-lances",
-    displayName: "武器-枪",
-    weapons: itemsCollection.filter(
-      (item) => item.Kind === "2" && item.group !== "engage-weapon",
-    ),
-  },
-  {
-    hrefId: "weapon-axes",
-    displayName: "武器-斧",
-    weapons: itemsCollection.filter(
-      (item) => item.Kind === "3" && item.group !== "engage-weapon",
-    ),
-  },
-  {
-    hrefId: "weapon-bows",
-    displayName: "武器-弓",
-    weapons: itemsCollection.filter(
-      (item) => item.Kind === "4" && item.group !== "engage-weapon",
-    ),
-  },
-  {
-    hrefId: "weapon-daggers",
-    displayName: "武器-小刀",
-    weapons: itemsCollection.filter(
-      (item) => item.Kind === "5" && item.group !== "engage-weapon",
-    ),
-  },
-  {
-    hrefId: "weapon-tomes",
-    displayName: "武器-魔道书",
-    weapons: itemsCollection.filter(
-      (item) => item.Kind === "6" && item.group !== "engage-weapon",
-    ),
-  },
-  {
-    hrefId: "weapon-arts",
-    displayName: "武器-体术",
-    weapons: itemsCollection.filter(
-      (item) => item.Kind === "8" && item.group !== "engage-weapon",
-    ),
-  },
-];
 
-const itemGroups = [
-  {
-    hrefId: "staves",
-    displayName: "道具-法杖",
-    items: itemsCollection.filter(
-      (item) => item.Kind === "7" && item.group !== "engage-weapon",
-    ),
-  },
-  {
-    hrefId: "consumables",
-    displayName: "道具-消耗品",
-    items: itemsCollection.filter(
-      (item) => item.Kind === "10" && item.group === "",
-    ),
-  },
-];
-
-const otherGroups = [
-  {
-    hrefId: "weapon-others",
-    displayName: "武器-其他",
-    weapons: itemsCollection.filter((item) => item.Kind === "9"),
-  },
-  {
-    hrefId: "weapon-Blast",
-    displayName: "武器-加农炮弹",
-    weapons: itemsCollection.filter((item) => item.Kind === "100"),
-  },
-  {
-    hrefId: "materials",
-    displayName: "材料",
-  },
-  {
-    hrefId: "food-ingredients",
-    displayName: "食材",
-  },
-  {
-    hrefId: "meals",
-    displayName: "便当",
-  },
-  {
-    hrefId: "miscellaneous",
-    displayName: "杂项",
-  },
-];
----
+--- 
 
 <BaseLayout
   title="物品"
@@ -119,16 +19,22 @@ const otherGroups = [
       class="flex flex-wrap gap-2 mb-4 text-brand-blue text-xs"
       aria-label="物品类型"
     >
-      {[...weaponGroups, ...itemGroups, ...otherGroups].map(
-        ({ hrefId, displayName }, i) => (
-          <a
-            href={`#${hrefId}`}
-            class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
-          >
-            {displayName}
-          </a>
-        ),
-      )}
+      {[...weaponGroups, ...itemGroups, ...otherWeapons].map(({ hrefId, displayName }, i) => (
+        <a
+          href={`#${hrefId}`}
+          class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
+        >
+          {displayName}
+        </a>
+      ))}{" "}
+      {[...weaponGroups2].map(({ hrefId, displayName }, i) => (
+        <a
+          href={`/items/more#${hrefId}`}
+          class="focus-visible:outline-brand-orange focus-visible:outline-offset-4 underline"
+        >
+          {displayName}
+        </a>
+      ))}
     </nav>
     <div class="overflow-x-auto flex flex-col gap-6">
       {weaponGroups.map(({ hrefId, displayName, weapons }) => (
@@ -189,10 +95,10 @@ const otherGroups = [
       ))}
 
       <section id="staves">
-        <h2 class="text-xl font-medium my-1">道具-法杖</h2>
+        <h2 class="text-xl font-medium my-1">{itemGroups[0].displayName}</h2>
         <table class="w-full min-w-[760px] table-auto border-collapse text-left text-brand-black">
           <thead class="text-base">
-            <tr class="border-y border-brand-border bg-brand-lightblue">
+            <tr class="border-y border-brand-border bg-brand-lightblue text-nowrap">
               <th class="px-3 py-2 font-medium">名称</th>
               <th class="px-3 py-2 font-medium">等级</th>
               <th class="px-3 py-2 font-medium">可用次数</th>
@@ -234,7 +140,10 @@ const otherGroups = [
                 <td class="px-3 py-2">{co.Hit}</td>
                 <td class="px-3 py-2">{co.Critical}</td>
                 <td class="px-3 py-2">{co.Weight}</td>
-                <td class="px-3 py-2">{co.RangeI}{co.RangeO && co.RangeO != co.RangeI ? `-${co.RangeO}` : ""}</td>
+                <td class="px-3 py-2">
+                  {co.RangeI}
+                  {co.RangeO && co.RangeO != co.RangeI ? `-${co.RangeO}` : ""}
+                </td>
                 <td class="px-3 py-2">{co.Price}</td>
                 <td class="px-3 py-2">{co.help}</td>
               </tr>
@@ -243,10 +152,10 @@ const otherGroups = [
         </table>
       </section>
       <section id="consumables">
-        <h2 class="text-xl font-medium my-1">道具-消耗品</h2>
+        <h2 class="text-xl font-medium my-1">{itemGroups[1].displayName}</h2>
         <table class="w-full min-w-[760px] table-auto border-collapse text-left text-brand-black">
           <thead class="text-base">
-            <tr class="border-y border-brand-border bg-brand-lightblue">
+            <tr class="border-y border-brand-border bg-brand-lightblue text-nowraps">
               <th class="px-3 py-2 font-medium">名称</th>
               <th class="px-3 py-2 font-medium">可用次数</th>
               <th class="px-3 py-2 font-medium">价格</th>
@@ -280,20 +189,76 @@ const otherGroups = [
                 <td class="px-3 py-2">{co.help}</td>
               </tr>
             ))}
+            {CONSUMABLE_DLC_PATCH.map((co) => (
+              <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                <td
+                  class="whitespace-nowrap px-3 py-2 inline-flex gap-1 items-center"
+                  colspan="4"
+                >
+                  {co.cn_name}
+                </td>
+                <td class="px-3 py-2">{co.Endurance}</td>
+                <td class="px-3 py-2">{co.Price}</td>
+                <td class="px-3 py-2">{co.help}</td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </section>
-      <section id="materials">
-        <h2 class="text-xl font-medium my-1">材料</h2>
-      </section>
-      <section id="food-ingredients">
-        <h2 class="text-xl font-medium my-1">食材</h2>
-      </section>
-      <section id="meals">
-        <h2 class="text-xl font-medium my-1">便当</h2>
-      </section>
-      <section id="miscellaneous">
-        <h2 class="text-xl font-medium my-1">杂项</h2>
+      <section id="others">
+        <h2 class="text-xl font-medium my-1">{otherWeapons[0].displayName}</h2>
+        <table class="w-full min-w-[760px] table-auto border-collapse text-left text-brand-black">
+          <thead class="text-base">
+            <tr class="border-y border-brand-border bg-brand-lightblue text-nowrap">
+              <th class="px-3 py-2 font-medium">名称</th>
+              <th class="px-3 py-2 font-medium">等级</th>
+              <th class="px-3 py-2 font-medium">威力</th>
+              <th class="px-3 py-2 font-medium">命中</th>
+              <th class="px-3 py-2 font-medium">必杀</th>
+              <th class="px-3 py-2 font-medium">重量</th>
+              <th class="px-3 py-2 font-medium">射程</th>
+              <th class="px-3 py-2 font-medium">价格</th>
+              <th class="px-3 py-2 font-medium">说明</th>
+            </tr>
+          </thead>
+          <tbody class="text-sm">
+            {otherWeapons[0].weapons.map((co) => (
+              <tr class="border-b border-brand-border align-top hover:bg-brand-hover">
+                <td class="whitespace-nowrap px-3 py-2 inline-flex gap-1 items-center">
+                  {getItemImage(`/src/assets/items/${co.Icon}`) ? (
+                    <Image
+                      class="size-4 shrink-0 rounded-md"
+                      src={getItemImage(`/src/assets/items/${co.Icon}`)!}
+                      alt={co.cn_name}
+                      width={16}
+                      height={16}
+                      densities={[1, 2]}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <span
+                      class="size-4 shrink-0 rounded-md bg-brand-lightblue"
+                      aria-hidden="true"
+                    />
+                  )}
+                  {co.cn_name}
+                </td>
+                <td class="px-3 py-2">{co.WeaponLevel}</td>
+                <td class="px-3 py-2">{co.Power}</td>
+                <td class="px-3 py-2">{co.Hit}</td>
+                <td class="px-3 py-2">{co.Critical}</td>
+                <td class="px-3 py-2">{co.Weight}</td>
+                <td class="px-3 py-2">
+                  {" "}
+                  {co.RangeI}
+                  {co.RangeO && co.RangeO != co.RangeI ? `-${co.RangeO}` : ""}
+                </td>
+                <td class="px-3 py-2">{co.Price}</td>
+                <td class="px-3 py-2">{co.help}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </section>
     </div>
   </NavLayout>
