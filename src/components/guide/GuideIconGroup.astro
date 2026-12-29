@@ -3,7 +3,7 @@ import { Image } from "astro:assets";
 import { getItemImage } from "../../utils/image";
 
 interface Props {
-  iconGroups: [string, string, string][];
+  iconGroups: [string, string, string?][];
 }
 
 const { iconGroups } = Astro.props;

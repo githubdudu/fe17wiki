@@ -10,11 +10,35 @@ import { getCollection } from "astro:content";
 
 const weaponGroups = {
   melee: [
-    ["/src/assets/weapons/剑.webp", "剑", "近战武器，适合攻击敌方单位。"],
-    ["/src/assets/weapons/枪.webp", "枪", "近战武器，克制骑兵单位。"],
-    ["/src/assets/weapons/斧.webp", "斧", "近战武器，克制步兵单位。"],
+    ["/src/assets/items/IronSword.png", "剑"],
+    ["/src/assets/items/IronLance.png", "枪"],
+    ["/src/assets/items/IronAxe.png", "斧"],
   ],
-} as Record<string, [string, string, string][]>;
+  bow: [
+    ["/src/assets/items/ShortBow.png", "短弓"],
+    ["/src/assets/items/IronBow.png", "铁弓"],
+    ["/src/assets/items/SteelBow.png", "钢弓"],
+    ["/src/assets/items/SilverBow.png", "银弓"],
+    ["/src/assets/items/LongBow.png", "长弓"],
+    ["/src/assets/items/KillerBow.png", "必杀弓"],
+    ["/src/assets/items/LightBow.png", "光之弓"],
+    ["/src/assets/items/BraveBow.png", "勇者之弓"],
+  ],
+  knife: [
+    ["/src/assets/items/SmallKnife.png", "短刀"],
+    ["/src/assets/items/IronKnife.png", "铁刀"],
+    ["/src/assets/items/SteelKnife.png", "钢刀"],
+    ["/src/assets/items/SilverKnife.png", "银刀"],
+    ["/src/assets/items/Kard.png", "卡尔德"],
+    ["/src/assets/items/Stiletto.png", "史提列特"],
+    ["/src/assets/items/Peshkad.png", "佩修卡特"],
+    ["/src/assets/items/Misericorde.png", "米谢利克德"],
+    ["/src/assets/items/Cinquedea.png", "辛克艾迪亚"],
+    ["/src/assets/items/Carnwenhan.png", "卡伦威南"],
+  ],
+  tome: [["/src/assets/items/Surge.png", "魔法书"]],
+  arts: [["/src/assets/items/BeginnerFist.png", "体术"]],
+} as Record<string, [string, string][]>;
 
 const meleeWeapons: string[] = [
   "细剑",
@@ -95,7 +119,8 @@ const meleeMap = meleeWeapons.reduce<
       <p>
         但是如果要结合戒指的玩法的话，勇者武器非常适合快速积累结合计量条，最快可以在1
         回合内攒满。考虑到后期戒指的结合状态可以持续 4 个回合，那么每5
-        个回合，结合状态就覆盖了4个，还是非常强力的。如果只依赖勇者武器积累结合条，而不依靠勇者武器输出的话，不要锻造，即使攻击no damage，也能积累结合条。
+        个回合，结合状态就覆盖了4个，还是非常强力的。如果只依赖勇者武器积累结合条，而不依靠勇者武器输出的话，不要锻造，即使攻击no
+        damage，也能积累结合条。
       </p>
       <GuideAside class="border-brand-orange">
         勇者武器会使原先的一次攻击变成两次攻击。而这两次攻击都可以获得结合计量条。假使还有追击的话，那么原先的两次攻击变成四次攻击，一回合可以获得四次攻击
@@ -107,7 +132,6 @@ const meleeMap = meleeWeapons.reduce<
       <p>
         其他的特效武器有破甲剑，屠龙剑，骑士杀手，战锤，长斧。他们对重甲敌人、骑马敌人或是龙有额外伤害。这几种武器的选择我觉得取决于你的队伍搭配。如果你的队伍缺少某些职业，比如法师，那么这些特效武器就可以弥补队伍短板。另外游戏中会有大量的骑士，很多骑士敌人的防御和魔防都较高，那么长斧和骑士杀手会很好用，并且值得锻造+5。至于屠龙剑，感觉有些鸡肋，游戏中的龙并不多。
       </p>
-
       <p>
         雷之剑，炎枪，风大斧。几个提供魔法伤害的近战武器。雷之剑，值得锻造
         +5，其厉害之处是搭配格里芬骑士。某一种打法即是剑格里芬安娜，锡利奴，贝珥，希特丽妮卡，并搭配血仇和埋伏技能。
@@ -145,6 +169,240 @@ const meleeMap = meleeWeapons.reduce<
         都是S级的武器。其中盖欧吉欧斯，乌哥巴萨拉也是游戏快结束才获得。恶毒枪是投资费列聂，LV5获得（成本90000G）。这三个都是后攻武器。这些S级的武器，除S短刀外，锻造+5
         后均
         +5威力+10命中+10必杀。锻造+2后，比相应银武器锻造+3仅多出1威力，再往上锻造的成本又非常高。这些武器的特点都是威力巨大（三个后攻武器威力32，34，38），但也非常重（18，20，24)。你可以携带武器，在使用结合级时充分利用武器的高威力。这些武器呢也适合于重甲使用，配合天刻来弥补低命中，来追求极致的暴力输出打法，也是可以的。
+      </p>
+      <GuideH2>弓</GuideH2>
+      <GuideIconGroup iconGroups={weaponGroups.bow} />
+
+      <p>
+        弓箭的选择比较简单和清晰。基本上就是有更高级别的就用更高级别的，同时携带多个。在战斗时候根据情况选择输出高的或者命中率高的弓。锻造选择和前面的剑类类似，铁弓钢弓最多锻造+1，银弓可以看喜好+1+3。
+      </p>
+      <GuideAside class="border-brand-orange">
+        低等级的弓也可能比高等级更高伤害。如果在追击的阈值，那么有时候两次低伤害高于一次高伤害。
+      </GuideAside>
+      <p>
+        推荐使用和锻造，必杀弓+5。光弓，类似于前面的雷剑，提供了魔法输出。适合搭配魔力值比较高的角色，比如贾恩，佛贾特等（尴尬的是，所有拿弓的职业魔力成长都为0）。长弓，提供了3格射程，经常用来补充输出，或者参与连携。长弓的锻造价格甚至高于必杀弓，建议锻造+1获得最大性价比。
+      </p>
+      <GuideAside class="border-brand-orange">
+        可能游戏设计人员觉得3格的攻击距离，是一个很大的优势，所以故意限制长弓的锻造。不仅仅是可以利用远射程攻击无法反击的敌人，也提供了更多的输出站位，毕竟在战旗游戏中，每个位置只能站一个单位。
+        <p>
+          从下图中我们可以看到，攻击距离为2，则理想情况下有8个可选站位；攻击距离为3，则有12个可选站位。
+        </p>
+        <table class="[&_th]:w-6 [&_th]:h-6 [&_th]:border">
+          <tr>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th class="bg-brand-border">+3</th>
+            <th></th>
+            <th></th>
+            <th></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th></th>
+            <th class="bg-brand-border">+3</th>
+            <th>+2</th>
+            <th class="bg-brand-border">+3</th>
+            <th></th>
+            <th></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="bg-brand-border">+3</th>
+            <th>+2</th>
+            <th>+1</th>
+            <th>+2</th>
+            <th class="bg-brand-border">+3</th>
+            <th></th>
+          </tr>
+          <tr>
+            <th class="bg-brand-border">+3</th>
+            <th>+2</th>
+            <th>+1</th>
+            <th>&nbsp;0</th>
+            <th>+1</th>
+            <th>+2</th>
+            <th class="bg-brand-border">+3</th>
+          </tr>
+          <tr>
+            <th></th>
+            <th class="bg-brand-border">+3</th>
+            <th>+2</th>
+            <th>+1</th>
+            <th>+2</th>
+            <th class="bg-brand-border">+3</th>
+            <th></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th></th>
+            <th class="bg-brand-border">+3</th>
+            <th>+2</th>
+            <th class="bg-brand-border">+3</th>
+            <th></th>
+            <th></th>
+          </tr>
+          <tr>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th class="bg-brand-border">+3</th>
+            <th></th>
+            <th></th>
+            <th></th>
+          </tr>
+        </table>
+      </GuideAside>
+      <p>短弓。哈哈，我都玩了三周目了，竟然也不知道这个的存在。从来没用过。</p>
+      <p>
+        短弓有着神奇的
+        1格攻击距离，这不就是指环王中的近战弓箭手吗？确实，短弓的属性非常好。我除了想到短弓可以用于反手，想不出别的战术。不知各位网友有什么高见吗？
+      </p>
+      <GuideAside>
+        <p>
+          脑洞：如果短弓改成 1~2 攻击距离，那不是会很有趣？
+          可以根据这个开发高防御的近战弓兵打法，让他们站成人墙，对付那些烦人的飞行单位。
+        </p>
+      </GuideAside>
+      <GuideH2>小刀</GuideH2>
+      <GuideIconGroup iconGroups={weaponGroups.knife} />
+      <p>
+        短刀铁刀都是过渡用。也不需要锻造。钢刀，非常强力，尤其是前期的时候。可以通过锻造铁刀来尽早获得钢刀，尤娜卡和杰尔科巴使用都会非常强力。推荐锻造+4或者+5。银刀，银刀+3的数值等于钢刀+4，是可以用到游戏结束的武器，区别就是锻造更贵，看喜好可以+3+4+5。
+      </p>
+      <p>
+        前面的几种小刀攻击距离都是1~2，而史提列特，佩修卡特则是攻击距离为1。降低命中，更大的威力。很明显，这两者偏输出；而前面的用于起手上毒，或者用于闪避T。
+      </p>
+      <GuideAside>
+        <p>
+          对于闪避T，选择钢刀银刀，则有更高的速度值，也就有更高闪避。同时，避免了误杀敌人（我们很多时候需要一个命中率比较低的敌人，或者是近战敌人卡位）；避免了敌方阶段多次反杀敌人，反而导致自己被多轮攻击的情况。
+        </p>
+      </GuideAside>
+      <p>
+        米谢利克德，贝珥专用。想大力培养贝珥的话可以 +5，否则锻造 +1就足够了。
+      </p>
+      <p>
+        辛克艾迪亚获得太晚（25章），锻造性价比太低了（只能用一章）。卡伦威南，重量太大，直接把小偷的速度优势给消除了。这个武器竟然也是猛击武器。该武器应该也是跟人物培养息息相关，提供了小偷或者狼骑的暴力输出的一个方案（小偷和狼骑的攻击力一般都比较低）。
+      </p>
+      <GuideAside>
+        <p>
+          小偷职业力量成长率10，力量上限43；狼骑士职业力量成长率5，力量上限40。
+        </p>
+      </GuideAside>
+      <GuideH2>魔道书/魔法书</GuideH2>
+      <GuideIconGroup iconGroups={weaponGroups.tome} />
+      <p>
+        游戏中职业类别被翻译为魔道，那么法术书就成了魔道书，魔法书、魔导书、魔道书应该都是一个意思。
+      </p>
+      <GuideAside>有人记得秀逗魔导士吗？</GuideAside>
+      <table class="[&_td]:px-1 [&_td]:border [&_th]:border [&_th]:p-2">
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>火</th>
+            <th>雷</th>
+            <th>风</th>
+            <th>水</th>
+            <th>其他</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">D</th>
+            <td>火焰</td>
+            <td>雷电</td>
+            <td></td>
+            <td>浪涌</td>
+            <td>黑暗无光</td>
+          </tr>
+          <tr>
+            <th scope="row">C</th>
+            <td>狂焰</td>
+            <td></td>
+            <td>烈风</td>
+            <td>狂涌</td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">B</th>
+            <td></td>
+            <td>狂雷</td>
+            <td>狂风</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">A</th>
+            <td>火山爆焰</td>
+            <td>托隆</td>
+            <td>埃克斯卡利伯</td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>浪涌、狂涌</h3>
+      <p>
+        这很像是近战法师的武器。从数值上看命中率是255，但实际上是无穷大，永远命中。前期的时候还有价值，后面有了火山爆炎也可以较高命中之后，就被这些高伤害武器替代了。
+      </p>
+      <h3>火焰、雷电、烈风、浪涌。狂焰、狂雷、狂风、狂涌。</h3>
+      <p>
+        这些都是初级和中级魔法书。不需要锻造，根据情况（攻击力不够）也可以给中级的锻造+1。雷电比较特殊，搭配神雷戒指，会有奇效。配合神雷的时候可以锻造一本雷电+5。
+      </p>
+      <GuideAside>
+        <p>神雷戒指：赛利卡的牵绊戒指之一。是S级梅伊戒指。</p>
+        <p>装备该戒指后获得神雷技能：使用雷电、狂雷、托隆攻击时，伤害为120%</p>
+        <p>
+          One of the bond rings of Celica. S rank Mae bond ring.
+          <p>
+            If unit uses Thunder, Elthunder, or Thoron, deals +20% damage. Equip
+            S rank Mae bond ring.
+          </p>
+        </p>
+      </GuideAside>
+      <h3>火山爆焰、托隆、埃克斯卡利伯、黑暗无光。</h3>
+      <p>
+        锻造+5后均+5威力+10命中。魔法书威力随武器等级的提升是很大的，每级提升约5点。同时游戏中敌方普遍魔防较低，且往往将军、重枪兵这样生命值非常高的单位，魔防会比较低。因此魔法书就是优先输出手段，并且尽量选择高等级的。
+      </p>
+      <p>
+        火山爆焰：法系的通用武器。给高速法系角色配琳戒指或速度吸收，比如魔法骑士安娜
+        、艾比，使用火山爆焰可以秒杀敌人。配合高闪避或者牵绊之盾，可以一回合无伤清屏。锻造+1
+        性价比最高，可以根据情况继续升级。
+      </p>
+      <p>
+        托隆：法系的通用武器。尤其是适合3格欺负敌人。锻造+1的性价比最高，增加1威力5命中。社区中有
+        血仇+、埋伏、托隆的打法，利用托隆的三格射程，埋伏的先手，血仇的增伤，该打法可以无伤无双。
+      </p>
+      <p>
+        埃克斯卡利伯：很多时候对于飞行单位的伤害还不如火山爆炎，属于丰富了输出手段。锻造+1即可。
+      </p>
+      <p>
+        黑暗无光：贝珥的专用魔法。没有锻造的意义，除了要大力培养贝珥的情况。
+      </p>
+      <GuideH2>体术</GuideH2>
+      <GuideIconGroup iconGroups={weaponGroups.arts} />
+      <p>
+        从实际攻击动作来看，体术其实就是武术的动作。名字就是翻译的问题，英文也是
+        Arts。游戏中，体术的攻击动作和暴击动作都非常的帅气。很好奇设计师是按照哪些武术动作来设计的。
+      </p>
+      <GuideAside>
+        <p>
+          火影忍者中，体术是忍者需要掌握的三种基本“术”之一，顾名思义，即依靠身体或者武器进行直接攻击的格斗术，不需要结印也能发动。
+        </p>
+        <p>
+          海贼王中，体术是不依赖恶魔果实的超强战斗技巧。路飞的爷爷就会恐怖的铁拳。其他著名的体术还包括海军六式、鱼人空手道等。
+        </p>
+      </GuideAside>
+      <GuideAside class="border-brand-orange">
+        <p>
+          我仔细看了体术的图标，好像是一本卷轴，写着忍术或者武功秘籍的那种。这么看来，体术和魔道书一样，并不是直接使用武器进行攻击。魔道书应该是念咒语，体术书应该是学了招式。哈哈。
+        </p>
+      </GuideAside>
+      <p>首先来说，能使用体术武器的，除了主角神龙王，就剩下僧侣、僧侣大师和主教了。后两个高级职业的杖A和杖S，又让他们大部分时候忙着加血。而主教的 0 力量成长，让其不太适合用体术攻击。唯一适合的就剩下僧侣大师了，其被设计为体术 S。</p>
+      <p>
+        体术的职业有限，角色有限，装备选择也不多，跟弓一样，就是有高级的就用高级的即可。体术对于主角的价值在于快速积累结合计量条。对于输出型体术角色，其特点是高闪避，高防御，高魔防，缺点是攻击力低下。一般来说会搭配艾力可的月镯来提升输出能力。
+      </p>
+      <p>
+        锻造建议：B级的专家体术 +1，A级的闪进体术 +5。S级的霸神获得成本太高（投资，布罗帝亚，LV5奖励），不建议用。
       </p>
       <GuideH2>结语</GuideH2>
       <p>
