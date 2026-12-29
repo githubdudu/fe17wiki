@@ -40,13 +40,12 @@ the target folder should be src/data
 [x] Emblems list
   [x] DLC tag
   [x] Filter by chapter and DLC
-[] Chapters list
+[X] Chapters list
   [x] Mine chapters data from github
   [x] Add log, emblems, characters
   [x] Add Chapter list on Chapter pages
-  [] Add return emblems
-  [] Add Master Seal, items info to the Chapters
-  [] Add individual Chapter pages
+  [x] Add return emblems
+  [x] Add Master Seal, items info to the Chapters
   [x] Chapters timeline
   [x] DLC tag
 [x] Add engrave page
@@ -64,6 +63,20 @@ the target folder should be src/data
   [x] engage weapons
 [] Tools
   [x] Team builder
+[] Guide
+  [] individual Chapter Walkthrough
+    []
+    []
+[] exploit game data dump Items list
+  [x] アイテム sheet 441
+  [] カテゴリ sheet 16 类别
+  [] 錬成 冶炼 sheet 540
+  [] Name="進化" Count="96">
+  [] Name="相性" Count="20"> 武器克制
+  [] Name="アクセサリ" Count="99" 服装
+  []  Name="贈り物" Count="46">  礼物
+  [] エンゲージ武器強化" Count="168" 契约武器强化
+
 
 ## Miscellaneous
 [x] Remove non-english comments
@@ -72,8 +85,7 @@ the target folder should be src/data
 [x] Use Astro fonts import
 
 ## Tasks queue
-1. Key items on each chapter
-2. Chapter walk through
+1. Chapter walk through [chapter 琳，艾克，16章]
 
 ## Chapters Plan
 // <p>胜利条件/Objectives</p>
