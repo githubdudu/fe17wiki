@@ -1,0 +1,91 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NavLayout from "../../components/NavLayout.astro";
+
+import GuideH1 from "../../components/guide/GuideH1.astro";
+import GuideH2 from "../../components/guide/GuideH2.astro";
+import GuideAside from "../../components/guide/GuideAside.astro";
+import GuideIconGroup from "../../components/guide/GuideIconGroup.astro";
+
+const seals = [
+  ["/src/assets/items/MasterSeal", "大师证"],
+  ["/src/assets/items/ChangeSeal", "转职证"],
+] as [string, string][];
+
+const sealSources = [
+  ["第六章外传", "1", "1", "地图下方靠右边的宝箱", "—", "0", "—"],
+  ["第七章", "1", "2", "敌方 Boss 奥尔坦希亚掉落", "—", "0", "—"],
+  ["第八章结束后", "1", "3", "道具店可购买", "3", "3", "道具店可购买"],
+  ["第十章", "1", "4", "敌方 Boss 掉落", "—", "3", "—"],
+  ["第十一章", "1", "5", "敌方弓箭手掉落", "—", "3", "—"],
+  ["第十一章结束后", "2", "7", "道具店可购买", "3", "6", "道具店可购买"],
+  ["第十二章", "1", "8", "保护其中一位村民 NPC 并通关", "—", "6", "—"],
+  ["第十三章结束后", "2", "10", "道具店可购买", "3", "9", "道具店可购买"],
+  ["第十四章结束后", "2", "12", "道具店可购买", "3", "12", "道具店可购买"],
+  ["第十六章", "1", "13", "敌方玛伦掉落", "—", "12", "—"],
+  ["第十六章结束后", "2", "15", "道具店可购买", "3", "15", "道具店可购买"],
+  ["第十六章外传", "—", "15", "—", "1", "16", "地图左下角的宝箱"],
+  ["第十七章", "1", "16", "敌方最终 Boss 掉落", "—", "16", "—"],
+  ["第十七章结束后", "无限", "∞", "道具店可购买", "无限", "∞", "道具店可购买"],
+  ["第十八章", "—", "∞", "—", "1", "∞", "地图右下角的宝箱"],
+  ["第四弹 DLC", "×1", "∞", "邪龙之章通关奖励", "×1", "∞", "邪龙之章通关奖励"],
+] as [string, string, string, string, string, string, string][];
+---
+
+<BaseLayout
+  title="《火焰纹章 Engage》大师证与转职证获取指南"
+  description="《火焰纹章 Engage》大师证与转职证的章节奖励、宝箱、敌人掉落及道具店购买方式。"
+>
+  <NavLayout>
+    <article class="text-brand-black text-base [&_p]:my-3 [&_p]:text-justify">
+      <GuideH1>大师证与转职证获取指南</GuideH1>
+      <a href="/guides" class="text-brand-blue hover:underline text-sm">
+        返回攻略页面
+      </a>
+      <p>
+        大师证用于将基础职业转职为高级职业，转职证用于在符合条件的职业之间转职。以下整理两种道具在主线章节、外传、道具店及 DLC 中的获取方式。
+      </p>
+      <GuideIconGroup iconGroups={seals} />
+      <GuideAside class="border-brand-orange">
+        <p>
+          <strong>获取阶段总结：</strong>大师证在第八章后开始由道具店限量补充，第十七章结束后可以无限购买；转职证在第八章后即可购买，且第十七章结束后同样可以无限购买。前期有限的证书建议优先留给确定要培养的角色。
+        </p>
+      </GuideAside>
+
+      <GuideH2><span id="seal-sources">按章节获取一览</span></GuideH2>
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left">
+          <thead>
+            <tr class="border-b-2 border-brand-blue">
+              <th class="p-2">章节 / 时机</th>
+              <th class="p-2" colspan="3">大师证</th>
+              <th class="p-2" colspan="3">转职证</th>
+            </tr>
+            <tr class="border-b border-brand-blue">
+              <th class="p-2"></th>
+              <th class="p-2">数量</th>
+              <th class="p-2">累计</th>
+              <th class="p-2">获取方式</th>
+              <th class="p-2">数量</th>
+              <th class="p-2">累计</th>
+              <th class="p-2">获取方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sealSources.map(([chapter, masterCount, masterTotal, masterSource, changeCount, changeTotal, changeSource]) => (
+              <tr class="border-b border-gray-300">
+                <td class="p-2 whitespace-nowrap">{chapter}</td>
+                <td class="p-2 whitespace-nowrap">{masterCount}</td>
+                <td class="p-2 whitespace-nowrap">{masterTotal}</td>
+                <td class="p-2">{masterSource}</td>
+                <td class="p-2 whitespace-nowrap">{changeCount}</td>
+                <td class="p-2 whitespace-nowrap">{changeTotal}</td>
+                <td class="p-2">{changeSource}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </NavLayout>
+</BaseLayout>
