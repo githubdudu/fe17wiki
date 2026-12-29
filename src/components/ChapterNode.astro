@@ -8,7 +8,7 @@ import Thumb from "./Thumb.astro";
 import { Image } from "astro:assets";
 import { getItemImage } from "../utils/image";
 
-export interface Reward {
+export interface Seal {
   label: string;
   icon?: string;
   href?: string;
@@ -23,9 +23,11 @@ export interface Node {
   objective: string;
   defeat: string;
   beginningLog: string;
-  rewards: Reward[];
+  reward: string;
+  seals: Seal[];
   newChars: { id: string; name: string; img: string }[];
   newEmblems: { name: string; img: string }[];
+  returnEmblems: { name: string; img: string }[];
   children: Node[];
   /** no more indentation for chain, it only works for xenologues */
   chain: Node[];
@@ -101,25 +103,25 @@ const dlc = node.type === "divine" || node.type === "xenologue";
     <div class="col-start-2 text-base text-brand-gray mb-2 pb-2 border-b border-brand-border">
       {node.beginningLog}
     </div>
-    {node.rewards.length > 0 && (
+    {node.seals.length > 0 && (
       <div class="col-start-2 flex gap-2 flex-wrap text-sm text-brand-blue mb-2">
         <span class="font-medium">获得/可购买：</span>
-        {node.rewards.map((reward) => (
-          reward.href ? (
-            <a class="flex items-center gap-1 hover:underline" href={reward.href}>
-              {reward.icon && (
+        {node.seals.map((seal) => (
+          seal.href ? (
+            <a class="flex items-center gap-1 hover:underline" href={seal.href}>
+              {seal.icon && (
                 <Image
                   class="object-contain"
-                  src={getItemImage(reward.icon)!}
+                  src={getItemImage(seal.icon)!}
                   alt=""
                   width={20}
                   height={20}
                 />
               )}
-              <span>{reward.label}</span>
+              <span>{seal.label}</span>
             </a>
           ) : (
-            <span>{reward.label}</span>
+            <span>{seal.label}</span>
           )
         ))}
       </div>

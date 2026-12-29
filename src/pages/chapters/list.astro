@@ -31,7 +31,7 @@ import {
                 <th class="px-3 py-2 font-medium">标题</th>
                 <th class="px-3 py-2 font-medium">胜利条件</th>
                 <th class="px-3 py-2 font-medium">新角色</th>
-                <th class="px-3 py-2 font-medium">新纹章士</th>
+                <th class="px-3 py-2 font-medium">纹章士</th>
                 <th class="px-3 py-2 font-medium">转职道具</th>
               </tr>
             </thead>
@@ -59,30 +59,45 @@ import {
                     <ul class="flex items-center gap-1 flex-wrap">
                       {chapter["newEmblems"].map((em) => (
                         <li id={em.name} title={em.name}>
-                          <a class="flex flex-row">
+                          <a class="flex flex-row items-center text-nowrap">
                             <Thumb size={24} src={em.img} alt={em.name} />
                             <span>{em.name}</span>
                           </a>
                         </li>
                       ))}
+                      {chapter["newEmblems"].length > 0 && "加入"}
+                    </ul>
+                    <ul class="flex items-center gap-1 flex-wrap">
+                      {chapter["returnEmblems"].map((em) => (
+                        <li id={em.name} title={em.name}>
+                          <a class="flex flex-row items-center text-nowrap">
+                            <Thumb size={24} src={em.img} alt={em.name} />
+                            <span>{em.name}</span>
+                          </a>
+                        </li>
+                      ))}
+                      {chapter["returnEmblems"].length > 0 && "回归"}
                     </ul>
                   </td>
                   <td class="px-3 py-2">
-                    {chapter.rewards.length > 0 && (
+                    {chapter.seals.length > 0 && (
                       <ul class="flex items-center gap-1 flex-wrap">
-                        {chapter.rewards.map((reward) => (
+                        {chapter.seals.map((seal) => (
                           <li>
-                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
-                              {reward.icon && (
+                            <a
+                              class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap"
+                              href={seal.href}
+                            >
+                              {seal.icon && (
                                 <Image
                                   class="size-5 object-contain"
-                                  src={getItemImage(reward.icon)!}
-                                  alt={reward.label}
+                                  src={getItemImage(seal.icon)!}
+                                  alt={seal.label}
                                   width={24}
                                   height={24}
                                 />
                               )}
-                              <span>{reward.label}</span>
+                              <span>{seal.label}</span>
                             </a>
                           </li>
                         ))}
@@ -126,35 +141,28 @@ import {
                       ))}
                     </ul>
                   </td>
-
                   <td class="px-3 py-2">
-                    <ul class="flex items-center gap-1 flex-wrap">
-                      {chapter["newEmblems"].map((em) => (
-                        <li id={em.name} title={em.name}>
-                          <a class="flex flex-row">
-                            <Thumb size={24} src={em.img} alt={em.name} />
-                            <span>{em.name}</span>
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
+                    {chapter.reward || "—"}
                   </td>
                   <td class="px-3 py-2">
-                    {chapter.rewards.length > 0 && (
+                    {chapter.seals.length > 0 && (
                       <ul class="flex items-center gap-1 flex-wrap">
-                        {chapter.rewards.map((reward) => (
+                        {chapter.seals.map((seal) => (
                           <li>
-                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
-                              {reward.icon && (
+                            <a
+                              class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap"
+                              href={seal.href}
+                            >
+                              {seal.icon && (
                                 <Image
                                   class="size-5 object-contain"
-                                  src={getItemImage(reward.icon)!}
-                                  alt={reward.label}
+                                  src={getItemImage(seal.icon)!}
+                                  alt={seal.label}
                                   width={24}
                                   height={24}
                                 />
                               )}
-                              <span>{reward.label}</span>
+                              <span>{seal.label}</span>
                             </a>
                           </li>
                         ))}
@@ -198,21 +206,24 @@ import {
                     </ul>
                   </td>
                   <td class="px-3 py-2">
-                    {chapter.rewards.length > 0 && (
+                    {chapter.seals.length > 0 && (
                       <ul class="flex items-center gap-1 flex-wrap">
-                        {chapter.rewards.map((reward) => (
+                        {chapter.seals.map((seal) => (
                           <li>
-                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
-                              {reward.icon && (
+                            <a
+                              class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap"
+                              href={seal.href}
+                            >
+                              {seal.icon && (
                                 <Image
                                   class="size-5 object-contain"
-                                  src={getItemImage(reward.icon)!}
-                                  alt={reward.label}
+                                  src={getItemImage(seal.icon)!}
+                                  alt={seal.label}
                                   width={24}
                                   height={24}
                                 />
                               )}
-                              <span>{reward.label}</span>
+                              <span>{seal.label}</span>
                             </a>
                           </li>
                         ))}
@@ -258,21 +269,24 @@ import {
                   </td>
                   <td class="px-3 py-2"></td>
                   <td class="px-3 py-2">
-                    {chapter.rewards.length > 0 && (
+                    {chapter.seals.length > 0 && (
                       <ul class="flex items-center gap-1 flex-wrap">
-                        {chapter.rewards.map((reward) => (
+                        {chapter.seals.map((seal) => (
                           <li>
-                            <a class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap" href={reward.href}>
-                              {reward.icon && (
+                            <a
+                              class="flex items-center gap-1 text-brand-blue hover:underline text-nowrap"
+                              href={seal.href}
+                            >
+                              {seal.icon && (
                                 <Image
                                   class="object-contain"
-                                  src={getItemImage(reward.icon)!}
-                                  alt={reward.label}
+                                  src={getItemImage(seal.icon)!}
+                                  alt={seal.label}
                                   width={24}
                                   height={24}
                                 />
                               )}
-                              <span>{reward.label}</span>
+                              <span>{seal.label}</span>
                             </a>
                           </li>
                         ))}

@@ -1,5 +1,5 @@
 import { getCollection } from "astro:content";
-import { type Node, type Reward } from "../../components/ChapterNode.astro";
+import { type Node, type Seal } from "../../components/ChapterNode.astro";
 
 
 const byOrder = (
@@ -10,12 +10,12 @@ const chapters = (await getCollection("chapters")).sort(byOrder);
 const characters = (await getCollection("characters")).sort(byOrder);
 const emblems = (await getCollection("emblems")).sort(byOrder);
 
-const rewardItems: Record<string, { icon: string; href: string }> = {
+const sealItems: Record<string, { icon: string; href: string }> = {
   大师证: { icon: "/src/assets/items/MasterSeal.png", href: "/guides/seal" },
   转职证: { icon: "/src/assets/items/ChangeSeal.png", href: "/guides/seal" },
 };
 
-const getSealRewards = (masterCount: string, promotionCount: string): Reward[] =>
+const getSeals = (masterCount: string, promotionCount: string): Seal[] =>
   [
     ["大师证", masterCount],
     ["转职证", promotionCount],
@@ -23,7 +23,7 @@ const getSealRewards = (masterCount: string, promotionCount: string): Reward[] =
     .filter(([, count]) => count !== "0")
     .map(([name, count]) => ({
       label: count === "无限购买" ? `${name}（无限购买）` : `${name} ×${count}`,
-      ...rewardItems[name],
+      ...sealItems[name],
     }));
 
 // 1. Check the references of chapters ids. If the parent node is not found, print the error message.
@@ -59,7 +59,8 @@ const mapFunc = (c: (typeof chapters)[number]): [string, Node] => [
     defeat: c.data.defeat,
     beginningLog:
       c.data.beginning_log_fallback || c.data.beginning_log_official,
-    rewards: getSealRewards(c.data["大师证数量"], c.data["转职证数量"]),
+    reward: c.data["奖励"],
+    seals: getSeals(c.data["大师证数量"], c.data["转职证数量"]),
     newChars: characters
       .filter((ch) => ch.data["章节id"] === c.id)
       .map((ch) => ({
@@ -69,6 +70,12 @@ const mapFunc = (c: (typeof chapters)[number]): [string, Node] => [
       })),
     newEmblems: emblems
       .filter((e) => e.data["章节id"] === c.id)
+      .map((e) => ({
+        name: e.data["纹章士"],
+        img: `src/assets/emblems/${e.data["纹章士"].split("/")[0]}.webp`,
+      })),
+    returnEmblems: emblems
+      .filter((e) => e.data["回归章节id"] === c.id)
       .map((e) => ({
         name: e.data["纹章士"],
         img: `src/assets/emblems/${e.data["纹章士"].split("/")[0]}.webp`,
